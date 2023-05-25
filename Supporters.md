@@ -4,4 +4,4 @@ If you'd like to show your support and affiliation for this project, please add 
 
 | Name          | Organization     | Link                                        | Notes          |
 |---------------|------------------|---------------------------------------------|----------------|
-| Steve Wilson  | Contrast Security| [Profile](https://www.linkedin.com/in/wilsonsd/) | Project founder |
+| Steve Wilson  | Contrast Security| [LinkedIn Profile](https://www.linkedin.com/in/wilsonsd/) | Project founder |
