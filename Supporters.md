@@ -1,7 +1,13 @@
-# Project Supporters
+# Individual Project Supporters
 
 If you'd like to show your support and affiliation for this project, please add your name and information to the table below.  All fields are optional.  For your link, use any link you feels will help the group understand who you are (LinkedIn, Twitter, other biographical information).  
 
 | Name         | Organization          | Personal Links                                                                       |
 | ------------ | --------------------- | ----------------------------------------------------------------------------------- |
 | Steve Wilson (Project Lead) | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve) |
+
+# Supporting Organizations
+
+If your organization would like to express its support of the project, please add your organization to the list with a link:
+
+*  [Contrast Security](https://www.contrastsecurity.com/)
