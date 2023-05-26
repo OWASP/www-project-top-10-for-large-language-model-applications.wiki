@@ -8,6 +8,8 @@ Kick-off Meeting for anyone interested to participate will be on Wednesday May 3
 
 **Passcode:** 256955
 
+Next meeting on June 15th at 9am pacific.  Zoom link to be provided later.
+
 # Previous Meeting Records
 
 None yet
