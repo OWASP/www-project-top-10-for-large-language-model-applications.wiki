@@ -4,6 +4,6 @@ If you're interested in current stable release of the Top 10 list you can find t
 
 * If you'd like to contribute to the project, please consider adding yourself to the [Supporters Page](Supporters) so everyone knows who you are.
 * This project has [Periodic Meetings](Meetings) for interested parties
-* We are currently seeking [Brainstorming Input](Brainstorming) and all parties are welcome to comment on the currently published list
+* We are currently seeking [Brainstorming Input](Brainstorming-Area) and all parties are welcome to comment on the currently published list
 * We encourage experts to provide detailed written commentary about the list itself or suggestions for how to evolve the list or the project.  Please provide [links to your commentary](Commentary) on any platform.
 
