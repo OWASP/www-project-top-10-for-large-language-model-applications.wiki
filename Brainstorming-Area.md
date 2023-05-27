@@ -182,7 +182,7 @@ _Scenario #2:_ A misconfiguration in the application's security settings allows 
 
 By understanding and addressing the risks associated with SSRF vulnerabilities, developers can better protect their LLM implementations and ensure the safety and security of their systems.
 
-## LLM06:2023 - Overreliance on LLM-generated Content
+### LLM06:2023 - Overreliance on LLM-generated Content
 
 ### Description
 Overreliance on LLM-generated content can lead to the propagation of misleading or incorrect information, decreased human input in decision-making, and reduced critical thinking. Organizations and users may trust LLM-generated content without verification, leading to errors, miscommunications, or unintended consequences.
