@@ -5,7 +5,7 @@ Information added or suggested here will be considered for the initial 1.0 versi
 ## OWASP Top 10 List for Large Language Models UNVERSIONED
 This is a draft list of important vulnerability types for Artificial Intelligence (AI) applicaitons build on Large Language Models (LLMs)
 
-### [LLM01:2023 - Prompt Injections](Prompt_Injection.md)
+### [LLM01:2023 - Prompt Injections](#prompt-injections)
 **Description:**  
 Bypassing filters or manipulating the LLM using carefully crafted prompts that make the model ignore previous instructions or perform unintended actions.
 
@@ -46,7 +46,7 @@ Exposing error messages or debugging information that could reveal sensitive inf
 **Description:**  
 Maliciously manipulating training data or fine-tuning procedures to introduce vulnerabilities or backdoors into the LLM.
 
-### LLM01:2023 - Prompt Injections
+### LLM01:2023 - Prompt Injections {#prompt-injections}
 
 **Description:**  
 Prompt injections involve bypassing filters or manipulating the LLM using carefully crafted prompts that make the model ignore previous instructions or perform unintended actions. These vulnerabilities can lead to unintended consequences, including data leakage, unauthorized access, or other security breaches.
@@ -156,3 +156,140 @@ _Scenario #1:_ An attacker crafts a prompt that instructs the LLM to execute a c
 _Scenario #2:_ The LLM is unintentionally allowed to interact with a system-level API, and an attacker manipulates the LLM into executing unauthorized actions on the system.
 
 By understanding and addressing the risks associated with unauthorized code execution, developers can better protect their LLM implementations and ensure the safety and security of their systems.
+
+### LLM05:2023 - SSRF Vulnerabilities
+
+**Description:**  
+Server-side Request Forgery (SSRF) vulnerabilities occur when an attacker exploits an LLM to perform unintended requests or access restricted resources, such as internal services, APIs, or data stores.
+
+**Common SSRF Vulnerabilities:**
+- Insufficient input validation, allowing attackers to manipulate LLM prompts to initiate unauthorized requests.
+- Inadequate sandboxing or resource restrictions, enabling the LLM to access restricted resources or interact with internal services.
+- Misconfigurations in network or application security settings, exposing internal resources to the LLM.
+
+**How to Prevent:**
+- Implement rigorous input validation and sanitization to prevent malicious or unexpected prompts from initiating unauthorized requests.
+- Enforce proper sandboxing and restrict the LLM's access to network resources, internal services, and APIs.
+- Regularly audit and review network and application security settings to ensure that internal resources are not inadvertently exposed to the LLM.
+- Monitor and log LLM interactions to detect and analyze potential SSRF vulnerabilities.
+
+**Example Attack Scenarios:**
+_Scenario #1:_ An attacker crafts a prompt that instructs the LLM to make a request to an internal service, bypassing access controls and gaining unauthorized access to sensitive information.
+
+_Scenario #2:_ A misconfiguration in the application's security settings allows the LLM to interact with a restricted API, and an attacker manipulates the LLM to access or modify sensitive data.
+
+By understanding and addressing the risks associated with SSRF vulnerabilities, developers can better protect their LLM implementations and ensure the safety and security of their systems.
+
+## LLM06:2023 - Overreliance on LLM-generated Content
+
+### Description
+Overreliance on LLM-generated content can lead to the propagation of misleading or incorrect information, decreased human input in decision-making, and reduced critical thinking. Organizations and users may trust LLM-generated content without verification, leading to errors, miscommunications, or unintended consequences.
+
+Common issues related to overreliance on LLM-generated content include:
+- Accepting LLM-generated content as fact without verification.
+- Assuming LLM-generated content is free from bias or misinformation.
+- Relying on LLM-generated content for critical decisions without human input or oversight.
+
+### How to Prevent
+To prevent issues related to overreliance on LLM-generated content, consider the following best practices:
+- Encourage users to verify LLM-generated content and consult alternative sources before making decisions or accepting information as fact.
+- Implement human oversight and review processes to ensure LLM-generated content is accurate, appropriate, and unbiased.
+- Clearly communicate to users that LLM-generated content is machine-generated and may not be entirely reliable or accurate.
+- Train users and stakeholders to recognize the limitations of LLM-generated content and to approach it with appropriate skepticism.
+- Use LLM-generated content as a supplement to, rather than a replacement for, human expertise and input.
+
+### Example Attack Scenarios
+**Scenario #1**: A news organization uses an LLM to generate articles on a variety of topics. The LLM generates an article containing false information that is published without verification. Readers trust the article, leading to the spread of misinformation.
+
+**Scenario #2**: A company relies on an LLM to generate financial reports and analysis. The LLM generates a report containing incorrect financial data, which the company uses to make critical investment decisions. This results in significant financial losses due to the reliance on inaccurate LLM-generated content.
+
+### LLM07:2023 - Inadequate AI Alignment
+
+**Description:**  
+Inadequate AI alignment occurs when the LLM's objectives and behavior do not align with the intended use case, leading to undesired consequences or vulnerabilities.
+
+**Common AI Alignment Issues:**
+- Poorly defined objectives, causing the LLM to prioritize undesired or harmful behaviors.
+- Misaligned reward functions or training data, resulting in unintended model behavior.
+- Insufficient testing and validation of LLM behavior in various contexts and scenarios.
+
+**How to Prevent:**
+- Clearly define the objectives and intended behavior of the LLM during the design and development process.
+- Ensure that the reward functions and training data are aligned with the desired outcomes and do not encourage undesired or harmful behavior.
+- Regularly test and validate the LLM's behavior across a wide range of scenarios, inputs, and contexts to identify and address alignment issues.
+- Implement monitoring and feedback mechanisms to continuously evaluate the LLM's performance and alignment, and update the model as needed to improve alignment.
+
+**Example Attack Scenarios:**
+_Scenario #1:_ An LLM trained to optimize for user engagement inadvertently prioritizes controversial or polarizing content, resulting in the spread of misinformation or harmful content.
+
+_Scenario #2:_ An LLM designed to assist with system administration tasks is misaligned, causing it to execute harmful commands or prioritize actions that degrade system performance or security.
+
+By focusing on AI alignment and ensuring that the LLM's objectives and behavior align with the intended use case, developers can reduce the risk of unintended consequences and vulnerabilities in their LLM implementations.
+
+### LLM08:2023 - Insufficient Access Controls
+
+**Description:**  
+Insufficient access controls occur when access controls or authentication mechanisms are not properly implemented, allowing unauthorized users to interact with the LLM and potentially exploit vulnerabilities.
+
+**Common Access Control Issues:**
+- Failing to enforce strict authentication requirements for accessing the LLM.
+- Inadequate role-based access control (RBAC) implementation, allowing users to perform actions beyond their intended permissions.
+- Failing to provide proper access controls for LLM-generated content and actions.
+
+**How to Prevent:**
+- Implement strong authentication mechanisms, such as multi-factor authentication, to ensure that only authorized users can access the LLM.
+- Use role-based access control (RBAC) to define and enforce user permissions based on their roles and responsibilities.
+- Implement proper access controls for content and actions generated by the LLM to prevent unauthorized access or manipulation.
+- Regularly audit and update access controls as needed to maintain security and prevent unauthorized access.
+
+**Example Attack Scenarios:**
+_Scenario #1:_ An attacker gains unauthorized access to an LLM because of weak authentication mechanisms, allowing them to exploit vulnerabilities or manipulate the system.
+
+_Scenario #2:_ A user with limited permissions is able to perform actions beyond their intended scope due to inadequate RBAC implementation, potentially causing harm or compromising the system.
+
+By properly implementing access controls and authentication mechanisms, developers can prevent unauthorized users from interacting with the LLM and reduce the risk of vulnerabilities being exploited.
+
+### LLM09:2023 - Improper Error Handling
+
+**Description:**  
+Improper error handling occurs when error messages or debugging information are exposed in a way that could reveal sensitive information, system details, or potential attack vectors to an attacker.
+
+**Common Improper Error Handling Issues:**
+- Exposing sensitive information or system details through error messages.
+- Leaking debugging information that could help an attacker identify potential vulnerabilities or attack vectors.
+- Failing to handle errors gracefully, potentially causing unexpected behavior or system crashes.
+
+**How to Prevent:**
+- Implement proper error handling mechanisms to ensure that errors are caught, logged, and handled gracefully.
+- Ensure that error messages and debugging information do not reveal sensitive information or system details. Consider using generic error messages for users, while logging detailed error information for developers and administrators.
+- Regularly review error logs and take necessary actions to fix identified issues and improve system stability.
+
+**Example Attack Scenarios:**
+_Scenario #1:_ An attacker exploits an LLM's error messages to gather sensitive information or system details, enabling them to launch a targeted attack or exploit known vulnerabilities.
+
+_Scenario #2:_ A developer accidentally leaves debugging information exposed in production, allowing an attacker to identify potential attack vectors or vulnerabilities in the system.
+
+By implementing proper error handling mechanisms and ensuring that error messages do not reveal sensitive information, developers can reduce the risk of attackers exploiting LLM vulnerabilities and improve system stability.
+
+### LLM10:2023 - Training Data Poisoning
+
+**Description:**  
+Training data poisoning occurs when an attacker manipulates the training data or fine-tuning procedures of an LLM to introduce vulnerabilities, backdoors, or biases that could compromise the model's security, effectiveness, or ethical behavior.
+
+**Common Training Data Poisoning Issues:**
+- Introducing backdoors or vulnerabilities into the LLM through maliciously manipulated training data.
+- Injecting biases into the LLM, causing it to produce biased or inappropriate responses.
+- Exploiting the fine-tuning process to compromise the LLM's security or effectiveness.
+
+**How to Prevent:**
+- Ensure the integrity of the training data by obtaining it from trusted sources and validating its quality.
+- Implement robust data sanitization and preprocessing techniques to remove potential vulnerabilities or biases from the training data.
+- Regularly review and audit the LLM's training data and fine-tuning procedures to detect potential issues or malicious manipulations.
+- Utilize monitoring and alerting mechanisms to detect unusual behavior or performance issues in the LLM, potentially indicating training data poisoning.
+
+**Example Attack Scenarios:**
+_Scenario #1:_ An attacker infiltrates the training data pipeline and injects malicious data, causing the LLM to produce harmful or inappropriate responses.
+
+_Scenario #2:_ A malicious insider compromises the fine-tuning process, introducing vulnerabilities or backdoors into the LLM that can be exploited at a later stage.
+
+By ensuring the integrity of the training data, implementing robust data sanitization techniques, and regularly auditing the LLM's training and fine-tuning processes, developers can minimize the risk of training data poisoning and protect their LLMs from potential vulnerabilities.
