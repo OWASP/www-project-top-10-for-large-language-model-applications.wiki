@@ -1,0 +1,5 @@
+On this page you may include links to anything you write that is commentary relevant to the development of the Top 10 list or criticism of the current v1.0 list.  Please add a row to the table below. 
+
+| Name        | Date          | Commentary Link                                                              | Notes               |
+| ----------- | ------------- | ---------------------------------------------------------------------------- | ------------------- |
+| Rich Harang | May 24, 2023  | [Twitter Thread](https://twitter.com/rharang/status/1661473877623713793?s=20) | Comments on v0.1   |
