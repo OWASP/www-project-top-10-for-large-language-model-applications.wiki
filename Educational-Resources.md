@@ -1,7 +1,6 @@
 Links to articles, papers, books, etc. that contain useful educational materials relevant to the project.
 
 ## Articles
-
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
 | Wired | Matt Burgess | 13-Apr-23 | [The Hacking of ChatGPT Is Just Getting Started](https://www.wired.com/story/chatgpt-jailbreak-generative-ai-hacking/) |
@@ -27,3 +26,13 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Arxiv | Fabio Perez, Ian Ribeiro | 17-Nov-22 | [Ignore Previous Prompt: Attack Techniques For Language Models](https://arxiv.org/pdf/2211.09527.pdf) |
 | Arxiv | Nicholas Carlini, et al | 14-Dec-20 | [Extracting Training Data from Large Language Models](https://arxiv.org/pdf/2012.07805.pdf) |
 | Deloitte | Deloitte AI Institute | 13-Mar-23 | [A new frontier in artificial intelligence - Implications of Generative AI for businesses](https://www2.deloitte.com/content/dam/Deloitte/us/Documents/deloitte-analytics/us-ai-institute-generative-artificial-intelligence.pdf) |
+
+## White Papers
+| Publication | Author | Date | Title and Link |
+|-------------|--------|---------|-------------|
+| Deloitte | Deloitte AI Institute | 13-Mar-23 | [A new frontier in artificial intelligence - Implications of Generative AI for businesses](https://www2.deloitte.com/content/dam/Deloitte/us/Documents/deloitte-analytics/us-ai-institute-generative-artificial-intelligence.pdf) |
+
+## Videos
+| Service | Channel | Date | Title and Link |
+|-------------|--------|---------|-------------|
+| YouTube | AI Explained | 25-Mar-23 | ['Governing Superintelligence' - Synthetic Pathogens, The Tree of Thoughts Paper and Self-Awareness](https://www.youtube.com/watch?v=irLn5-pTkL0) |
