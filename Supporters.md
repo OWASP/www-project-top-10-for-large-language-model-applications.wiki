@@ -8,7 +8,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ads Dawson | | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Leon Derczynski | [U Washington](https://www.uw.edu), [ITU CPH](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/)|
 | Reza Rashidi | [HADESS](https://hadess.io/) | [LinkedIn](https://www.linkedin.com/in/rezaduty/), [GitHub](https://github.com/rezaduty) |
-| Brian Pendleton | [AVID] (https://avidml.org) | [LinkedIn](https://www.linkedin.com/in/bwpen/) |
+| Brian Pendleton | [AVID](https://avidml.org) | [LinkedIn](https://www.linkedin.com/in/bwpen/) |
 
 
 # Supporting Organizations
