@@ -12,6 +12,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Nathan Hamiel | [Kudelski Security](https://kudelskisecurity.com) | [LinkedIn](https://www.linkedin.com/in/nathanhamiel/), [Twitter](https://twitter.com/nathanhamiel), [Mastodon](https://infosec.exchange/@nhamiel) |
 | Leonardo Shikida | [LinkedIn](https://www.linkedin.com/in/shikida/) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
 | James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
+| Amay Trivedi | [Linkedin](https://www.linkedin.com/in/amay-trivedi-machine-learning) | [Github](https://www.github.com/amay1212) |
 
 # Supporting Organizations
 
