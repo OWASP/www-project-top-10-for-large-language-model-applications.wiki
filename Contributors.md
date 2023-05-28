@@ -1,10 +1,10 @@
 # Individual Project Contributors, Experts and Supporters
 
-If you'd like to show your support and affiliation for this project, please add your name and information to the table below.  All fields are optional.  For your links, use any link you feels will help the group understand who you are (LinkedIn, Twitter, other biographical information).  
+If you'd like to show your support and affiliation for this project, please add your name and information to the table below.  All fields are optional.  For your links, use any link you feel will help the group understand who you are (LinkedIn, Twitter, other biographical information).  
 
 | Name         | Organization          | Personal Links                                                                       |
 | ------------ | --------------------- | ----------------------------------------------------------------------------------- |
-| Steve Wilson | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star) |
+| Steve Wilson | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
 | Ads Dawson | | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Leon Derczynski | [U Washington](https://www.uw.edu), [ITU CPH](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/)|
 | Reza Rashidi | [HADESS](https://hadess.io/) | [LinkedIn](https://www.linkedin.com/in/rezaduty/), [GitHub](https://github.com/rezaduty) |
