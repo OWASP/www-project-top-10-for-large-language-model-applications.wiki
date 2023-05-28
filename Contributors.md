@@ -11,6 +11,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Brian Pendleton | [AVID](https://avidml.org) | [LinkedIn](https://www.linkedin.com/in/bwpen/) |
 | Nathan Hamiel | [Kudelski Security](https://kudelskisecurity.com) | [LinkedIn](https://www.linkedin.com/in/nathanhamiel/), [Twitter](https://twitter.com/nathanhamiel), [Mastodon](https://infosec.exchange/@nhamiel) |
 | Leonardo Shikida | [LinkedIn](https://www.linkedin.com/in/shikida/) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
+| James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
 
 # Supporting Organizations
 
