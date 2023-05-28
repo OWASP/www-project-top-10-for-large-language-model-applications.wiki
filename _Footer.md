@@ -1,1 +1,1 @@
-Click the "Edit" button in the top-right corner to make changes/additions. Don't fork it. Just edit in place.
+Click the "Edit" button in the top-right corner to make changes/additions. Don't clone it. Just edit in place.
