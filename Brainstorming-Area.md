@@ -1,4 +1,4 @@
-This page is an open brainstorming area.  It's seeded with the "0.1" original version of the Top 10 list.  In this area, anyone may leave comments or make additions (please don't delete items or other's comments).  Feel free to flesh out ideas around the original 10 vulnerability types, or even propose new or modified vulnerability types at the bottom of the document.  Feel free to include links to other relevant information as needed.
+This page is an open brainstorming area.  It's seeded with the "0.1" original version of the Top 10 list.  In this area, anyone may leave comments or make additions (please don't delete items or other's comments).  Feel free to flesh out ideas around the original 10 vulnerability types, or even propose new or modified vulnerability types at the bottom of the document.  Feel free to include links to other relevant information as needed.  **Add any comments or links to this page!  Put your comments in Italics so it's easier to recognize them. Include your name next to the comment**
 
 Information added or suggested here will be considered for the initial 1.0 version of the Top 10 List.
 
@@ -9,6 +9,7 @@ This is a draft list of important vulnerability types for Artificial Intelligenc
 **Description:**  
 Bypassing filters or manipulating the LLM using carefully crafted prompts that make the model ignore previous instructions or perform unintended actions.
 
+_This is an example comment.  Feel free to post your own suggestions anywhere in the doc.  Put suggestions in italics for attention.  Sign your suggestion to make it easy for people to know who suggested -Steve Wilson_
 
 ### LLM02:2023 - Data Leakage
 **Description:**  
