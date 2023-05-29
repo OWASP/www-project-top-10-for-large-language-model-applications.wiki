@@ -20,6 +20,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | danielmiessler.com | Daniel Miessler | 15-May-23 | [The AI Attack Surface Map v1.0](https://danielmiessler.com/blog/the-ai-attack-surface-map-v1-0/) |
 | Dark Reading | Gary McGraw | 20-Apr-23 | [Expert Insight: Dangers of Using Large Language Models Before They Are Baked](https://www.darkreading.com/vulnerabilities-threats/tech-insight-dangers-of-using-large-language-models-before-they-are-baked) |
 | Honeycomb.io | Phillip Carter | 25-May-23 | [All the Hard Stuff Nobody Talks About when Building Products with LLMs](https://www.honeycomb.io/blog/hard-stuff-nobody-talks-about-llm) |
+| Wired | Matt Burgess | 25-May-23 | [The Security Hole at the Heart of ChatGPT and Bing](https://www.wired.com/story/chatgpt-prompt-injection-attack-security/) |
 
 
 ## Research Papers
