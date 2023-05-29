@@ -13,6 +13,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Leonardo Shikida | [LinkedIn](https://www.linkedin.com/in/shikida/) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
 | James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
 | Amay Trivedi| | [LinkedIn](https://www.linkedin.com/in/amay-trivedi-machine-learning), [Github](https://www.github.com/amay1212) |
+| Sarah Thornton| [Red Hat](https://www.redhat.com/en) | [LinkedIn](https://www.linkedin.com/in/code-poet-sarah/), [Github](https://github.com/CodePoetSarah) |
 
 # Supporting Organizations
 
