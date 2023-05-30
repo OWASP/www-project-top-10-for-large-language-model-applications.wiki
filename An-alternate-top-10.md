@@ -1,5 +1,5 @@
 ## OWASP Top 10 List for Large Language Models UNVERSIONED
-This is a draft list of important vulnerability types for Artificial Intelligence (AI) applicaitons build on Large Language Models (LLMs)
+This is a draft list of important vulnerability types for Artificial Intelligence (AI) applicaitons build on Large Language Models (LLMs).  Please feel welcome to edit this page - it was started by Adam to be more AI-centered, not to be "Adam's page"
 
 ### LLM01:2023 - Prompt Injections
 **Description:**  
