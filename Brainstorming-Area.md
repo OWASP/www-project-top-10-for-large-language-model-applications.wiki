@@ -300,3 +300,14 @@ _Scenario #1:_ An attacker infiltrates the training data pipeline and injects ma
 _Scenario #2:_ A malicious insider compromises the fine-tuning process, introducing vulnerabilities or backdoors into the LLM that can be exploited at a later stage.
 
 By ensuring the integrity of the training data, implementing robust data sanitization techniques, and regularly auditing the LLM's training and fine-tuning processes, developers can minimize the risk of training data poisoning and protect their LLMs from potential vulnerabilities.
+
+## Andy's thoughts
+Hopefully this is the right place for some initial thoughts (from Andy Smith):
+* LLM01 - Prompt injection could come from a few different sources; either directly from user input, or indirectly through resources accessed by the LLM in the course of responding to a prompt. Maybe split this out into two, or at least discuss the two variations in this single item.
+* LLM03 - "Sandboxing" to me suggests the addition of sandbox controls to limit what an LLM can do. But in paractice, an LLM actually can't *do* anything unless specific integrations are created. So I'd suggest reframing/renaming this item, maybe as "Excessive agency" or "Excessive autonomy".
+* LLM04 - This feels like a very specific spin on LLM03, and I'm not yet convinced there's value in calling it out specifically.
+* LLM05 - Feels very similar to LLM03 again... or perhaps I'm just missing the nuance?
+* LLM06 - May wish to supplement with points on human-in-the-loop / on-the-loop. Include psychological factors and human empowerment. Call out hallucination of 'facts'.
+* LLM08 - Is this really such a big deal? Seems quite generic and not really LLM-specific.
+* LLM09 - As before, feels quite generic and not really LLM-specific.
+* Potential new item: Something around breaching Legal/Compliance regs on what AI systems can be used for, especially given several countries are actively looking to implement controls on GenAI.
