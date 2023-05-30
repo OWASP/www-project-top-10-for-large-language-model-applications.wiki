@@ -35,7 +35,7 @@ LLMs reflect their training data, which usually include biased representations o
 **Description:**  
 Maliciously manipulating training data or fine-tuning procedures to introduce vulnerabilities or backdoors into the LLM.
 
-### LLM09:2023 - Insure development 
+### LLM09:2023 - Insecure development 
 **Description:**  
 Failure to address 'traditional' appsec issues that apply to all systems, including LLMs.
 
