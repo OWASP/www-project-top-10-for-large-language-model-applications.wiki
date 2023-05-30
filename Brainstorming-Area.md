@@ -1,5 +1,7 @@
 This page is an open brainstorming area.  It's seeded with the "0.1" original version of the Top 10 list.  In this area, anyone may leave comments or make additions (please don't delete items or other's comments).  Feel free to flesh out ideas around the original 10 vulnerability types, or even propose new or modified vulnerability types at the bottom of the document.  Feel free to include links to other relevant information as needed.  **Add any comments or links to this page!  Put your comments in Italics so it's easier to recognize them. Include your name next to the comment**
 
+**If you'd like to try a major revision on the list (rather than adding commentary), feel free to create another page and add a link on the [Commentary](commentary) page.**
+
 _Adam Shostack has an alternate suggested list at [Adam's alternate list](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Adam's-suggested-top-10)_
 
 Information added or suggested here will be considered for the initial 1.0 version of the Top 10 List.
