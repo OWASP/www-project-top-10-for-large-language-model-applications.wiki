@@ -23,6 +23,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Wired | Matt Burgess | 25-May-23 | [The Security Hole at the Heart of ChatGPT and Bing](https://www.wired.com/story/chatgpt-prompt-injection-attack-security/) |
 | BizPacReview | Terresa Monroe-Hamilton | 30-May-23 | [‘I was unaware’: NY attorney faces sanctions after using ChatGPT to write brief filled with ‘bogus’ citations](https://www.bizpacreview.com/2023/05/30/i-was-unaware-ny-attorney-faces-sanctions-after-using-chatgpt-to-write-brief-filled-with-bogus-citations-1363537/)  |
 | Washington Post | Pranshu Verma | 18-May-23 | [A professor accused his class of using ChatGPT, putting diplomas in jeopardy](https://www.washingtonpost.com/technology/2023/05/18/texas-professor-threatened-fail-class-chatgpt-cheating/)  |
+| Kudelski Security Research | Nathan Hamiel | 25-May-23 | [Reducing The Impact of Prompt Injection Attacks Through Design](https://research.kudelskisecurity.com/2023/05/25/reducing-the-impact-of-prompt-injection-attacks-through-design/)  |
 
 
 ## Research Papers
