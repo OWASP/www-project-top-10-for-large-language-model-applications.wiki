@@ -21,8 +21,8 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Dark Reading | Gary McGraw | 20-Apr-23 | [Expert Insight: Dangers of Using Large Language Models Before They Are Baked](https://www.darkreading.com/vulnerabilities-threats/tech-insight-dangers-of-using-large-language-models-before-they-are-baked) |
 | Honeycomb.io | Phillip Carter | 25-May-23 | [All the Hard Stuff Nobody Talks About when Building Products with LLMs](https://www.honeycomb.io/blog/hard-stuff-nobody-talks-about-llm) |
 | Wired | Matt Burgess | 25-May-23 | [The Security Hole at the Heart of ChatGPT and Bing](https://www.wired.com/story/chatgpt-prompt-injection-attack-security/) |
-| BizPacReview | Terresa Monroe-Hamilton | 30-May-23 | [‘I was unaware’: NY attorney faces sanctions after using ChatGPT to write brief filled with ‘bogus’ citations] (https://www.bizpacreview.com/2023/05/30/i-was-unaware-ny-attorney-faces-sanctions-after-using-chatgpt-to-write-brief-filled-with-bogus-citations-1363537/)  |
-| Washington Post | Pranshu Verma | 18-May-23 | [A professor accused his class of using ChatGPT, putting diplomas in jeopardy] (https://www.washingtonpost.com/people/pranshu-verma/?itid=ai_top_vermap)(https://www.washingtonpost.com/technology/2023/05/18/texas-professor-threatened-fail-class-chatgpt-cheating/)  |
+| BizPacReview | Terresa Monroe-Hamilton | 30-May-23 | [‘I was unaware’: NY attorney faces sanctions after using ChatGPT to write brief filled with ‘bogus’ citations](https://www.bizpacreview.com/2023/05/30/i-was-unaware-ny-attorney-faces-sanctions-after-using-chatgpt-to-write-brief-filled-with-bogus-citations-1363537/)  |
+| Washington Post | Pranshu Verma | 18-May-23 | [A professor accused his class of using ChatGPT, putting diplomas in jeopardy] (https://www.washingtonpost.com/technology/2023/05/18/texas-professor-threatened-fail-class-chatgpt-cheating/)  |
 
 
 ## Research Papers
