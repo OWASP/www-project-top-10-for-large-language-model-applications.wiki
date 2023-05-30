@@ -15,13 +15,19 @@ Bypassing filters or manipulating the LLM using prompts that make the model igno
 
 _This is an example comment.  Feel free to post your own suggestions anywhere in the doc.  Put suggestions in italics for attention.  Sign your suggestion to make it easy for people to know who suggested -Steve Wilson_
 
+_Prompt injection feels like a technique rather than a vulnerability: with the correct inputs, attackers can manipulate the results of the model somehow, either to "jailbreak" it so that it produces inappropriate responses, or to produce specific text to trigger later workflows from "plugins".  -Rich Harang_
+
 ### LLM02:2023 - Data Leakage
 **Description:**  
 Accidentally revealing sensitive information, proprietary algorithms, or other confidential details through the LLM's responses.
 
+_We should be careful to distinguish this from training data leakage. -Rich Harang_
+
 ### LLM03:2023 - Hallucination
 **Description:**  
 LLMs confidently output tokens that look like real information, but are a result of the model combining information in ways that don't reflect reality. 
+
+_I'm concerned that this is less a LLM vulnerability and more "just how LLMs work" -- Rich Harang_
 
 ### LLM04:2023 - Overreliance on LLM-generated Content
 **Description:**  
@@ -35,13 +41,19 @@ Failing to ensure that the LLM's objectives and behavior align with the intended
 **Description:**  
 The LLM may produce output which is hard to understand or debug
 
+_Maybe "...understand the source of or easily remediate, even if full retraining is a possibility." ? This is also another one of the ones where I shrug a bit and say "deep learning models do be like that sometimes"; the border between "vulnerability" and "man I wish the models didn't work this way" is hard to nail down for me. -Rich Harang_ 
+
 ### LLM07:2023 - Bias
 **Description:**  
 LLMs reflect their training data, which usually include biased representations of the world, such as nurses are women and doctors are men. This differs from intentionally poisoned training data in that the biases are present in the world.
 
+_"...which may include biased representations..." and "...in that the biases are a result of data collection and inadequate data cleaning." maybe? -Rich Harang_ 
+
 ### LLM08:2023 - Training Data Poisoning
 **Description:**  
 Maliciously manipulating training data or fine-tuning procedures to introduce vulnerabilities or backdoors into the LLM.
+
+_Or unwanted biases, or even potential regulatory violations such as PII/personal data. -Rich Harang_
 
 ### LLM09:2023 - Insure development 
 **Description:**  
