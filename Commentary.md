@@ -4,4 +4,4 @@ On this page you may include links to anything you write that is commentary rele
 | ----------- | ------------- | ---------------------------------------------------------------------------- | ------------------- |
 | Rich Harang | May 24, 2023  | [Twitter Thread](https://twitter.com/rharang/status/1661473877623713793?s=20) | Comments on v0.1   |
 | [Emmanuel Guilherme Junior](https://www.linkedin.com/in/emmanuelgjr/) | May 25, 2023  | [LinkedIn Post](https://www.linkedin.com/pulse/owasp-top-10-large-language-model-applications-guilherme-junior/) | Comments on v0.1   |
-| Adam Shostack | May 30, 2023 | [wiki page](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Adam's-suggested-top-10) | rewrite of 0.1 |
+| Adam Shostack | May 30, 2023 | [AI-centric Top 10](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Adam's-suggested-top-10) | rewrite of 0.1 |
