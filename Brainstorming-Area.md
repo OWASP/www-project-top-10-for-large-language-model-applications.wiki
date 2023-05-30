@@ -1,5 +1,7 @@
 This page is an open brainstorming area.  It's seeded with the "0.1" original version of the Top 10 list.  In this area, anyone may leave comments or make additions (please don't delete items or other's comments).  Feel free to flesh out ideas around the original 10 vulnerability types, or even propose new or modified vulnerability types at the bottom of the document.  Feel free to include links to other relevant information as needed.  **Add any comments or links to this page!  Put your comments in Italics so it's easier to recognize them. Include your name next to the comment**
 
+_Adam Shostack has an alternate suggested list at [Adam's alternate list](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Adam's-suggested-top-10)_
+
 Information added or suggested here will be considered for the initial 1.0 version of the Top 10 List.
 
 ## OWASP Top 10 List for Large Language Models UNVERSIONED
@@ -7,7 +9,7 @@ This is a draft list of important vulnerability types for Artificial Intelligenc
 
 ### LLM01:2023 - Prompt Injections
 **Description:**  
-Bypassing filters or manipulating the LLM using carefully crafted prompts that make the model ignore previous instructions or perform unintended actions.
+Bypassing filters or manipulating the LLM using prompts that make the model ignore previous instructions or perform unintended actions.
 
 _This is an example comment.  Feel free to post your own suggestions anywhere in the doc.  Put suggestions in italics for attention.  Sign your suggestion to make it easy for people to know who suggested -Steve Wilson_
 
@@ -15,37 +17,37 @@ _This is an example comment.  Feel free to post your own suggestions anywhere in
 **Description:**  
 Accidentally revealing sensitive information, proprietary algorithms, or other confidential details through the LLM's responses.
 
-### LLM03:2023 - Inadequate Sandboxing
+### LLM03:2023 - Hallucination
 **Description:**  
-Failing to properly isolate LLMs when they have access to external resources or sensitive systems, allowing for potential exploitation and unauthorized access.
+LLMs confidently output tokens that look like real information, but are a result of the model combining information in ways that don't reflect reality. 
 
-### LLM04:2023 - Unauthorized Code Execution
-**Description:**  
-Exploiting LLMs to execute malicious code, commands, or actions on the underlying system through natural language prompts.
-
-### LLM05:2023 - SSRF Vulnerabilities
-**Description:**  
-Exploiting LLMs to perform unintended requests or access restricted resources, such as internal services, APIs, or data stores.
-
-### LLM06:2023 - Overreliance on LLM-generated Content
+### LLM04:2023 - Overreliance on LLM-generated Content
 **Description:**  
 Excessive dependence on LLM-generated content without human oversight can result in harmful consequences.
 
-### LLM07:2023 - Inadequate AI Alignment
+### LLM05:2023 - Inadequate AI Alignment
 **Description:**  
 Failing to ensure that the LLM's objectives and behavior align with the intended use case, leading to undesired consequences or vulnerabilities.
 
-### LLM08:2023 - Insufficient Access Controls
+### LLM06:2023 - Inexplicability
 **Description:**  
-Not properly implementing access controls or authentication, allowing unauthorized users to interact with the LLM and potentially exploit vulnerabilities.
+The LLM may produce output which is hard to understand or debug
 
-### LLM09:2023 - Improper Error Handling
+### LLM07:2023 - Bias
 **Description:**  
-Exposing error messages or debugging information that could reveal sensitive information, system details, or potential attack vectors.
+LLMs reflect their training data, which usually include biased representations of the world, such as nurses are women and doctors are men. This differs from intentionally poisoned training data in that the biases are present in the world.
 
-### LLM10:2023 - Training Data Poisoning
+### LLM08:2023 - Training Data Poisoning
 **Description:**  
 Maliciously manipulating training data or fine-tuning procedures to introduce vulnerabilities or backdoors into the LLM.
+
+### LLM09:2023 - Insure development 
+**Description:**  
+Failure to address 'traditional' appsec issues that apply to all systems, including LLMs.
+
+### LLM10:2023 - Insecure deployment
+**Description:**  
+Failing to properly isolate LLMs when they have access to external resources or sensitive systems, allowing for potential exploitation and unauthorized access.
 
 ## Detail Pages
 
