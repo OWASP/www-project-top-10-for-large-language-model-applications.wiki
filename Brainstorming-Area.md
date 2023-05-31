@@ -354,3 +354,28 @@ _I agree that LLM03, LLM04 and LLM05 all seem to stem from the same issue of the
 * LLM08 - Is this really such a big deal? Seems quite generic and not really LLM-specific.
 * LLM09 - As before, feels quite generic and not really LLM-specific.
 * Potential new item: Something around breaching Legal/Compliance regs on what AI systems can be used for, especially given several countries are actively looking to implement controls on GenAI.
+
+
+## Felix's thoughts (in slack channel - @continuous-intuition) thoughts
+* Additional potential Risk Candidate:
+
+### LLMXX:2023 - Trained Model Theft (TMT)
+
+**Description:**  
+Exposure of trained model data will become increasingly problematic based on the computational resources, time and intellectual property used to train new models. Additionally models specialized with private data (think trained models around business data or intellectual property of an organization) will be increasingly sought after targets by attackers. 
+
+**Common Elements Contributing to TMT:**
+- Inappropriate data handling. Trained Model artifacts should be treated with similar levels of care as the types of data present that they are trained on. When the trained model itself becomes a competitive advantage, it becomes a higher level of sensitivity even with non-sensitive training data. 
+- Backups - Care should be taken with backups to ensure protection of proprietary models.
+- Misconfigurations in network or application security settings, exposing internal resources such as models themselves erroneously while attempting to expose their functionality.
+
+**How to Prevent:**
+- Implement appropriate classification of sensitivity of trained models and data artifacts that aligns to the sensitivity of source data or the sensitivity of the final model.
+- Enforce proper sandboxing and restrict the LLM's access to network resources, internal services, and APIs.
+- Regularly audit and review network and application security settings to ensure that internal resources are not inadvertently exposed to the public internet or untrusted exposure such as unapproved business partners.
+- Leverage data security controls around trained model data files where possible with data loss prevention tools include the common file types associated with trained artifacts as sensitive data types, add regex to dictionaries that align to specific model keywords that can help in identification of trained model data.
+
+**Example Attack Scenarios:**
+_Scenario #1:_ An attacker crafts a prompt that instructs the LLM to make a request to an internal service, bypassing access controls and gaining unauthorized access to sensitive information, then steals trained model information.
+
+_Scenario #2:_ A misconfiguration leads to compromise of a server within a shared enterprise environment where data models exist within data stores accessible within the environment (network file shares, cloud storage locations, local to servers, etc.), the attacker then exfiltrates the trained model information.
