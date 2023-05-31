@@ -332,6 +332,9 @@ Hopefully this is the right place for some initial thoughts (from Andy Smith):
 * LLM03 - "Sandboxing" to me suggests the addition of sandbox controls to limit what an LLM can do. But in paractice, an LLM actually can't *do* anything unless specific integrations are created. So I'd suggest reframing/renaming this item, maybe as "Excessive agency" or "Excessive autonomy".
 * LLM04 - This feels like a very specific spin on LLM03, and I'm not yet convinced there's value in calling it out specifically.
 * LLM05 - Feels very similar to LLM03 again... or perhaps I'm just missing the nuance?
+
+_I agree that LLM03, LLM04 and LLM05 all seem to stem from the same issue of the integrations that have been provided to the model. - David Taylor_
+
 * LLM06 - May wish to supplement with points on human-in-the-loop / on-the-loop. Include psychological factors and human empowerment. Call out hallucination of 'facts'.
 * LLM08 - Is this really such a big deal? Seems quite generic and not really LLM-specific.
 * LLM09 - As before, feels quite generic and not really LLM-specific.
