@@ -65,6 +65,8 @@ Maliciously manipulating training data or fine-tuning procedures to introduce vu
 
 _Or unwanted biases, or even potential regulatory violations such as PII/personal data. -Rich Harang_
 
+_It feels like LLM07 and LLM08 are related - inadvertently introducing bias (or errors) in the training data, or intentionally doing so. - David Taylor_
+
 ### LLM09:2023 - Insure development 
 **Description:**  
 Failure to address 'traditional' appsec issues that apply to all systems, including LLMs.
