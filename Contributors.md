@@ -18,6 +18,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Andy Smith | | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Bio](https://www.sans.org/profiles/andy-smith/)|
 | Rich Harang | | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
 | Manjesh S | | [LinkedIn](https://www.linkedin.com/in/manjesh24/), [Twitter](https://twitter.com/Manjesh24) |
+| Patrick Biyaga | [See-Docs & Thenavigo](https://www.thenavigo.com/) | [LinkedIn](https://www.linkedin.com/in/patrickbiyaga/), [Twitter](https://twitter.com/patrickbiyaga), [GitHub](https://github.com/patbi), [Book]
 
 # Supporting Organizations
 
@@ -25,3 +26,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 
 *  [Contrast Security](https://www.contrastsecurity.com/)
 *  [HADESS](https://hadess.io/)
+*  [See-Docs & Thenavigo](https://www.thenavigo.com/)
