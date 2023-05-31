@@ -19,6 +19,14 @@ _This is an example comment.  Feel free to post your own suggestions anywhere in
 
 _Prompt injection feels like a technique rather than a vulnerability: with the correct inputs, attackers can manipulate the results of the model somehow, either to "jailbreak" it so that it produces inappropriate responses, or to produce specific text to trigger later workflows from "plugins". Edit2: I think this should be "Inadequate input filtering" upon further reflection. -Rich Harang_
 
+_**Subproject Proposal:**_
+_Prompt injection is a largely unsolved problem at the moment. This seems like a good topic for a focused subproject. I think there could be a few different goals for this subproject._
+* _Come up with some way to evaluate risk of prompt injection for various applications. Some applications will have a relatively low risk (e.g. chatbots) but other applications may consider this to be a high-risk vulnerability_
+* _Research potential techniques for mitigation. There has been a lot written about this so far but very little in the way of real proposals. What does sanitization or other mitigation techniques look like? How does this vary for applications with different risk tolerance?_
+* _Build a database of known/suspected malicious prompts. This might help us build better recommendations. It might be interesting to write a simple application to crowdsource contributions_
+
+-_Dan D'Avella_
+
 ### LLM02:2023 - Data Leakage
 **Description:**  
 Accidentally revealing sensitive information, proprietary algorithms, or other confidential details through the LLM's responses.
