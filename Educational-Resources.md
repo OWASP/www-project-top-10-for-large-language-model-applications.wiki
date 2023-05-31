@@ -49,3 +49,4 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | YouTube | LiveOverflow | 14-Apr-23 | ['Attacking LLM - Prompt Injection'](https://youtu.be/Sv5OLj2nVAQ) |
 | YouTube | LiveOverflow | 27-Apr-23 | ['Accidental LLM Backdoor - Prompt Tricks'](https://youtu.be/h74oXb4Kk8k) |
 | YouTube | LiveOverflow | 11-May-23 | ['Defending LLM - Prompt Injection'](https://youtu.be/VbNPZ1n6_vY) |
+| YouTube | Cloud Security Podcast | 30-May-23 | ['CAN LLMs BE ATTACKED!'](https://www.youtube.com/watch?v=Yl9qqt9C5lE&pp=ygUTY2FuIGxsbSBiZSBhdHRhY2tlZA%3D%3D) |
