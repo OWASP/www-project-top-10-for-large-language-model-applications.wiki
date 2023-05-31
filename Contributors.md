@@ -19,6 +19,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Rich Harang | | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
 | Manjesh S | | [LinkedIn](https://www.linkedin.com/in/manjesh24/), [Twitter](https://twitter.com/Manjesh24) |
 | Patrick Biyaga | [See-Docs & Thenavigo](https://www.thenavigo.com/) | [LinkedIn](https://www.linkedin.com/in/patrickbiyaga/), [Twitter](https://twitter.com/patrickbiyaga), [GitHub](https://github.com/patbi), [Book]
+| David Taylor | (Independent) |[LinkedIn](https://www.linkedin.com/in/david-taylor-089b911/)|
 
 # Supporting Organizations
 
