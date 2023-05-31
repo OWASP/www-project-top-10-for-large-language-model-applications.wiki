@@ -9,6 +9,8 @@ Information added or suggested here will be considered for the initial 1.0 versi
 ## OWASP Top 10 List for Large Language Models UNVERSIONED
 This is a draft list of important vulnerability types for Artificial Intelligence (AI) applicaitons build on Large Language Models (LLMs)
 
+_Do we definitely want to be positioning this Top Ten list specifically around LLMs? It seems like some of the issues discussed would apply equally to other current generative AI models. Could the list be reframed as Top Ten for Generative AI Models, or Top Ten for Deep Learning Models? This way, we won't need to re-title the list when the next not-strictly-LLM iterations of AI models emerges -David Taylor_
+
 ### LLM01:2023 - Prompt Injections
 **Description:**  
 Bypassing filters or manipulating the LLM using prompts that make the model ignore previous instructions or perform unintended actions.
