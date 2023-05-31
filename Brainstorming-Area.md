@@ -307,7 +307,7 @@ Training data poisoning occurs when an attacker manipulates the training data or
 - Implement robust data sanitization and preprocessing techniques to remove potential vulnerabilities or biases from the training data.
 - Regularly review and audit the LLM's training data and fine-tuning procedures to detect potential issues or malicious manipulations.
 - Utilize monitoring and alerting mechanisms to detect unusual behavior or performance issues in the LLM, potentially indicating training data poisoning.
-- Provide confidence intervals on data used to generate LLM outputs to allow users to gauge validity of data based on reference integrity (frequently referenced data may be more credible) or source credibility - James Rabe
+- _Provide confidence intervals on data used to generate LLM outputs to allow users to gauge validity of data based on reference integrity (frequently referenced data may be more credible) or source credibility - James Rabe_
 
 **Example Attack Scenarios:**
 _Scenario #1:_ An attacker infiltrates the training data pipeline and injects malicious data, causing the LLM to produce harmful or inappropriate responses.
