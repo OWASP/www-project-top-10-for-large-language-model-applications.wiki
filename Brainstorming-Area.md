@@ -27,13 +27,13 @@ _Prompt injection is a largely unsolved problem at the moment. This seems like a
 
 -_Dan D'Avella_
 
-<em>Interesting stuff Dan, the reservation I have with database of known prompts is it would become a case of whack a mole as there could be infinite number of permutations and combinations of the English language to come up with a malicious prompts (this is an assumption, could be false). Unlike with more traditional mitigations of injection attacks such as sanitising user input for special characters (' / > etc). There are also very novel ways around black lists of known malicious prompts, for example one that was used after DAN (do anything now) jailbreak was fixed was to simply ask if the AI could act as DAN but in a fictional story. Let me know your thoughts.
+<em>Interesting stuff Dan, the reservation I have with database of known prompts is it would become a case of whack a mole as there could be infinite number of permutations and combinations of the English language to come up with a malicious prompts (this is an assumption, could be false). Unlike with more traditional mitigations of injection attacks such as sanitising user input for special characters (' / > etc). There are also very novel ways around black lists of known malicious prompts, for example one that was used after DAN (do anything now) jailbreak was fixed was to simply ask if the AI could act as DAN but in a fictional story. Let me know your thoughts.</em>
 
-Would also like to propose a sub heading for prompt injections that would be "indirect prompt injection attack" as it seems to be a slight different vector. In one example [1] a user goes to a a website, the website includes a prompt in the site itself which is read by Bing which then changes the behaviour of the AI to try and extract sensitive info from the user and send to the attacker.
-Welcome any thoughts on this.
+<em>Would also like to propose a sub heading for prompt injections that would be "indirect prompt injection attack" as it seems to be a slight different vector. In one example [1] a user goes to a a website, the website includes a prompt in the site itself which is read by Bing which then changes the behaviour of the AI to try and extract sensitive info from the user and send to the attacker.
+Welcome any thoughts on this.</em>
 
 [1]: https://arxiv.org/abs/2302.12173
--Thomas McCarthy</em>
+<em>-Thomas McCarthy</em>
 
 ### LLM02:2023 - Data Leakage
 **Description:**  
