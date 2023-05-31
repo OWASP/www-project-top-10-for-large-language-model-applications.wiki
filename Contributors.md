@@ -21,6 +21,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Patrick Biyaga | [See-Docs & Thenavigo](https://www.thenavigo.com/) | [LinkedIn](https://www.linkedin.com/in/patrickbiyaga/), [Twitter](https://twitter.com/patrickbiyaga), [GitHub](https://github.com/patbi), [Book]
 | David Taylor | (Independent) |[LinkedIn](https://www.linkedin.com/in/david-taylor-089b911/)|
 | Emanuel Valente | [iFood](https://www.ifood.com.br/) |[LinkedIn](https://www.linkedin.com/in/emanuelvalente/), [Twitter](https://twitter.com/emanu_valente), [GitHub](https://github.com/e-valente)|
+| Andrew Amaro | [KlavanGroup.com](https://www.klavansecurity.com/) |[LinkedIn](https://www.linkedin.com/in/andrew-amaro-klavansecurity/)|
 
 # Supporting Organizations
 
@@ -29,3 +30,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Contrast Security](https://www.contrastsecurity.com/)
 *  [HADESS](https://hadess.io/)
 *  [See-Docs & Thenavigo](https://www.thenavigo.com/)
+*  [KLAVAN](https://www.klavansecurity.com/)
