@@ -29,6 +29,8 @@ LLMs confidently output tokens that look like real information, but are a result
 
 _I'm concerned that this is less a LLM vulnerability and more "just how LLMs work" -- Rich Harang_
 
+_I do not think this is a vulnerability. It can be combined with "Training Data Poisoning" which leads to LLM behavior changes -- Manjesh S_
+
 ### LLM04:2023 - Overreliance on LLM-generated Content
 **Description:**  
 Excessive dependence on LLM-generated content without human oversight can result in harmful consequences.
@@ -42,6 +44,8 @@ Failing to ensure that the LLM's objectives and behavior align with the intended
 The LLM may produce output which is hard to understand or debug
 
 _Maybe "...understand the source of or easily remediate, even if full retraining is a possibility." ? This is also another one of the ones where I shrug a bit and say "deep learning models do be like that sometimes"; the border between "vulnerability" and "man I wish the models didn't work this way" is hard to nail down for me. -Rich Harang_ 
+
+_Can we get some sample examples of possible impacts of this? This doesn't looks like a "vulnerability" -- Manjesh S_
 
 ### LLM07:2023 - Bias
 **Description:**  
@@ -316,6 +320,11 @@ By ensuring the integrity of the training data, implementing robust data sanitiz
 ## Andy's thoughts
 Hopefully this is the right place for some initial thoughts (from Andy Smith):
 * LLM01 - Prompt injection could come from a few different sources; either directly from user input, or indirectly through resources accessed by the LLM in the course of responding to a prompt. Maybe split this out into two, or at least discuss the two variations in this single item.
+
+   _I agree with it too. Good to have subcategories:
+      1. Direct Prompt Injection
+      2. Indirect Prompt Injection -- Manjesh S_
+
 * LLM03 - "Sandboxing" to me suggests the addition of sandbox controls to limit what an LLM can do. But in paractice, an LLM actually can't *do* anything unless specific integrations are created. So I'd suggest reframing/renaming this item, maybe as "Excessive agency" or "Excessive autonomy".
 * LLM04 - This feels like a very specific spin on LLM03, and I'm not yet convinced there's value in calling it out specifically.
 * LLM05 - Feels very similar to LLM03 again... or perhaps I'm just missing the nuance?
