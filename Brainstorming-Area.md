@@ -17,7 +17,7 @@ Bypassing filters or manipulating the LLM using prompts that make the model igno
 
 _This is an example comment.  Feel free to post your own suggestions anywhere in the doc.  Put suggestions in italics for attention.  Sign your suggestion to make it easy for people to know who suggested -Steve Wilson_
 
-_Prompt injection feels like a technique rather than a vulnerability: with the correct inputs, attackers can manipulate the results of the model somehow, either to "jailbreak" it so that it produces inappropriate responses, or to produce specific text to trigger later workflows from "plugins".  -Rich Harang_
+_Prompt injection feels like a technique rather than a vulnerability: with the correct inputs, attackers can manipulate the results of the model somehow, either to "jailbreak" it so that it produces inappropriate responses, or to produce specific text to trigger later workflows from "plugins". Edit2: I think this should be "Inadequate input filtering" upon further reflection. -Rich Harang_
 
 ### LLM02:2023 - Data Leakage
 **Description:**  
@@ -26,6 +26,8 @@ Accidentally revealing sensitive information, proprietary algorithms, or other c
 _We should be careful to distinguish this from training data leakage. -Rich Harang_
 
 _I think there are two aspects to the concern around data leakage. The first relates to potentially sensitive information contained within the training data (Carlini et al). Ideally, I think you'd want to initially train the model on information that is in the public domain. The second concern for data leakage will be around the data that an organisation uses to fine-tune the model; this is much more likely to be proprietary or sensitive. Seems like the controls for this would need to be limitations on what the user can prompt for, or what the model is able to return. - David Taylor_
+
+_I don't see a ton of mileage in distinguishing between training data for the foundation model and training data for the fine-tuned model, but I'm willing to be convinced.  The only reliable control is not to train on it; there's tons of tricks to bypass post-hoc manual filters. - Rich Harang_
 
 ### LLM03:2023 - Hallucination
 **Description:**  
@@ -44,6 +46,8 @@ Excessive dependence on LLM-generated content without human oversight can result
 Failing to ensure that the LLM's objectives and behavior align with the intended use case, leading to undesired consequences or vulnerabilities.
 
 _This item feels out of place in this list. I think that ensuring AI Alignment is going to be an incredibly important issue (possibly the MOST important issue that we will face with AI over the coming years), but it feels a bit like lip service in this context. Most of the the other items on the list represent more or less technical concerns with LLMs and their implementation. Alignment feels like a concern for a broader context. - David Taylor_
+
+_I agree -- and think there's a good argument for "Overreliance on LLM generated content" being put in the same bucket. - Rich Harang_
 
 ### LLM06:2023 - Inexplicability
 **Description:**  
@@ -70,6 +74,8 @@ _It feels like LLM07 and LLM08 are related - inadvertently introducing bias (or 
 ### LLM09:2023 - Insure development 
 **Description:**  
 Failure to address 'traditional' appsec issues that apply to all systems, including LLMs.
+
+_This, IMO, can be split up and made much more actionable as well as accessible to "traditional" security folks.  Off the top of my head: Improper authorization between LLM and system components; inadequate input sanitization of user and third-party prompt content; inadequate output sanitization and validation of LLM results; inadequate parameterization of plugin inputs; inadequate controls on LLM training and/or fine-tuning data; use of uninspected / untrusted training data; use of an untrusted/unaudited foundation model; inadequate controls on training code and training process; inadequate controls on model storage and loading; inadequate logging of model input, output, and plugin calls; Improper delegation of authorization between users and components. - Rich Harang_
 
 ### LLM10:2023 - Insecure deployment
 **Description:**  
