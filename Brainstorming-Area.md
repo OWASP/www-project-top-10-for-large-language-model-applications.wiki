@@ -59,6 +59,8 @@ _This item feels out of place in this list. I think that ensuring AI Alignment i
 
 _I agree -- and think there's a good argument for "Overreliance on LLM generated content" being put in the same bucket. - Rich Harang_
 
+_I also agree, AI alignment is a huge sub field of AI research on its own and is an ongoing debate in AI community as to what that even looks like. I don't think we can add anything meaningful that hasn't already been said without massively widening the scope. Think we are best focusing our efforts to purely technical issues/risks that a developer needs to aware of when implementing a LLM into their business. They may have not trained the model or designed it and are just bolting it on to a business use case. - Thomas McCarthy_
+
 ### LLM06:2023 - Inexplicability
 **Description:**  
 The LLM may produce output which is hard to understand or debug
