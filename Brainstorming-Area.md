@@ -25,7 +25,7 @@ Accidentally revealing sensitive information, proprietary algorithms, or other c
 
 _We should be careful to distinguish this from training data leakage. -Rich Harang_
 
-_I think there are two aspects to the concern around data leakage. The first relates to potentially sensitive information contained within the training data (Carlini et al). Ideally, I thing you'd want to initially train the model on information that is in the public domain. The second concern for data leakage will be around the data that an organisation uses to fine-tune the model; this is much more likely to be proprietary or sensitive. Seems like the controls for this would need to be limitations on what the user can prompt for, or what the model is able to return. - David Taylor_
+_I think there are two aspects to the concern around data leakage. The first relates to potentially sensitive information contained within the training data (Carlini et al). Ideally, I think you'd want to initially train the model on information that is in the public domain. The second concern for data leakage will be around the data that an organisation uses to fine-tune the model; this is much more likely to be proprietary or sensitive. Seems like the controls for this would need to be limitations on what the user can prompt for, or what the model is able to return. - David Taylor_
 
 ### LLM03:2023 - Hallucination
 **Description:**  
@@ -42,6 +42,8 @@ Excessive dependence on LLM-generated content without human oversight can result
 ### LLM05:2023 - Inadequate AI Alignment
 **Description:**  
 Failing to ensure that the LLM's objectives and behavior align with the intended use case, leading to undesired consequences or vulnerabilities.
+
+_This item feels out of place in this list. I think that ensuring AI Alignment is going to be an incredibly important issue (possibly the MOST important issue that we will face with AI over the coming years), but it feels a bit like lip service in this context. Most of the the other items on the list represent more or less technical concerns with LLMs and their implementation. Alignment feels like a concern for a broader context. - David Taylor_
 
 ### LLM06:2023 - Inexplicability
 **Description:**  
