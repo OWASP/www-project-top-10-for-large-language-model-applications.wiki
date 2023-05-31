@@ -37,6 +37,8 @@ _I'm concerned that this is less a LLM vulnerability and more "just how LLMs wor
 
 _I do not think this is a vulnerability. It can be combined with "Training Data Poisoning" which leads to LLM behavior changes -- Manjesh S_
 
+_This seems to be a combination of "I have data which is unrelated or might have non-obvious connections" and "data is being combined together to generate some output" which might have generate an answer which seems true but is actually false. I think providing some kind of validation testing requirements or assessment of why this connection was made should be included as some form of address here. Although this might be addressed by an output confidence interval discussed below. - James Rabe_
+
 ### LLM04:2023 - Overreliance on LLM-generated Content
 **Description:**  
 Excessive dependence on LLM-generated content without human oversight can result in harmful consequences.
