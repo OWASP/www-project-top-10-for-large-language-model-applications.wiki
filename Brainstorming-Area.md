@@ -25,6 +25,8 @@ Accidentally revealing sensitive information, proprietary algorithms, or other c
 
 _We should be careful to distinguish this from training data leakage. -Rich Harang_
 
+_I think there are two aspects to the concern around data leakage. The first relates to potentially sensitive information contained within the training data (Carlini et al). Ideally, I thing you'd want to initially train the model on information that is in the public domain. The second concern for data leakage will be around the data that an organisation uses to fine-tune the model; this is much more likely to be proprietary or sensitive. Seems like the controls for this would need to be limitations on what the user can prompt for, or what the model is able to return. - David Taylor_
+
 ### LLM03:2023 - Hallucination
 **Description:**  
 LLMs confidently output tokens that look like real information, but are a result of the model combining information in ways that don't reflect reality. 
