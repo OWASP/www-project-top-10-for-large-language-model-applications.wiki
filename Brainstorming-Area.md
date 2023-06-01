@@ -384,3 +384,5 @@ Exposure of trained model data will become increasingly problematic based on the
 _Scenario #1:_ An attacker crafts a prompt that instructs the LLM to make a request to an internal service, bypassing access controls and gaining unauthorized access to sensitive information, then steals trained model information.
 
 _Scenario #2:_ A misconfiguration leads to compromise of a server within a shared enterprise environment where data models exist within data stores accessible within the environment (network file shares, cloud storage locations, local to servers, etc.), the attacker then exfiltrates the trained model information.
+
+## Patrick Biyaga thoughts (This week)
