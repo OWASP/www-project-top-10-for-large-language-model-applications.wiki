@@ -71,6 +71,10 @@ _I agree -- and think there's a good argument for "Overreliance on LLM generated
 
 _I also agree, AI alignment is a huge sub field of AI research on its own and is an ongoing debate in AI community as to what that even looks like. I don't think we can add anything meaningful that hasn't already been said without massively widening the scope. Think we are best focusing our efforts to purely technical issues/risks that a developer needs to aware of when implementing a LLM into their business. They may have not trained the model or designed it and are just bolting it on to a business use case. - Thomas McCarthy_
 
+_Agreed +2. The same holds for the next two categories. In general it feels like the other 7 categories over-index on security vulnerabilities, and these 3 categories lump together everything else into broad buckets. I think this is a function of the core group that proposed this heavy in MLSec. That flaw should be corrected by soliciting inputs from people from broad expertise.
+
+As a guiding point, I'd advise taking a look at the AI Vulnerability Database [taxonomy](https://avidml.org/taxonomy/) to estimate overindexed areas of the ML lifecycke attack surface. - Subho Majumdar_
+
 ### LLM06:2023 - Inexplicability
 **Description:**  
 The LLM may produce output which is hard to understand or debug
