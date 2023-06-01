@@ -385,4 +385,4 @@ _Scenario #1:_ An attacker crafts a prompt that instructs the LLM to make a requ
 
 _Scenario #2:_ A misconfiguration leads to compromise of a server within a shared enterprise environment where data models exist within data stores accessible within the environment (network file shares, cloud storage locations, local to servers, etc.), the attacker then exfiltrates the trained model information.
 
-## Patrick Biyaga thoughts (This week)
+## Patrick Biyaga thoughts (This weekend)
