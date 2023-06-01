@@ -45,7 +45,7 @@ _I think there are two aspects to the concern around data leakage. The first rel
 
 _I don't see a ton of mileage in distinguishing between training data for the foundation model and training data for the fine-tuned model, but I'm willing to be convinced.  The only reliable control is not to train on it; there's tons of tricks to bypass post-hoc manual filters. - Rich Harang_
 
-_Rich, in a commercial context the fine-tuning data almost needs to be proprietary so that the organisation can add value to what the model is returning. Say you were building a model to provide tech support on a product family - the fine-tuning data might include the product manuals, knowledgebase, release notes, maybe even the issues tracker. - David Taylor
+_Rich, in a commercial context the fine-tuning data almost needs to be proprietary so that the organisation can add value to what the model is returning. Say you were building a model to provide tech support on a product family - the fine-tuning data might include the product manuals, knowledgebase, release notes, maybe even the issues tracker. - David Taylor_
 
 ### LLM03:2023 - Hallucination
 **Description:**  
