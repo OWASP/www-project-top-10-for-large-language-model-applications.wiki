@@ -23,6 +23,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Emanuel Valente | [iFood](https://www.ifood.com.br/) |[LinkedIn](https://www.linkedin.com/in/emanuelvalente/), [Twitter](https://twitter.com/emanu_valente), [GitHub](https://github.com/e-valente)|
 | Andrew Amaro | [KlavanGroup.com](https://www.klavansecurity.com/) |[LinkedIn](https://www.linkedin.com/in/andrew-amaro-klavansecurity/)|
 | Mike Finch | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
+| Rahul Zhade | [GitHub](https://github.com) | [GitHub](https://github.com/rzhade3), [LinkedIn](https://www.linkedin.com/in/rahul-zhade/), [Mastodon](https://infosec.exchange/@rzzz) |
 
 # Supporting Organizations
 
