@@ -24,6 +24,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Andrew Amaro | [Klavan Security Group](https://www.klavansecurity.com/) |[LinkedIn](https://www.linkedin.com/in/andrew-amaro-klavansecurity/)|
 | Mike Finch | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
 | Rahul Zhade | [GitHub](https://github.com) | [GitHub](https://github.com/rzhade3), [LinkedIn](https://www.linkedin.com/in/rahul-zhade/), [Mastodon](https://infosec.exchange/@rzzz) |
+| Ananda Krishna | [Astra Security](https://www.getastra.com) |[LinkedIn](https://www.linkedin.com/in/anandakrish/)|
 
 # Supporting Organizations
 
@@ -33,3 +34,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [HADESS](https://hadess.io/)
 *  [See-Docs & Thenavigo](https://www.thenavigo.com/)
 *  [KLAVAN](https://www.klavansecurity.com/)
+*  [Astra Security](https://www.getastra.com/)
