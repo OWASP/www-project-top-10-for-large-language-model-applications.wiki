@@ -386,3 +386,71 @@ _Scenario #1:_ An attacker crafts a prompt that instructs the LLM to make a requ
 _Scenario #2:_ A misconfiguration leads to compromise of a server within a shared enterprise environment where data models exist within data stores accessible within the environment (network file shares, cloud storage locations, local to servers, etc.), the attacker then exfiltrates the trained model information.
 
 ## Patrick Biyaga thoughts (This weekend)
+
+
+**Description:** 
+
+When will building our own LLM models at See-Docs & Thenavigo, will understanding the fundamentals is necessary to produce high-quality work. Here's a summary of my latest training course on AI. Machine Learning (ML) has transformed numerous industries, enabling businesses to extract valuable insights from vast amounts of data. However, implementing successful ML solutions comes with its own set of challenges. We will explore the top 10 challenges faced by ML practitioners and discuss strategies to overcome them.
+
+1. [Data Quality:]()
+
+ML engineers often struggle with issues related to data quality, including missing, inconsistent, or erroneous data. Cleaning and preprocessing data can be time-consuming and challenging.
+
+2. [Feature Engineering:]()
+
+Selecting the right features and transforming them appropriately can significantly impact model performance. Engineers may find it challenging to engineer meaningful features, especially for complex datasets.
+
+3. [Model Selection:]()
+
+Choosing the right ML or deep learning model for a specific problem can be challenging. Engineers need to consider factors such as model complexity, interpretability, and suitability for the task at hand.
+
+4. [Hyperparameter Tuning:]()
+
+Finding the optimal hyperparameters for an ML or deep learning model can be a complex and computationally expensive process. Engineers may struggle to efficiently tune hyperparameters to improve model performance.
+
+5. [Overfitting and Underfitting:]()
+
+Overfitting occurs when a model performs well on training data but poorly on new data, while underfitting occurs when a model is too simple to capture patterns in the data. Balancing model complexity to avoid both issues can be challenging for ML engineers.
+
+6. [Imbalanced Data:]()
+
+Engineers may encounter datasets with imbalanced classes, where one class is significantly underrepresented. This can lead to biased models that perform poorly on the minority class. Techniques such as resampling or using different evaluation metrics may be needed.
+
+7. [Model Interpretability:]()
+
+Complex models, such as deep neural networks, can be difficult to interpret and explain. Engineers may struggle to provide meaningful explanations for model predictions, especially in regulated industries where interpretability is important.
+
+
+8. [Scalability:]()
+
+Engineers may face challenges when scaling ML and deep learning models to handle large datasets. Efficiently processing and analyzing big data often requires distributed computing, specialized tools, and cloud-based infrastructure.
+
+9. [Deployment and Maintenance:]()
+
+Deploying ML and deep learning models into production and maintaining them over time can be challenging. Engineers need to consider factors such as model monitoring, versioning, updating models as new data becomes available, and ensuring low-latency predictions in production environments.
+
+10. [Hardware Acceleration:]()
+
+Deep learning models, in particular, can be computationally intensive and may require hardware acceleration using GPUs or TPUs. Engineers may struggle with optimizing models to run efficiently on specialized hardware and managing the associated computational resources.
+
+
+**Next Apply cybersecurity at every stage of the model process.** 
+
+# More Resources.
+
+1. [Resource 1:](https://medium.com/python-and-machine-learning-pearls/top-10-machine-learning-challenges-and-how-to-overcome-them-ca5968f83cfb)
+
+2. [Resource 2:](https://github.com/kyegomez/tree-of-thoughts)
+
+3. [Resource 3:](https://www.ml4devs.com/articles/mlops-machine-learning-life-cycle/#machine-learning-life-cycle)
+
+
+
+
+
+
+
+
+
+
+
