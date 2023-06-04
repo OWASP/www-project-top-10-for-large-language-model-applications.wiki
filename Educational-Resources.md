@@ -33,6 +33,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Arxiv | Nicholas Carlini, et al | 14-Dec-20 | [Extracting Training Data from Large Language Models](https://arxiv.org/pdf/2012.07805.pdf) |
 | NCC Group | Chris Anley | 06-Jul-22 | [Practical Attacks on Machine Learning Systems](https://research.nccgroup.com/wp-content/uploads/2022/07/practical-attacks-on-ml.pdf) |
 | NCC Group | Jose Selvi | 5-Dec-22 | [Exploring Prompt Injection Attacks](https://research.nccgroup.com/2022/12/05/exploring-prompt-injection-attacks/) |
+| ? | Jing Yang et al | 23 May 2023 | [A Systematic Literature Review of Information Security in Chatbots ](https://www.mdpi.com/2076-3417/13/11/6355) |
 
 
 
