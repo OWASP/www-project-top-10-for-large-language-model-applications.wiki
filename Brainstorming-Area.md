@@ -390,7 +390,7 @@ _Scenario #2:_ A misconfiguration leads to compromise of a server within a share
 
 **Description:** 
 
-When will building our own LLM models at See-Docs & Thenavigo, will understanding the fundamentals is necessary to produce high-quality work. Here's a summary of my latest training course on AI. Machine Learning (ML) has transformed numerous industries, enabling businesses to extract valuable insights from vast amounts of data. However, implementing successful ML solutions comes with its own set of challenges. We will explore the top 10 challenges faced by ML practitioners and discuss strategies to overcome them.
+When will building our own LLM models at See-Docs & Thenavigo, will understanding the fundamentals will be necessary to produce high-quality work. Here's a summary of my latest training course on AI. Machine Learning (ML) has transformed numerous industries, enabling businesses to extract valuable insights from vast amounts of data. However, implementing successful ML solutions comes with its own set of challenges. We will explore the top 10 challenges faced by ML practitioners and discuss strategies to overcome them.
 
 1. [Data Quality:]()
 
