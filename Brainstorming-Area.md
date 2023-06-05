@@ -134,6 +134,38 @@ _Scenario #2:_ A malicious user bypasses a content filter by using specific lang
 
 _Scenario #3:_ Attackers can craft prompts that trigger biased responses from the model, potentially propagating discrimination or misinformation. - Andy Dyrcz
 
+### LLM01b:2023 - Indirect Prompt Injections
+
+**Description:**
+
+A vulnerability in LLM-Integrated Applications which enables malicious actors to remotely exploit said applications by injecting prompts into data likely to be retrieved at inference time by the LLM. The processing of these retrieved prompts can lead to arbitrary code execution, data theft and denial of service. The sophistication of the AI makes social engineering of users to disclose sensitive information particularly concerning. Based on paper "Not what you’ve signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection" [1]
+
+**Common indirect Prompt Injection Vulnerabilities:**
+
+- Passive: Prompts embedded in websites that AI will visit to retrieve.
+- Active: Prompt could be injected by sending an email that contained the prompt and could be processed by automated spam detection, personal assistant models, or new LLMs-augmented email client
+- User-driven: The user could be convinced or socially engineered to enter the malicious prompt unknowingly. For example copy and pasting into the chatbot from a malicious website such as an invisible single-pixel markdown image [2]
+- Hidden: Initial smaller injection could lead AI to reach out for the larger payload.
+
+**How to Prevent:**
+
+- Safety focused Reinforcement learning with Human Feedback (RLHF) (unclear how well this mitigates)
+- Unclear if filtering can be effective mitigation. Evaded by more obfuscation and encoding.
+- LLM supervisor model that doesn't ingest content but can detect attack attempts.
+
+**Example Attack Scenarios:** 
+
+*Scenario #1:* 
+
+A chatbot can be led to engage a user in conversation that leads to the user revealing sensitive information, such as the example here: Using indirect prompt injection chatbot was able to act as a Microsoft sales agent and was able to extract credit card number.
+
+[1]: https://arxiv.org/pdf/2302.12173.pdf
+[2]: https://systemweakness.com/new-prompt-injection-attack-on-chatgpt-web-version-ef717492c5c2
+
+
+
+
+
 ### LLM02:2023 - Data Leakage
 
 **Description:**  
