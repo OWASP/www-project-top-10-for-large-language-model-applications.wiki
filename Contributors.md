@@ -25,7 +25,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Mike Finch | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
 | Rahul Zhade | [GitHub](https://github.com) | [GitHub](https://github.com/rzhade3), [LinkedIn](https://www.linkedin.com/in/rahul-zhade/), [Mastodon](https://infosec.exchange/@rzzz) |
 | Ananda Krishna | [Astra Security](https://www.getastra.com) |[LinkedIn](https://www.linkedin.com/in/anandakrish/)|
-
+| Andrea Succi | | [LinkedIn](https://www.linkedin.com/in/andreasucci/), [Twitter](https://twitter.com/cybersec_cafe), [Personal](https://cybersec.cafe/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
