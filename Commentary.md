@@ -5,5 +5,5 @@ On this page you may include links to anything you write that is commentary rele
 | Rich Harang | May 24, 2023  | [Twitter Thread](https://twitter.com/rharang/status/1661473877623713793?s=20) | Comments on v0.1   |
 | [Emmanuel Guilherme Junior](https://www.linkedin.com/in/emmanuelgjr/) | May 25, 2023  | [LinkedIn Post](https://www.linkedin.com/pulse/owasp-top-10-large-language-model-applications-guilherme-junior/) | Comments on v0.1   |
 | Adam Shostack | May 30, 2023 | [AI-centric Top 10](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Adam's-suggested-top-10) | rewrite of 0.1 |
-| Andrea Succi | May 26, 2023 | [CybersecCafè LLM Top 10](https://cybersec.cafe/the-top-10-large-language-models-security-risks/) | CyberSecCafe LLM Top 10 |
-| Andrea Succi | May 31, 2023 | [[CybersecCafè LLM Top 10](https://cybersec.cafe/the-top-10-large-language-models-security-risks/](https://cybersec.cafe/owasp-vs-cybersec-cafes-llm-top-security-risks/)) | Comparative Analysis of OWASP 0.1 Top 10 and CyberSecCafe list |
+| Andrea Succi | May 26, 2023 | [CybersecCafè Top 10 LLM Security Risks](https://cybersec.cafe/the-top-10-large-language-models-security-risks/) | CyberSecCafe LLM Top 10 |
+| Andrea Succi | May 31, 2023 | [OWASP vs. Cybersec.Café’s LLM Top Security Risks](https://cybersec.cafe/the-top-10-large-language-models-security-risks/](https://cybersec.cafe/owasp-vs-cybersec-cafes-llm-top-security-risks/)) | Comparative Analysis of OWASP 0.1 Top 10 and CyberSecCafe list |
