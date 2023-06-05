@@ -26,6 +26,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Rahul Zhade | [GitHub](https://github.com) | [GitHub](https://github.com/rzhade3), [LinkedIn](https://www.linkedin.com/in/rahul-zhade/), [Mastodon](https://infosec.exchange/@rzzz) |
 | Ananda Krishna | [Astra Security](https://www.getastra.com) |[LinkedIn](https://www.linkedin.com/in/anandakrish/)|
 | Andrea Succi | | [LinkedIn](https://www.linkedin.com/in/andreasucci/), [Twitter](https://twitter.com/cybersec_cafe), [Personal](https://cybersec.cafe/) |
+| Nir Paz | | [LinkedIn](https://www.linkedin.com/in/paznir/), [Twitter](https://twitter.com/NirPaz), [Bluesky](https://bsky.app/profile/paz.bsky.social)|
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
