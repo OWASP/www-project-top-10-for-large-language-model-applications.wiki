@@ -27,7 +27,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ananda Krishna | [Astra Security](https://www.getastra.com) |[LinkedIn](https://www.linkedin.com/in/anandakrish/)|
 | Andrea Succi | | [LinkedIn](https://www.linkedin.com/in/andreasucci/), [Twitter](https://twitter.com/cybersec_cafe), [Personal](https://cybersec.cafe/) |
 | Nir Paz | | [LinkedIn](https://www.linkedin.com/in/paznir/), [Twitter](https://twitter.com/NirPaz), [Bluesky](https://bsky.app/profile/paz.bsky.social)|
-| Jinson Varghese Behanan | [Astra Security](https://www.getastra.com) | [LinkedIn](https://www.linkedin.com/in/JinsonVarghese), [Twitter](https://www.twitter.com/JinsonCyberSec), [GitHub](https://github.com/jinsonvarghese), [Website](https://www.jinsonvarghese.com) |
+| Jinson Varghese Behanan | [Astra Security](https://www.getastra.com) | [LinkedIn](https://www.linkedin.com/in/JinsonVarghese), [Twitter](https://www.twitter.com/JinsonCyberSec), [GitHub](https://github.com/jinsonvarghese), [Website](https://www.jinsonvarghese.com) | Eugene Tawiah | [Complex Technologies](https://www.complextech.com) | [LinkedIn](https://www.linkedin.com/in/eugenetawiah), [GitHub](https://github.com/etawiah), [Website](https://www.eugenetawiah.com) | 
 
 # Supporting Organizations
 
