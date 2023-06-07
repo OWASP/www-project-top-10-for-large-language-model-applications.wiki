@@ -30,6 +30,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Jinson Varghese Behanan | [Astra Security](https://www.getastra.com) | [LinkedIn](https://www.linkedin.com/in/JinsonVarghese), [Twitter](https://www.twitter.com/JinsonCyberSec), [GitHub](https://github.com/jinsonvarghese), [Website](https://www.jinsonvarghese.com) 
 | Eugene Tawiah | [Complex Technologies](https://www.complextech.com) | [LinkedIn](https://www.linkedin.com/in/eugenetawiah), [GitHub](https://github.com/etawiah), [Personal](https://www.eugenetawiah.com) |
 | Dr. Matteo Große-Kampmann | [AWARE7 GmbH](https://www.aware7.com) | [LinkedIn](https://www.linkedin.com/in/matteo-gro%C3%9Fe-kampmann/), [GitHub](https://github.com/awareseven), [Personal](https://lord-r3.github.io/) |
+| Bilal Siddiqui | [Trustwave SpiderLabs](https://www.trustwave.com/en-us/company/about-us/spiderlabs/) | [LinkedIn](https://www.linkedin.com/in/bilal-siddiqui-b857601a/), [Personal](https://bsssq.xyz/) |
 
 # Supporting Organizations
 
