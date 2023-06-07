@@ -468,6 +468,16 @@ Deep learning models, in particular, can be computationally intensive and may re
 
 **Next Apply cybersecurity at every stage of the model process.** 
 
+A few questions to ask yourself:
+
+* What are the most important assets to protect?
+* What are the layers of protection in place?
+* How do we know if we’ve been breached? How do we detect a breach?
+* What are our response plans in the event of an incident?
+* What is the board's role in the event of an incident?
+* What are our business recovery plans in the event of a cyber incident?
+* Is our cybersecurity investment enough?
+
 # More Resources.
 
 1. [Resource 1:](https://medium.com/python-and-machine-learning-pearls/top-10-machine-learning-challenges-and-how-to-overcome-them-ca5968f83cfb)
