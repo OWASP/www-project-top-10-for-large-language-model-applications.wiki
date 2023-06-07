@@ -61,6 +61,8 @@ _This seems to be a combination of "I have data which is unrelated or might have
 **Description:**  
 Excessive dependence on LLM-generated content without human oversight can result in harmful consequences.
 
+_I believe this is an important topic. I think this would need a more thorough description. Furthermore, as a countermeasure I would suggest adding a policy that defines how LLMs/GenAI is used within companies. This topic is difficult to tackle technical imho, as the discussion for the next item, which is related also details - Matteo Große-Kampmann_
+
 ### LLM05:2023 - Inadequate AI Alignment
 **Description:**  
 Failing to ensure that the LLM's objectives and behavior align with the intended use case, leading to undesired consequences or vulnerabilities.
@@ -88,6 +90,8 @@ LLMs reflect their training data, which usually include biased representations o
 
 _"...which may include biased representations..." and "...in that the biases are a result of data collection and inadequate data cleaning." maybe? -Rich Harang_ 
 
+_Except for the obvious discrimination potential here, is there a way this affects security? - Matteo_
+
 ### LLM08:2023 - Training Data Poisoning
 **Description:**  
 Maliciously manipulating training data or fine-tuning procedures to introduce vulnerabilities or backdoors into the LLM.
@@ -102,9 +106,12 @@ Failure to address 'traditional' appsec issues that apply to all systems, includ
 
 _This, IMO, can be split up and made much more actionable as well as accessible to "traditional" security folks.  Off the top of my head: Improper authorization between LLM and system components; inadequate input sanitization of user and third-party prompt content; inadequate output sanitization and validation of LLM results; inadequate parameterization of plugin inputs; inadequate controls on LLM training and/or fine-tuning data; use of uninspected / untrusted training data; use of an untrusted/unaudited foundation model; inadequate controls on training code and training process; inadequate controls on model storage and loading; inadequate logging of model input, output, and plugin calls; Improper delegation of authorization between users and components. - Rich Harang_
 
+_I am having trouble differentiating insure development from insecure development or is this just a typo in the header? - Matteo_
+
 ### LLM10:2023 - Insecure deployment
 **Description:**  
 Failing to properly isolate LLMs when they have access to external resources or sensitive systems, allowing for potential exploitation and unauthorized access.
+_Should this reference to some secure development procedures? - Matteo_
 
 ## Detail Pages
 
