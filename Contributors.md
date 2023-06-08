@@ -35,6 +35,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Eugene Neelou | | [LinkedIn](https://www.linkedin.com/in/eneelou/), [Twitter](https://twitter.com/eneelou) |
 | Ken Arora | [F5](https://www.f5.com/solutions/cybersecurity/) | [LinkedIn](https://www.linkedin.com/in/ken-arora-00b955/), [Github](https://github.com/kenarora) |
 | Larry Carson | | [LinkedIn](https://www.linkedin.com/in/larry-carson-8b2aa61/)|
+| Jason Haddix | [BuddoBot](https://buddobot.com/) | [LinkedIn](https://www.linkedin.com/in/jhaddix/) |
 
 # Supporting Organizations
 
