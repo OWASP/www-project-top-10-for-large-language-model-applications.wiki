@@ -32,6 +32,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Dr. Matteo Große-Kampmann | [AWARE7 GmbH](https://www.aware7.com) | [LinkedIn](https://www.linkedin.com/in/matteo-gro%C3%9Fe-kampmann/), [GitHub](https://github.com/awareseven), [Personal](https://lord-r3.github.io/) |
 | Bilal Siddiqui | [Trustwave SpiderLabs](https://www.trustwave.com/en-us/company/about-us/spiderlabs/) | [LinkedIn](https://www.linkedin.com/in/bilal-siddiqui-b857601a/), [Personal](https://bsssq.xyz/) |
 | Eugene Neelou | | [LinkedIn](https://www.linkedin.com/in/eneelou/), [Twitter](https://twitter.com/eneelou) |
+| Ken Arora | [F5](https://www.f5.com/solutions/cybersecurity) | [LinkedIn](https://www.linkedin.com/in/ken-arora-00b955/, [Github](https://github.com/kenarora) |
 
 # Supporting Organizations
 
