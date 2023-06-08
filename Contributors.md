@@ -34,6 +34,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Bilal Siddiqui | [Trustwave SpiderLabs](https://www.trustwave.com/en-us/company/about-us/spiderlabs/) | [LinkedIn](https://www.linkedin.com/in/bilal-siddiqui-b857601a/), [Personal](https://bsssq.xyz/) |
 | Eugene Neelou | | [LinkedIn](https://www.linkedin.com/in/eneelou/), [Twitter](https://twitter.com/eneelou) |
 | Ken Arora | [F5](https://www.f5.com/solutions/cybersecurity/) | [LinkedIn](https://www.linkedin.com/in/ken-arora-00b955/), [Github](https://github.com/kenarora) |
+| Larry Carson | | [LinkedIn](https://www.linkedin.com/in/larry-carson-8b2aa61/)|
 
 # Supporting Organizations
 
