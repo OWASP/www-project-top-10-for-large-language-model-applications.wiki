@@ -9,12 +9,12 @@ If you'd like to show your support and affiliation for this project, please add 
 | Leon Derczynski | [U Washington](https://www.uw.edu), [IT University Copenhagen](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/)|
 | Reza Rashidi | [HADESS](https://hadess.io/) | [LinkedIn](https://www.linkedin.com/in/rezaduty/), [GitHub](https://github.com/rezaduty) |
 | Brian Pendleton | [AVID](https://avidml.org) | [LinkedIn](https://www.linkedin.com/in/bwpen/) |
+| Guillaume Ehinger | [Google](https://about.google) | [LinkedIn](https://www.linkedin.com/in/gehinger/)
 | Nathan Hamiel | [Kudelski Security](https://kudelskisecurity.com) | [LinkedIn](https://www.linkedin.com/in/nathanhamiel/), [Twitter](https://twitter.com/nathanhamiel), [Mastodon](https://infosec.exchange/@nhamiel) |
 | Leonardo Shikida | [LinkedIn](https://www.linkedin.com/in/shikida/) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
 | James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
 | Amay Trivedi| | [LinkedIn](https://www.linkedin.com/in/amay-trivedi-machine-learning), [Github](https://www.github.com/amay1212) |
 | Sarah Thornton| [Red Hat](https://www.redhat.com/en) | [LinkedIn](https://www.linkedin.com/in/code-poet-sarah/), [Github](https://github.com/CodePoetSarah) |
-| Guillaume Ehinger | [Google](https://about.google) | [LinkedIn](https://www.linkedin.com/in/gehinger/)
 | Andy Dyrcz | [Linkfire](https://www.linkfire.com) | [LinkedIn](https://www.linkedin.com/in/adyrcz/), [Github](https://github.com/adyrcz) |
 | Andy Smith | | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Bio](https://www.sans.org/profiles/andy-smith/)|
 | Rich Harang | | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
