@@ -37,6 +37,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Larry Carson | | [LinkedIn](https://www.linkedin.com/in/larry-carson-8b2aa61/)|
 | Jason Haddix | [BuddoBot](https://buddobot.com/) | [LinkedIn](https://www.linkedin.com/in/jhaddix/) |
 | Itamar Golan | [Orca Security](https://orca.security) | [LinkedIn](https://www.linkedin.com/in/itamar-g1), [GitHub](https://github.com/itamargol/openai/), [Twitter](https://twitter.com/ItakGol?t=7TpWIZxdszI22K0eSkatjA&s=09/) |
+| GTKlondike | [AI Village](https://aivillage.org/) | [Twitter](https://twitter.com/GTKlondike), [YouTube](https://www.youtube.com/@NetsecExplained), [Personal](https://netsecexplained.com/) |
 
 # Supporting Organizations
 
