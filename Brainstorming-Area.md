@@ -500,7 +500,7 @@ A few questions to ask yourself:
 3. [Resource 3:](https://www.ml4devs.com/articles/mlops-machine-learning-life-cycle/#machine-learning-life-cycle)
 
 
-## Gavin's thoughts (@GTklondike)
+## Gavin's thoughts (@GTKlondike)
 1. What are we considering a "vulnerability"? I think we should define this more appropriately when it comes to LLMs in a security context. The original proposal (and the alternate version) include both: things that are vulnerabilities (in the traditional sense) and things that are part of the core functionality of an LLM (I would consider, not a vulnerability).
 2. Looking at LLM04 (Unauthorized Code Execution) and LLM05 (SSRF Vulnerabilities), both would fall under the same umbrella. Maybe OVERLY PERMISSIVE COMMAND EXECUTION or UNFILTERED COMMAND EXECUTION, or something to that effect. I've been seeing a number of CVEs coming out of LangChain where people have used LLMs and pointed them directly to an exec(); function. This needs to be called out.
 3. I'd also like to change LLM02 from Data Leakage to Sensitive Data Exposure. To be precise, LLM's don't "leak" data. They're statistical models that return information based on what they've seen in the past. So if one has seen my medical records, then it's possible it will be able to show that to someone else. The fix would be to not include sensitive information in the training data at all, and sanitize training data prior to fine tuning.
