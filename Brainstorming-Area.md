@@ -19,7 +19,7 @@ _This is an example comment.  Feel free to post your own suggestions anywhere in
 
 _Prompt injection feels like a technique rather than a vulnerability: with the correct inputs, attackers can manipulate the results of the model somehow, either to "jailbreak" it so that it produces inappropriate responses, or to produce specific text to trigger later workflows from "plugins". Edit2: I think this should be "Inadequate input filtering" upon further reflection. -Rich Harang_
 
-_I agree with Rich, prompt injection is not a vulnerability. Instead, these models respond based on statistically likely tokens. As a result, an attacker can create a clever prompt to disclose any information within the LLM itself. Developers should focus on placing proper trust boundaries to both not trust user input and to not trust LLM output. Additionally, developers should not provide the LLM access to sensitive information, with the assumption that an attacker can retrieve anything that the LLM has access to. -GTKlondike_
+_We should change this to either Broken Access Control or Security Misconfiguration, here's why: I agree with Rich, prompt injection is not a vulnerability in and of itself. Instead, these models respond based on statistically likely tokens. As a result, an attacker can create a clever prompt to disclose any information within the LLM itself, which would make this a trust boundary issue. Developers should focus on placing proper trust boundaries to both not trust user input and to not trust LLM output, since an attacker can manipulate the LLM output as well. Additionally, developers should not provide the LLM access to sensitive information, with the assumption that an attacker can retrieve anything that the LLM has access to. -GTKlondike_
 
 _**Subproject Proposal:**_
 _Prompt injection is a largely unsolved problem at the moment. This seems like a good topic for a focused subproject. I think there could be a few different goals for this subproject._
@@ -498,6 +498,13 @@ A few questions to ask yourself:
 2. [Resource 2:](https://github.com/kyegomez/tree-of-thoughts)
 
 3. [Resource 3:](https://www.ml4devs.com/articles/mlops-machine-learning-life-cycle/#machine-learning-life-cycle)
+
+
+## Gavin's thoughts (@GTklondike)
+1. What are we considering a "vulnerability"? I think we should define this more appropriately when it comes to LLMs in a security context. The original proposal (and the alternate version) include both: things that are vulnerabilities (in the traditional sense) and things that are part of the core functionality of an LLM (I would consider, not a vulnerability).
+2. Looking at LLM04 (Unauthorized Code Execution) and LLM05 (SSRF Vulnerabilities), both would fall under the same umbrella. Maybe OVERLY PERMISSIVE COMMAND EXECUTION or UNFILTERED COMMAND EXECUTION, or something to that effect. I've been seeing a number of CVEs coming out of LangChain where people have used LLMs and pointed them directly to an exec(); function. This needs to be called out.
+3. I'd also like to change LLM02 from Data Leakage to Sensitive Data Exposure. To be precise, LLM's don't "leak" data. They're statistical models that return information based on what they've seen in the past. So if one has seen my medical records, then it's possible it will be able to show that to someone else. The fix would be to not include sensitive information in the training data at all, and sanitize training data prior to fine tuning.
+
 
 
 
