@@ -19,6 +19,8 @@ _This is an example comment.  Feel free to post your own suggestions anywhere in
 
 _Prompt injection feels like a technique rather than a vulnerability: with the correct inputs, attackers can manipulate the results of the model somehow, either to "jailbreak" it so that it produces inappropriate responses, or to produce specific text to trigger later workflows from "plugins". Edit2: I think this should be "Inadequate input filtering" upon further reflection. -Rich Harang_
 
+_I agree with Rich, prompt injection is not a vulnerability. Instead, these models respond based on statistically likely tokens. As a result, an attacker can create a clever prompt to disclose any information within the LLM itself. Developers should focus on placing proper trust boundaries to both not trust user input and to not trust LLM output. Additionally, developers should not provide the LLM access to sensitive information, with the assumption that an attacker can retrieve anything that the LLM has access to. -GTKlondike_
+
 _**Subproject Proposal:**_
 _Prompt injection is a largely unsolved problem at the moment. This seems like a good topic for a focused subproject. I think there could be a few different goals for this subproject._
 * _Come up with some way to evaluate risk of prompt injection for various applications. Some applications will have a relatively low risk (e.g. chatbots) but other applications may consider this to be a high-risk vulnerability_
@@ -47,11 +49,15 @@ _I don't see a ton of mileage in distinguishing between training data for the fo
 
 _Rich, in a commercial context the fine-tuning data almost needs to be proprietary so that the organisation can add value to what the model is returning. Say you were building a model to provide tech support on a product family - the fine-tuning data might include the product manuals, knowledgebase, release notes, maybe even the issues tracker. - David Taylor_
 
+_I'd like to change LLM02 from Data Leakage to Sensitive Data Exposure. To be precise, LLM's don't "leak" data. They're statistical models that return information based on what they've seen in the past. So if one has seen my medical records, then it's possible it will be able to show that to someone else. The fix would be to not include sensitive information in the training data at all, and sanitize training data prior to fine tuning. Additionally, developers should place authorization controls outside of the LLM to ensure that both users and the LLM can only access sensitive information per the authenticated users level of access. -GTKlondike_
+
 ### LLM03:2023 - Hallucination
 **Description:**  
 LLMs confidently output tokens that look like real information, but are a result of the model combining information in ways that don't reflect reality. 
 
 _I'm concerned that this is less a LLM vulnerability and more "just how LLMs work" -- Rich Harang_
+
+_This is not a vulnerability. LLMs work based on responding with the statistically most likely tokens. As a result, it cannot always be factual. For example, if you ask it to draft a science article about scientists finding unicorns, it will draft that article. It will produce what looks like an article, with what look like citations. However, this is not "knowledge" and developers should not rely on LLMs to produce factual information. RE: Chinese Room Thought Experiment -GTKlondike_
 
 _I do not think this is a vulnerability. It can be combined with "Training Data Poisoning" which leads to LLM behavior changes -- Manjesh S_
 
