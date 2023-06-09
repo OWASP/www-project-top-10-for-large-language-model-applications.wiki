@@ -24,6 +24,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | BizPacReview | Terresa Monroe-Hamilton | 30-May-23 | [‘I was unaware’: NY attorney faces sanctions after using ChatGPT to write brief filled with ‘bogus’ citations](https://www.bizpacreview.com/2023/05/30/i-was-unaware-ny-attorney-faces-sanctions-after-using-chatgpt-to-write-brief-filled-with-bogus-citations-1363537/)  |
 | Washington Post | Pranshu Verma | 18-May-23 | [A professor accused his class of using ChatGPT, putting diplomas in jeopardy](https://www.washingtonpost.com/technology/2023/05/18/texas-professor-threatened-fail-class-chatgpt-cheating/)  |
 | Kudelski Security Research | Nathan Hamiel | 25-May-23 | [Reducing The Impact of Prompt Injection Attacks Through Design](https://research.kudelskisecurity.com/2023/05/25/reducing-the-impact-of-prompt-injection-attacks-through-design/)  |
+| AI Village | GTKlondike | 7-June-23 | [Threat Modeling LLM Applications](https://aivillage.org/large%20language%20models/threat-modeling-llm/) |
 
 
 ## Research Papers
@@ -35,6 +36,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | NCC Group | Jose Selvi | 5-Dec-22 | [Exploring Prompt Injection Attacks](https://research.nccgroup.com/2022/12/05/exploring-prompt-injection-attacks/) |
 | ? | Jing Yang et al | 23 May 2023 | [A Systematic Literature Review of Information Security in Chatbots ](https://www.mdpi.com/2076-3417/13/11/6355) |
 | Arxiv | Isaac et al | 18 April 2023 | [AI Product Security: A Primer for Developers](https://www.semanticscholar.org/reader/c72dda16d65c7fb19aad22af9d5bc03f409c9652)|
+| OpenAI | OpenAI | 15-Mar-23 | [GPT-4 Technical Report](https://cdn.openai.com/papers/gpt-4.pdf) |
 
 
 ## White Papers
