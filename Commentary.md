@@ -9,3 +9,4 @@ On this page you may include links to anything you write that is commentary rele
 | Andrea Succi | May 31, 2023 | [OWASP vs. Cybersec.Café’s LLM Top Security Risks](https://cybersec.cafe/owasp-vs-cybersec-cafes-llm-top-security-risks/) | Comparative Analysis of OWASP 0.1 Top 10 and CyberSecCafe list |
 | [HADESS](https://hadess.io) | Jun 1, 2023  | [Blog Post](https://hadess.io/owasp-top-10-for-large-language-model-applications/) | Comments on v0.1   |
 | Andrea Succi | June 5, 2023 | [Unveiling the Risk Landscape of LLMs](https://cybersec.cafe/unveiling-the-risk-landscape-of-llms/) | Proposal of an approach to create the Top 10 LLM security risk list |
+| GTKlondike | June 7, 2023 | [Threat Modeling LLM Applications](https://aivillage.org/large%20language%20models/threat-modeling-llm/) | A formal threat model of LLM applications |
