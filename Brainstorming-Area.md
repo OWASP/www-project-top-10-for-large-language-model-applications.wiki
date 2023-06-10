@@ -37,6 +37,14 @@ Welcome any thoughts on this.</em>
 [1]: https://arxiv.org/abs/2302.12173
 <em>-Thomas McCarthy</em>
 
+_I also feel a bit conflicted by the Prompt Injection as a vulnerability, and won't repeat many good reasons already posted above. Despite this, I'm a bit in favor of keeping it as the heading for these reasons related to communications / educational aspects:_
+* _It's already quite well established term and will recognizable by broader audience._
+* _As this is the Top 10 for LLMs and not for generic applications, prompt injection is a special characteristic vulnerability / attack vector of LLMs. Broken access control etc are the generic terms for these kind of issues, and I would mention that in the description while keeping the name/heading as it is._
+
+_So I would make sure the generic ideas of broken access control & misconfiguration are noted and explained as the underlying issues in the description._
+
+_-Otto Sulin_
+
 ### LLM02:2023 - Data Leakage
 **Description:**  
 Accidentally revealing sensitive information, proprietary algorithms, or other confidential details through the LLM's responses.
@@ -50,6 +58,8 @@ _I don't see a ton of mileage in distinguishing between training data for the fo
 _Rich, in a commercial context the fine-tuning data almost needs to be proprietary so that the organisation can add value to what the model is returning. Say you were building a model to provide tech support on a product family - the fine-tuning data might include the product manuals, knowledgebase, release notes, maybe even the issues tracker. - David Taylor_
 
 _I'd like to change LLM02 from Data Leakage to Sensitive Data Exposure. To be precise, LLM's don't "leak" data. They're statistical models that return information based on what they've seen in the past. So if one has seen my medical records, then it's possible it will be able to show that to someone else. The fix would be to not include sensitive information in the training data at all, and sanitize training data prior to fine tuning. Additionally, developers should place authorization controls outside of the LLM to ensure that both users and the LLM can only access sensitive information per the authenticated users level of access. -GTKlondike_
+
+_I agree with GTKlonkide that Sensitive Data Exposure would be more fitting. -Otto Sulin_
 
 ### LLM03:2023 - Hallucination
 **Description:**  
@@ -69,6 +79,10 @@ Excessive dependence on LLM-generated content without human oversight can result
 
 _I believe this is an important topic. I think this would need a more thorough description. Furthermore, as a countermeasure I would suggest adding a policy that defines how LLMs/GenAI is used within companies. This topic is difficult to tackle technical imho, as the discussion for the next item, which is related also details - Matteo Große-Kampmann_
 
+_I would more or less combine this with the Hallucination issue. The problem is that LLMs might be used naively and relied on too much, and due to known fact of hallucination or otherwise incorrect answers, the LLM-relying application might not be safe to use in some critical function like controlling physical infrastructure or making health related decisions without human oversight etc. I think this is different from alignment problems, which is a big topic of itself._
+
+_The heading could revised a bit, but not yet sure what would a better one. Some ideas from the top of my head are "Overreliance on LLMs" or "Lack of human oversight in critical tasks" or something. - Otto Sulin_
+
 ### LLM05:2023 - Inadequate AI Alignment
 **Description:**  
 Failing to ensure that the LLM's objectives and behavior align with the intended use case, leading to undesired consequences or vulnerabilities.
@@ -81,6 +95,14 @@ _I also agree, AI alignment is a huge sub field of AI research on its own and is
 
 _Agreed +2. The same holds for the next two categories. In general it feels like the other 7 categories over-index on security vulnerabilities, and these 3 categories lump together everything else into broad buckets. I suspect this is a function of the core group that proposed the current top-10 being heavy in MLSec. That flaw should be corrected by soliciting inputs from people from broad expertise._
 _As a guiding resource, I'd advise taking a look at the AI Vulnerability Database [taxonomy](https://avidml.org/taxonomy/) and other LLM taxonomies to estimate overindexed areas of the ML lifecycke attack surface. - Subho Majumdar_
+
+_AI alignment deals with goals & incentives, see e.g. [here](https://en.wikipedia.org/wiki/AI_alignment) -> the security/safety issue is about misaligned goals of model. The suggested "LLM04:2023 - Overreliance on LLM-generated Content" deals with how much we as developers trust the system to do its job reliably, securely and safely. We can have a perfectly aligned AI system, while still relying too much on its limited capabilities (e.g. control municipal water system without supervision, probably not a good idea at this point)._
+
+_ The controls are different also:_
+* _For AI alignment, the risk is controlled when the model is trained or sometimes when deployed, in case of e.g. system prompts._
+* _For reliance issues, it's more a question of restricting its use and assessing risks of using it for a given purpose_
+
+_- Otto Sulin_
 
 ### LLM06:2023 - Inexplicability
 **Description:**  
