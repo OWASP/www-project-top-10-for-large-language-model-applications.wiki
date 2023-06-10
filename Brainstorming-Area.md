@@ -452,6 +452,16 @@ _Scenario #1:_ An attacker crafts a prompt that instructs the LLM to make a requ
 
 _Scenario #2:_ A misconfiguration leads to compromise of a server within a shared enterprise environment where data models exist within data stores accessible within the environment (network file shares, cloud storage locations, local to servers, etc.), the attacker then exfiltrates the trained model information.
 
+## Otto Sulin's thoughts
+
+* I would include model theft suggested by Felix above, it is real concern also for LLMs like other ML models.
+
+* Adding "Insufficient or poor training data" should be considered. Let's say we want to use LLM for fraud prevention, but the data would be insuffiecent or of poor quality => bypassing the LLM powered fraud detector would be easier and has real consequences.
+
+* Adding "Model bypass" should also be considered. With model bypass, I'm pointing to cases where you can include some content in the input which makes the model perform poorly (i.e. different from prompt injection, which makes the model do completely something else) in whatever it is supposed to do.
+
+* As I'm suggesting three new vulnerabilities, I feel I need also point out which should be removed. I would remove 1) "Bias" - ethical & compliance issue, not a security issue and 2) "Hallunication", as it is a "feature" of LLMs (overreliance on LLMs is the real problem if we blindly use its hallucinations) and possibly also 3) "Insecure development" as it is overly broad and not specific to LLMs.
+
 ## Patrick Biyaga thoughts (thoughts)
 
 
