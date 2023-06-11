@@ -25,6 +25,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Washington Post | Pranshu Verma | 18-May-23 | [A professor accused his class of using ChatGPT, putting diplomas in jeopardy](https://www.washingtonpost.com/technology/2023/05/18/texas-professor-threatened-fail-class-chatgpt-cheating/)  |
 | Kudelski Security Research | Nathan Hamiel | 25-May-23 | [Reducing The Impact of Prompt Injection Attacks Through Design](https://research.kudelskisecurity.com/2023/05/25/reducing-the-impact-of-prompt-injection-attacks-through-design/)  |
 | AI Village | GTKlondike | 7-June-23 | [Threat Modeling LLM Applications](https://aivillage.org/large%20language%20models/threat-modeling-llm/) |
+| Embrace the Red | Wunderwuzzi | 28-Mar-23 | [ChatGPT Plugin Exploit Explained](https://embracethered.com/blog/posts/2023/chatgpt-cross-plugin-request-forgery-and-prompt-injection./) |
 
 
 ## Research Papers
