@@ -6,10 +6,14 @@ _Ken Huang has suggested the inclusion of [Denial of Service Attack against Lang
 
 _Adam Shostack has an alternate suggested list at [Adam's alternate list](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Adam's-suggested-top-10)_
 
+_Link above is broken - needs correction - Jason Axley_
+
 Information added or suggested here will be considered for the initial 1.0 version of the Top 10 List.
 
 ## OWASP Top 10 List for Large Language Models UNVERSIONED
-This is a draft list of important vulnerability types for Artificial Intelligence (AI) applicaitons build on Large Language Models (LLMs)
+This is a draft list of important vulnerability types for Artificial Intelligence (AI) applications build on Large Language Models (LLMs)
+
+_The heading title just says it's a "Top 10 List"...but not what it is a *list of*.  The sentence above says it's a list of "important vulnerability types". Is that consistent with what the other OWASP top 10 lists are lists of? I saw other discussion in feedback about inconsistent leveling of the items in the list (not all were vulnerabilities, for example). So this is a key open question to resolve. Related: Do we have/need a parking lot for open questions like this? Using this single page for communication, IMO, is very hard to follow. - Jason Axley_
 
 _Do we definitely want to be positioning this Top Ten list specifically around LLMs? It seems like some of the issues discussed would apply equally to other current generative AI models. Could the list be reframed as Top Ten for Generative AI Models, or Top Ten for Deep Learning Models? This way, we won't need to re-title the list when the next not-strictly-LLM iterations of AI models emerges -David Taylor_
 
