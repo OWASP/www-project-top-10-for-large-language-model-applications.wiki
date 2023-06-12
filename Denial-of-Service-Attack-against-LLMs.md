@@ -1,6 +1,4 @@
 
-# Denial of Service Attack against Language Learning Models (LLM)
-
 The potential for a Denial of Service (DoS) attack by manipulating the context window of Language Learning Models (LLMs) is a significant security concern that warrants inclusion in the OWASP Top 10 list of LLM vulnerabilities. This is due to the increasing prevalence of LLMs in various applications, the resource-intensive nature of these models, the unpredictability of user input, and a general lack of awareness among developers about this potential vulnerability.
 
 ## Understanding the Context Window in LLM
