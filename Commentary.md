@@ -10,3 +10,4 @@ On this page you may include links to anything you write that is commentary rele
 | [HADESS](https://hadess.io) | Jun 1, 2023  | [Blog Post](https://hadess.io/owasp-top-10-for-large-language-model-applications/) | Comments on v0.1   |
 | Andrea Succi | June 5, 2023 | [Unveiling the Risk Landscape of LLMs](https://cybersec.cafe/unveiling-the-risk-landscape-of-llms/) | Proposal of an approach to create the Top 10 LLM security risk list |
 | GTKlondike | June 7, 2023 | [Threat Modeling LLM Applications](https://aivillage.org/large%20language%20models/threat-modeling-llm/) | A formal threat model of LLM applications |
+| Ken Huang | June 11, 2023 | [LLM-Powered Applications’ Architecture Patterns and Security Controls](https://medium.com/@kenhuangus/llm-powered-applications-architecture-patterns-and-security-controls-7a153c3ec9f4) | Discuss commonly used LLM architecture pattern and security controls |
