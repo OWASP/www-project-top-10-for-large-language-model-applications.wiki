@@ -5,6 +5,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Medium | Ken Huang | 11-Jun-23 | [LLM-Powered Applications’ Architecture Patterns and Security Controls](https://kenhuangus.medium.com/llm-powered-applications-architecture-patterns-and-security-controls-7a153c3ec9f4/) |
 | Wired | Matt Burgess | 13-Apr-23 | [The Hacking of ChatGPT Is Just Getting Started](https://www.wired.com/story/chatgpt-jailbreak-generative-ai-hacking/) |
 | The Math Company | Arjun Menon | 23-Jan-23 | [Data Poisoning and Its Impact on the AI Ecosystem](https://themathcompany.com/blog/data-poisoning-and-its-impact-on-the-ai-ecosystem) |
 | IEEE Spectrum | Payal Dhar | 24-Mar-23 | [Protecting AI Models from “Data Poisoning”](https://spectrum.ieee.org/ai-cybersecurity-data-poisoning) |
