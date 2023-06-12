@@ -2,6 +2,8 @@ This page is an open brainstorming area.  It's seeded with the "0.1" original ve
 
 **If you'd like to try a major revision on the list (rather than adding commentary), feel free to create another page and add a link on the [Commentary](commentary) page.**
 
+_Ken Huang has suggested the inclusion of [Denial of Service Attack against Language Learning Models](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Denial-of-Service-Attack-against-Language-Learning-Models-(LLM)) in the top 10 and listed reasons_
+
 _Adam Shostack has an alternate suggested list at [Adam's alternate list](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Adam's-suggested-top-10)_
 
 Information added or suggested here will be considered for the initial 1.0 version of the Top 10 List.
