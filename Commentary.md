@@ -12,6 +12,6 @@ On this page you may include links to anything you write that is commentary rele
 | GTKlondike | June 7, 2023 | [Threat Modeling LLM Applications](https://aivillage.org/large%20language%20models/threat-modeling-llm/) | A formal threat model of LLM applications |
 | Ken Huang | June 11, 2023 | [LLM-Powered Applications’ Architecture Patterns and Security Controls](https://medium.com/@kenhuangus/llm-powered-applications-architecture-patterns-and-security-controls-7a153c3ec9f4) | Discuss commonly used LLM architecture pattern and security controls |
 | Ken Huang | June 11, 2023 | [Inclusion of DoS attack against LLMs in the Top 10 list](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Denial-of-Service-Attack-against-LLMs) | Discuss the reason why this needs to be included, attack scenarios, and countermeasures|
-
-
+| Vishwas Manral | June 14, 2023 | [Inclusion of Model Tuning attack in the Top 10 list](https://arxiv.org/abs/2305.00944) | Instruction tuning using already trained models with prompt and expected output affects the model output greatly even with tuning data poisoning|
+| Vishwas Manral | June 14, 2023 | [Inclusion of Hallucination squatting in the Top 10 list](https://www.scmagazine.com/news/emerging-technology/ai-package-hallucination-malicious-code-developer-environments) | While may be a short term issue, its easy to get Generative AI tools to hallucinate and even provide links to sites that do not exist. This allows adversaries to squat those sites and spread Malware |
 
