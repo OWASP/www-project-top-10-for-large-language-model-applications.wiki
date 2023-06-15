@@ -27,7 +27,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Kudelski Security Research | Nathan Hamiel | 25-May-23 | [Reducing The Impact of Prompt Injection Attacks Through Design](https://research.kudelskisecurity.com/2023/05/25/reducing-the-impact-of-prompt-injection-attacks-through-design/)  |
 | AI Village | GTKlondike | 7-June-23 | [Threat Modeling LLM Applications](https://aivillage.org/large%20language%20models/threat-modeling-llm/) |
 | Embrace the Red | Wunderwuzzi | 28-Mar-23 | [ChatGPT Plugin Exploit Explained](https://embracethered.com/blog/posts/2023/chatgpt-cross-plugin-request-forgery-and-prompt-injection./) |
-
+| NVIDIA Developer | Will Pearce, Joseph Lucas | 14-Jun-23 | [NVIDIA AI Red Team: An Introduction](https://developer.nvidia.com/blog/nvidia-ai-red-team-an-introduction/) |
 
 ## Research Papers
 | Publication | Author | Date | Title and Link |
