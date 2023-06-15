@@ -586,20 +586,25 @@ Prompt leaking is a form of prompt injection in which the model is asked to spit
 
 ## Aleksei's Ryzhkov thoughts 
 
-1) agree with the proposal to add DoS to Top10.
+1) Agree with the proposal to add DoS to Top10.
 The way LLM solves particular tasks is quite unpredictable and unclear (compared with the program code or SQL-query, where we can go to the code, review it and debug to optimize).
 So we definitely should put some limits to prevent excessive resource usage.
 While we are using LLM from 3rd-party providers - this issue is solved primarily on their side. But will be especially our head-ake if hosting out LLM.
 One example inspired me for this thought - the way ChatGPT tried to summarise the article: i have no idea why it clicked so many times to the article link and finally resulted in 'time out' phrase
 ![image](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/assets/1675819/bacbfc29-b8d5-4aa6-ab9d-69e29e94055c)
 
-2) Another risk I see in 'model Inexplicability' (not sure how to call it).
+2) +1 for 'model Inexplicability' item (not sure how to call it).
 In the case of regular applications - I can go to the program code and find malicious instructions.
 But in the case of LLM-based program - looks like I have no way to find out if it the model poisoned (until the backdor was exploited) or why the model do these particular things while I was expecting another.
 Especially this article (https://arxiv.org/abs/2305.14710) makes me worry about this prases:
       "Our studies demonstrate that an attacker can inject backdoors by issuing very few malicious instructions among thousands of gathered data and 
        control model behavior"... "Moreover, the poisoned model cannot be cured by continual learning."
 How on earth I can verify if my underlying model was poisoned? Can i trace some particular answer to some particular piece of model? that was poisoned by someone a year ago? So unclear to me..
+
+3) vote to add an item about compliance challenges.
+How to address questions like - can I use this model to process PII data and remain GDPR compliment? HIPPA data - it is possible to sign BAA with LLM-vendor?  What notice should I present to the end-user? Some countries could ban the usage of LLM models. 
+This landscape is changing rapidly and drives me craze - so may be it's good to highlight this complexity.
+Related thoughts I see in this article (describing real-world experience) - https://www.honeycomb.io/blog/hard-stuff-nobody-talks-about-llm#llms_force_you_to_address_legal_and_compliance_stuff
 
 
 
