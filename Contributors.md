@@ -13,7 +13,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Brian Pendleton | [AVID](https://avidml.org) | [LinkedIn](https://www.linkedin.com/in/bwpen/) |
 | Guillaume Ehinger | [Google](https://about.google) | [LinkedIn](https://www.linkedin.com/in/gehinger/)
 | Nathan Hamiel | [Kudelski Security](https://kudelskisecurity.com) | [LinkedIn](https://www.linkedin.com/in/nathanhamiel/), [Twitter](https://twitter.com/nathanhamiel), [Mastodon](https://infosec.exchange/@nhamiel) |
-| Leonardo Shikida | [LinkedIn](https://www.linkedin.com/in/shikida/) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
+| Leonardo Shikida | [IBM](https://www.ibm.com) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
 | James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
 | Amay Trivedi| | [LinkedIn](https://www.linkedin.com/in/amay-trivedi-machine-learning), [Github](https://www.github.com/amay1212) |
 | Sarah Thornton| [Red Hat](https://www.redhat.com/en) | [LinkedIn](https://www.linkedin.com/in/code-poet-sarah/), [Github](https://github.com/CodePoetSarah) |
