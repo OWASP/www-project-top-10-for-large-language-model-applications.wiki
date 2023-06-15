@@ -533,7 +533,8 @@ A few questions to ask yourself:
 
 Taking a look at what's already been shared in this area, I don't recall seeing these points raised. Perhaps they were raised elsewhere. Perhaps with overlap this can be seen as categories in an attempt to organize potential vulns and threats.
 
-_** 1. Adversarial Attacks: **_When an attacker deliberately manipulates the input to an LLM to produce a specific desired response or to cause the model to malfunction. Note: I don't mean prompt injection as this has already been mentioned. The goal here is not to bypass filters or manipulate the LLM's behavior, but to cause it to output incorrect or harmful information.
+_** 1. Adversarial Attacks: **_
+When an attacker deliberately manipulates the input to an LLM to produce a specific desired response or to cause the model to malfunction. Note: I don't mean prompt injection as this has already been mentioned. The goal here is not to bypass filters or manipulate the LLM's behavior, but to cause it to output incorrect or harmful information.
 
 2. Reverse Engineering: Attempts to understand the underlying functionality of an LLM with the goal of exploiting it. Successful attempts could result in revealing proprietary algorithms or understanding how to manipulate the LLM's responses.
 
