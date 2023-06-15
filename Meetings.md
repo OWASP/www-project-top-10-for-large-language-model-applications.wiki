@@ -1,20 +1,15 @@
 # Upcoming Meetings
 
-**Next meeting on June 15th at 9am pacific.** 
+**Next meeting on June 29th at 9am pacific.** 
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40"><div align="center" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">
+Zoom info coming soon
 
-Meeting URL: | https://contrastsecurity.zoom.us/j/99145230636?pwd=ODJHTWttQkR6b1MwVXhjK3RSUEVUUT09&from=addon
--- | --
-Meeting ID: | 991 4523 0636
-Passcode: | 547826
-
-</div></html>
 
 # Previous Meeting Records
+June 15th, 2023: Meeting 2
+* [Meeting Recording](https://youtu.be/PbNtgJelQnw)
+* [Slide Deck](https://docs.google.com/presentation/d/1mKSnpw7kWt0ZMpni34kkRTu_hCSy0F7uW_2hN1WGL1s/edit?usp=sharing)
+
 
 May 31st, 2023: Project Kick-off
 * [Meeting Recording](https://youtu.be/g9PywhP4bLo)
