@@ -529,18 +529,17 @@ A few questions to ask yourself:
 * What are our business recovery plans in the event of a cyber incident?
 * Is our cybersecurity investment enough?
 
-## Eugene Tawiah's thoughts ## 
+## **Eugene Tawiah's thoughts** ## 
 
-Taking a look at what's already been shared in this area, I don't recall seeing these points raised. Perhaps they were raised elsewhere. Perhaps with overlap this can be seen as categories in an attempt to organize potential vulns and threats.
+_Taking a look at what's already been shared in this area, I don't recall seeing these points raised. Perhaps they were raised elsewhere. Perhaps with overlap this can be seen as categories in an attempt to organize potential vulns and threats._
 
-_** 1. Adversarial Attacks: **_
-When an attacker deliberately manipulates the input to an LLM to produce a specific desired response or to cause the model to malfunction. Note: I don't mean prompt injection as this has already been mentioned. The goal here is not to bypass filters or manipulate the LLM's behavior, but to cause it to output incorrect or harmful information.
+1. **Adversarial Attacks:** When an attacker deliberately manipulates the input to an LLM to produce a specific desired response or to cause the model to malfunction. Note: I don't mean prompt injection as this has already been mentioned. The goal here is not to bypass filters or manipulate the LLM's behavior, but to cause it to output incorrect or harmful information.
 
-2. Reverse Engineering: Attempts to understand the underlying functionality of an LLM with the goal of exploiting it. Successful attempts could result in revealing proprietary algorithms or understanding how to manipulate the LLM's responses.
+2. **Reverse Engineering:** Attempts to understand the underlying functionality of an LLM with the goal of exploiting it. Successful attempts could result in revealing proprietary algorithms or understanding how to manipulate the LLM's responses.
 
-3. Resource Exhaustion: Remember DoS? An attacker can overload the LLM's computational resources. Successful attempts could slow down, increase cost, or disrupt the services provided by the LLM. 
+3. **Resource Exhaustion:** Remember DoS? An attacker can overload the LLM's computational resources. Successful attempts could slow down, increase cost, or disrupt the services provided by the LLM. 
 
-4. Privacy Erosion: The potential for an LLM to infringe on privacy by storing, processing, or revealing sensitive information, beyond what is covered by data leakage.
+4. **Privacy Erosion:** The potential for an LLM to infringe on privacy by storing, processing, or revealing sensitive information, beyond what is covered by data leakage.
 
 5. Inference Attacks: An adversary can infer sensitive information from the outputs of an LLM, such as guessing the training data based on the LLM's responses.
 
