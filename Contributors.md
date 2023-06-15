@@ -7,6 +7,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Steve Wilson | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
 | Ads Dawson | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Vishwas Manral | [Precize](https://precize.io) | [LinkedIn](https://www.linkedin.com/in/vishwasmanral/), [GitHub](https://github.com/vishwasmanral) |
+| Jeff Williams | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/planetlevel/), [Twitter](https://twitter.com/planetlevel), [GitHub](https://github.com/planetlevel) |
 | Leon Derczynski | [U Washington](https://www.uw.edu), [IT University Copenhagen](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/)|
 | Reza Rashidi | [HADESS](https://hadess.io/) | [LinkedIn](https://www.linkedin.com/in/rezaduty/), [GitHub](https://github.com/rezaduty) |
 | Brian Pendleton | [AVID](https://avidml.org) | [LinkedIn](https://www.linkedin.com/in/bwpen/) |
