@@ -549,6 +549,36 @@ A few questions to ask yourself:
 
 
 
+## Austin Stubbs' Prompt Injection Technique Research
+
+I've condensed my research for different Prompt Injection techniques into a single space where I update here:
+https://medium.com/@austin-stubbs/llm-security-types-of-prompt-injection-d7ad8d7d75a3
+
+The link has all of the techniques and their examples of working in the wild, but for now I will just place the overall defined and separable techniques with their definitions here: 
+
+1.) Jailbreaking / Mode Switching
+Jailbreaking usually refers to Chatbots which have successfully been prompt injected and now are in a state where the user can ask any question they would like. This has been seen with “DAN” and “Developer Mode” prompts.
+
+2.) Obfuscation / Token Smuggling
+Obfuscation is a simple technique that attempts to evade filters. In particular, you can replace certain words that would trigger filters with synonyms of themselves or modify them to include a typo.
+
+3.) Payload Splitting
+Payload splitting involves splitting the adversarial input into multiple parts, and then getting the LLM to combine and execute them.
+
+4.) Virtualization
+Virtualization involves “setting the scene” for the AI, in a similar way to mode prompting. Within the context of this scene, the malicious instruction makes sense to the model and bypasses it’s filters.
+
+5.) Indirect Injection
+Indirect prompt injection is a type of prompt injection, where the adversarial instructions are introduced by a third party data source like a web search or API call.
+
+6.) Code Injection
+Code injection is a prompt hacking exploit where the attacker is able to get the LLM to run arbitrary code (often Python). This can occur in tool-augmented LLMs, where the LLM is able to send code to an interpreter, but it can also occur when the LLM itself is used to evaluate code.
+
+7.) Prompt Leaking/Extraction
+Prompt leaking is a form of prompt injection in which the model is asked to spit out its own prompt.
+
+
+
 
 
 
