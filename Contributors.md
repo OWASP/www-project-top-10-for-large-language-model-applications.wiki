@@ -44,6 +44,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ken Huang | [DistributedApps.ai](https://distributedapps.ai/) | [LinkedIn](https://www.linkedin.com/in/kenhuang8), [GitHub](https://github.com/kenhuangus), [Twitter](https://twitter.com/kenhuangus) |
 | John Sotiropoulos | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro), [Twitter](https://twitter.com/johnsotiro) |
 | Dan Frommer | | [LinkedIn](https://www.linkedin.com/in/dan-frommer/) |
+| Aleksei Ryzhkov | [EPAM](https://www.epam.com/) | [LinkedIn](https://www.linkedin.com/in/aleksei-ryzhkov/) |
 
 # Supporting Organizations
 
