@@ -468,7 +468,7 @@ _Scenario #2:_ A misconfiguration leads to compromise of a server within a share
 
 * As I'm suggesting three new vulnerabilities, I feel I need also point out which should be removed. I would remove 1) "Bias" - ethical & compliance issue, not a security issue and 2) "Hallucination", as it is a "feature" of LLMs (overreliance on LLMs is the real problem if we blindly use its hallucinations) and possibly also 3) "Insecure development" as it is overly broad and not specific to LLMs.
 
-## Patrick Biyaga thoughts (thoughts)
+## Patrick Biyaga contribution (start)
 
 
 **Description:** 
@@ -538,6 +538,10 @@ A few questions to ask yourself:
 * What is the board's role in the event of an incident?
 * What are our business recovery plans in the event of a cyber incident?
 * Is our cybersecurity investment enough?
+
+## Patrick Biyaga contribution (end)
+
+
 
 ## **Eugene Tawiah's thoughts** ## 
 
