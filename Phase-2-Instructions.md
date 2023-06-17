@@ -32,4 +32,5 @@ Thank you for your contributions to this important initiative. We're looking for
 Thank you for your efforts and involvement!
 
 Steve Wilson
+
 Project Lead, OWASP Top 10 for LLM Applications
