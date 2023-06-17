@@ -53,7 +53,6 @@ While this project is vendor neutral, we welcome any organizations who would lik
 
 *  [Contrast Security](https://www.contrastsecurity.com/)
 *  [HADESS](https://hadess.io/)
-*  [See-Docs & Thenavigo](https://www.thenavigo.com/)
 *  [KLAVAN](https://www.klavansecurity.com/)
 *  [Astra Security](https://www.getastra.com/)
 *  [AWARE7 GmbH](https://www.aware7.com/)
