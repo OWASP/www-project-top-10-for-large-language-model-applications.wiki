@@ -29,5 +29,7 @@ For more details on this phase, please refer to the recording from Meeting 2 of 
 
 Thank you for your contributions to this important initiative. We're looking forward to seeing what we can accomplish together during this phase!
 
-Best regards,
-[Your Name]
+Thank you for your efforts and involvement!
+
+Steve Wilson
+Project Lead
