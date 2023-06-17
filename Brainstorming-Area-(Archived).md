@@ -1,6 +1,5 @@
-This page is an open brainstorming area.  It's seeded with the "0.1" original version of the Top 10 list.  In this area, anyone may leave comments or make additions (please don't delete items or other's comments).  Feel free to flesh out ideas around the original 10 vulnerability types, or even propose new or modified vulnerability types at the bottom of the document.  Feel free to include links to other relevant information as needed.  **Add any comments or links to this page!  Put your comments in Italics so it's easier to recognize them. Include your name next to the comment**
+This page is now archival.  It was created for the Phase 1 brainstorming.  Please don't add more content here, but do review this as you move into Phase 2 activities.  If you'd like contribute to Phase 2, please see the [Phase 2 Instructions](Phase-2-Instructions) page.
 
-**If you'd like to try a major revision on the list (rather than adding commentary), feel free to create another page and add a link on the [Commentary](commentary) page.**
 
 _Ken Huang has suggested the inclusion of [Denial of Service Attack against Language Learning Models](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Denial-of-Service-Attack-against-Language-Learning-Models-(LLM)) in the top 10 and listed reasons_
 
@@ -8,7 +7,7 @@ _Adam Shostack has an alternate suggested list at [Adam's alternate list](https:
 
 _Link above is broken - needs correction - Jason Axley_
 
-Information added or suggested here will be considered for the initial 1.0 version of the Top 10 List.
+Information added or suggested here will be considered for the 0.5 version of the Top 10 List.
 
 ## OWASP Top 10 List for Large Language Models UNVERSIONED
 This is a draft list of important vulnerability types for Artificial Intelligence (AI) applications build on Large Language Models (LLMs)
