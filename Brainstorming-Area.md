@@ -3,9 +3,8 @@
 
 _Ken Huang has suggested the inclusion of [Denial of Service Attack against Language Learning Models](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Denial-of-Service-Attack-against-Language-Learning-Models-(LLM)) in the top 10 and listed reasons_
 
-_Adam Shostack has an alternate suggested list at [Adam's alternate list](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Adam's-suggested-top-10)_
+_Adam Shostack has an alternate suggested list at [Adam's alternate list](An-alternate-top-10)
 
-_Link above is broken - needs correction - Jason Axley_
 
 Information added or suggested here will be considered for the 0.5 version of the Top 10 List.
 
