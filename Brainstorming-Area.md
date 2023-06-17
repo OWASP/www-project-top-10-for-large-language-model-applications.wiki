@@ -468,7 +468,7 @@ _Scenario #2:_ A misconfiguration leads to compromise of a server within a share
 
 * As I'm suggesting three new vulnerabilities, I feel I need also point out which should be removed. I would remove 1) "Bias" - ethical & compliance issue, not a security issue and 2) "Hallucination", as it is a "feature" of LLMs (overreliance on LLMs is the real problem if we blindly use its hallucinations) and possibly also 3) "Insecure development" as it is overly broad and not specific to LLMs.
 
-## Patrick Biyaga contribution (start)
+## Patrick Biyaga contribution-See-Docs & Thenavigo (start)
 
 
 **Description:** 
@@ -517,7 +517,7 @@ Deploying ML and deep learning models into production and maintaining them over 
 Deep learning models, in particular, can be computationally intensive and may require hardware acceleration using GPUs or TPUs. Engineers may struggle with optimizing models to run efficiently on specialized hardware and managing the associated computational resources.
 
 
-# More Resources.
+# More Thoughts on ML/AI and Cybersecurity.
 
 1. [Resource 1:](https://medium.com/python-and-machine-learning-pearls/top-10-machine-learning-challenges-and-how-to-overcome-them-ca5968f83cfb)
 
@@ -539,7 +539,7 @@ A few questions to ask yourself:
 * What are our business recovery plans in the event of a cyber incident?
 * Is our cybersecurity investment enough?
 
-## Patrick Biyaga contribution (end)
+## Contribution-See-Docs & Thenavigo (end)
 
 
 
