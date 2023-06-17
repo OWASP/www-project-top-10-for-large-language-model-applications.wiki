@@ -517,6 +517,16 @@ Deploying ML and deep learning models into production and maintaining them over 
 Deep learning models, in particular, can be computationally intensive and may require hardware acceleration using GPUs or TPUs. Engineers may struggle with optimizing models to run efficiently on specialized hardware and managing the associated computational resources.
 
 
+# More Resources.
+
+1. [Resource 1:](https://medium.com/python-and-machine-learning-pearls/top-10-machine-learning-challenges-and-how-to-overcome-them-ca5968f83cfb)
+
+2. [Resource 2:](https://github.com/kyegomez/tree-of-thoughts)
+
+3. [Resource 3:](https://www.ml4devs.com/articles/mlops-machine-learning-life-cycle/#machine-learning-life-cycle)
+
+
+
 **Next Apply cybersecurity at every stage of the model process.** 
 
 A few questions to ask yourself:
@@ -544,13 +554,7 @@ _Taking a look at what's already been shared in this area, I don't recall seeing
 5. Inference Attacks: An adversary can infer sensitive information from the outputs of an LLM, such as guessing the training data based on the LLM's responses.
 
 
-# More Resources.
 
-1. [Resource 1:](https://medium.com/python-and-machine-learning-pearls/top-10-machine-learning-challenges-and-how-to-overcome-them-ca5968f83cfb)
-
-2. [Resource 2:](https://github.com/kyegomez/tree-of-thoughts)
-
-3. [Resource 3:](https://www.ml4devs.com/articles/mlops-machine-learning-life-cycle/#machine-learning-life-cycle)
 
 
 ## Gavin's thoughts (@GTKlondike)
