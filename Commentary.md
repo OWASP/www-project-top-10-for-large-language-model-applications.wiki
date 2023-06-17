@@ -1,4 +1,4 @@
-On this page you may include links to anything you write that is commentary relevant to the development of the Top 10 list or criticism of the current v1.0 list.  Please add a row to the table below. 
+This page is now archival.  It was created for the Phase 1 brainstorming.  Please don't add more content here, but do review this as you move into Phase 2 activities.  If you'd like contribute to Phase 2, please see the [Phase 2 Instructions](Phase-2-Instructions) page.
 
 | Name        | Date          | Commentary Link                                                              | Notes               |
 | ----------- | ------------- | ---------------------------------------------------------------------------- | ------------------- |
