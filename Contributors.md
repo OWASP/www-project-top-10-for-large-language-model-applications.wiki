@@ -15,6 +15,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Nathan Hamiel | [Kudelski Security](https://kudelskisecurity.com) | [LinkedIn](https://www.linkedin.com/in/nathanhamiel/), [Twitter](https://twitter.com/nathanhamiel), [Mastodon](https://infosec.exchange/@nhamiel) |
 | Leonardo Shikida | [IBM](https://www.ibm.com) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
 | James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
+| Will Chilcutt | [Yahoo](https://www.yahooinc.com/) | [LinkedIn](https://www.linkedin.com/in/willchilcutt/) |
 | Amay Trivedi| | [LinkedIn](https://www.linkedin.com/in/amay-trivedi-machine-learning), [Github](https://www.github.com/amay1212) |
 | Sarah Thornton| [Red Hat](https://www.redhat.com/en) | [LinkedIn](https://www.linkedin.com/in/code-poet-sarah/), [Github](https://github.com/CodePoetSarah) |
 | Andy Dyrcz | [Linkfire](https://www.linkfire.com) | [LinkedIn](https://www.linkedin.com/in/adyrcz/), [Github](https://github.com/adyrcz) |
