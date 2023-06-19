@@ -58,3 +58,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Astra Security](https://www.getastra.com/)
 *  [AWARE7 GmbH](https://www.aware7.com/)
 *  [iFood](https://www.ifood.com.br/)
+*  [Kainos](https://kainos.com/)
