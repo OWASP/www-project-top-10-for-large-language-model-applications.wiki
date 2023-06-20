@@ -48,7 +48,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Dan Frommer | | [LinkedIn](https://www.linkedin.com/in/dan-frommer/) |
 | Aleksei Ryzhkov | [EPAM](https://www.epam.com/) | [LinkedIn](https://www.linkedin.com/in/aleksei-ryzhkov/) |
 | Vandana Verma Sehgal | [Snyk](https://snyk.io/) | [LinkedIn](https://www.linkedin.com/in/vandana-verma/) |
-| Rachit Sood |  | [LinkedIn](https://www.linkedin.com/in/composedsecurity/), [GitHub](https://github.com/sn4kecharmer) |
+| Rachit Sood |  | [LinkedIn](https://www.linkedin.com/in/composedsecurity/), [GitHub](https://github.com/sn4kecharmer), [Medium](https://medium.com/@composedsecurity) |
 
 # Supporting Organizations
 
