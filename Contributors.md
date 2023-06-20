@@ -47,6 +47,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | John Sotiropoulos | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro), [Twitter](https://twitter.com/johnsotiro) |
 | Dan Frommer | | [LinkedIn](https://www.linkedin.com/in/dan-frommer/) |
 | Aleksei Ryzhkov | [EPAM](https://www.epam.com/) | [LinkedIn](https://www.linkedin.com/in/aleksei-ryzhkov/) |
+| Vandana Verma Sehgal | [Snyk](https://snyk.io/) | [LinkedIn](https://www.linkedin.com/in/vandana-verma/) |
 
 # Supporting Organizations
 
