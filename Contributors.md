@@ -49,7 +49,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Aleksei Ryzhkov | [EPAM](https://www.epam.com/) | [LinkedIn](https://www.linkedin.com/in/aleksei-ryzhkov/) |
 | Vandana Verma Sehgal | [Snyk](https://snyk.io/) | [LinkedIn](https://www.linkedin.com/in/vandana-verma/) |
 | Rachit Sood |  | [LinkedIn](https://www.linkedin.com/in/composedsecurity/), [GitHub](https://github.com/sn4kecharmer), [Medium](https://medium.com/@composedsecurity) |
-| Ashish Rajan | [Cloud Security Podcast](https://cloudsecuritypodcast.tv/) | [LinkedIn](https://www.linkedin.com/in/ashishrajan/), [GitHub](https://github.com/hashishrajan), [Twitter](https://twitter.com/hashishrajan), [YouTube](https://www.youtube.com/c/CloudSecurityPodcast?sub_confirmation=1) |Adrian Culley||[Trellix](www.trellix.com)| [linkedin.com/in/adrianculley](https://www.linkedin.com/in/adrianculley)|
+| Ashish Rajan | [Cloud Security Podcast](https://cloudsecuritypodcast.tv/) | [LinkedIn](https://www.linkedin.com/in/ashishrajan/), [GitHub](https://github.com/hashishrajan), [Twitter](https://twitter.com/hashishrajan), [YouTube](https://www.youtube.com/c/CloudSecurityPodcast?sub_confirmation=1) 
+|Adrian Culley||[Trellix](www.trellix.com)| [linkedin.com/in/adrianculley](https://www.linkedin.com/in/adrianculley)|
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
