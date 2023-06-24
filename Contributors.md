@@ -54,6 +54,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Priyadharshini Parthasarathy| [Coalfire](https://www.coalfire.com/) |[linkedin](https://www.linkedin.com/in/priyadharshini-p-628760a6/) | 
 |Kelvin Low | [aigos](https://securedbyaigos.com/) | [LinkedIn](https://www.linkedin.com/in/lowkelvin/)|
 |Jason Ross | [Salesforce](https://www.salesforce.com) | [LinkedIn](https://www.linkedin.com/in/algorythm/)|
+|Joshua Nussbaum | | [LinkedIn](https://www.linkedin.com/in/joshua-nussbaum/)|
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
