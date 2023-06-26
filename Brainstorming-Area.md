@@ -124,6 +124,8 @@ _"...which may include biased representations..." and "...in that the biases are
 
 _Except for the obvious discrimination potential here, is there a way this affects security? - Matteo_
 
+_Bias reflects the performance and accuracy of the LLM system. If the AI model is trained on biased or unrepresentative data, it may make unfair or discriminatory decisions, leading to incorrect or biased outcomes. So this is more of a functional issue more than a security issue. - Vinay Vishwanatha
+
 ### LLM08:2023 - Training Data Poisoning
 **Description:**  
 Maliciously manipulating training data or fine-tuning procedures to introduce vulnerabilities or backdoors into the LLM.
