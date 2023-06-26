@@ -55,7 +55,8 @@ If you'd like to show your support and affiliation for this project, please add 
 |Kelvin Low | [aigos](https://securedbyaigos.com/) | [LinkedIn](https://www.linkedin.com/in/lowkelvin/)|
 |Jason Ross | [Salesforce](https://www.salesforce.com) | [LinkedIn](https://www.linkedin.com/in/algorythm/)|
 |Joshua Nussbaum | | [LinkedIn](https://www.linkedin.com/in/joshua-nussbaum/), [Fediverse](https://infosec.exchange/@mussar)|
-Santosh Kumar | [Cisco](https://www.cisco.com) | [LinkedIn](https://www.linkedin.com/in/santokum/), [Twitter](https://twitter.com/santoshkjram)|
+|Santosh Kumar | [Cisco](https://www.cisco.com) | [LinkedIn](https://www.linkedin.com/in/santokum/), [Twitter](https://twitter.com/santoshkjram)|
+|Vinay Vishwanatha | [Sprinklr](https://www.sprinklr.com) | [LinkedIn](https://www.linkedin.com/in/vinayvishwanatha/)|
 
 # Supporting Organizations
 
