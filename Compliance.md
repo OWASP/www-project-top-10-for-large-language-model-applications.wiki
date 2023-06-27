@@ -1,0 +1,22 @@
+This page is for resources and discussion related to AI Compliance laws and standards  
+
+**Please add to this list!**
+
+## Articles
+| Publication | Author | Date | Title and Link |
+|-------------|--------|---------|-------------|
+| MIT Technology Review | [Tate Ryan-Mosle](https://www.technologyreview.com/author/tate-ryan-mosley/) | 19-Jun-23 | [Five big takeaways from Europe’s AI Act](https://www.technologyreview.com/2023/06/19/1075063/five-big-takeaways-from-europes-ai-act/) |
+
+## Blogs
+| Publication | Author | Date | Title and Link |
+|-------------|--------|---------|-------------|
+| LinkedIn | Steve Wilson | 19-Jun-23 | [My Take On The European Union's Landmark AI Act](https://www.linkedin.com/pulse/my-take-european-unions-landmark-ai-act-steve-wilson/) |
+
+## Government and Regulator Links
+| Publication | Author | Date | Title and Link |
+|-------------|--------|---------|-------------|
+| European Parliament | Press Release | 11-Jun-23 | [AI Act: a step closer to the first rules on Artificial Intelligence](https://www.europarl.europa.eu/news/en/press-room/20230505IPR84904/ai-act-a-step-closer-to-the-first-rules-on-artificial-intelligence) |
+
+## Freeform Discussion Area
+
+Feel free to post thoughts here on regulatory issues and how the Top 10 List might relate.  Please sign/tag your comments.
