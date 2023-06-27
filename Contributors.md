@@ -58,6 +58,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Santosh Kumar | [Cisco](https://www.cisco.com) | [LinkedIn](https://www.linkedin.com/in/santokum/), [Twitter](https://twitter.com/santoshkjram)|
 |Vinay Vishwanatha | [Sprinklr](https://www.sprinklr.com) | [LinkedIn](https://www.linkedin.com/in/vinayvishwanatha/)|
 |Alexander Zai |  | [Twitter](https://twitter.com/azai91/)|
+|Vladimir Fedotov| [EPAM](https://www.epam.com/) | [LinkedIn](http://linkedin.com/in/vafedotov)|
 
 # Supporting Organizations
 
