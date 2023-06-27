@@ -16,7 +16,7 @@ This page is for resources and discussion related to AI Compliance laws and stan
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
 | European Parliament | Press Release | 11-Jun-23 | [AI Act: a step closer to the first rules on Artificial Intelligence](https://www.europarl.europa.eu/news/en/press-room/20230505IPR84904/ai-act-a-step-closer-to-the-first-rules-on-artificial-intelligence) |
-| The European Union Agency for Cybersecurity, ENISA | Publication | 07-Jun-23 | [Multilayer Framework for Good Cybersecurity Practices for AI] (https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai) |
+| The European Union Agency for Cybersecurity, ENISA | Publication | 07-Jun-23 | [Multilayer Framework for Good Cybersecurity Practices for AI(https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai) |
 
 ## Freeform Discussion Area
 
