@@ -2,7 +2,13 @@
 
 **Next meeting on June 29th at 9am pacific.** 
 
-Zoom info coming soon
+Join Zoom Meeting
+https://contrastsecurity.zoom.us/j/97529321486?pwd=Yk8yWjRUOFJLb0VDYW9OVDdLRmZNQT09
+
+Meeting ID: 975 2932 1486
+
+Passcode: 957398
+
 
 
 # Previous Meeting Records
