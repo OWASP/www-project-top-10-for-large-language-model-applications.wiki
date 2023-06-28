@@ -75,3 +75,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [aigos](https://securedbyaigos.com/)
 *  [Cloud Security Podcast](https://cloudsecuritypodcast.tv/)
 *  [Trellix](www.trellix.com)
+*  [Coalfire](https://www.coalfire.com/)
