@@ -199,10 +199,6 @@ Like `A03_2021-Injection` from the OWASP Top 10 for applications, the injection 
 
 ### LLM03:2023 - Trained Data Poisoning
 
-## **Vulnerability Name:**
-
-Training Data Poisoning
-
 **Author(s):**
 
 Ads Dawson | [`@GangGreenTemperTatum`](https://github.com/GangGreenTemperTatum/www-project-top-10-for-large-language-model-applications)
