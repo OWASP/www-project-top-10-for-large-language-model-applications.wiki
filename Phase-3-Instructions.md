@@ -13,6 +13,8 @@ In this sprint, we will take the quality entires that were created for 0.5 and t
 
 We're asking the authors of the selected 0.5 entries to build groups of interested expert to bulletproof and tune their entries.  In this way we'll ensure we have the best possible descriptions and guidance.  Updates to your entries can be submitted to he 0.9 directory via Pull Request.
 
+It's suggested that leads form a Slack Channel with the name following the following patter #team-llm-VULN_NAME and invite others from the group to participate in review and suggestions.
+
 ## Sprint 2: Getting to 1.0
 **Dates: July 16 to July 30**
 
