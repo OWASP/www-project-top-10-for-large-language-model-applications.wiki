@@ -1,4 +1,4 @@
-# Phase 2 Instructions for the Expert Group
+# Phase 3 Instructions for the Expert Group
 
 Dear Team,
 
