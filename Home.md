@@ -5,7 +5,7 @@ If you're interested in current stable release of the Top 10 list you can find t
 * If you'd like to contribute your expertise to the project, please consider adding yourself to the [Contributors Page](Contributors) so everyone knows who you are.
 * This project has [Periodic Meetings](Meetings) for interested parties
 * Please review the [Charter](Charter) and [Mock Press Release](Mock-Press-Release) to help you understand the goals of the group.
-* We are currently in [Phase 2](Phase-2-Instructions) of the project.  Please review the instructions there for how to participate and contribute immediately.
+* We are currently in [Phase 3](Phase-3-Instructions) of the project.  Please review the instructions there for how to participate and contribute immediately.
 * Here is our current [Project Roadmap Plan](Roadmap)
 
 **Just click the "Edit" button in the top-right corner to edit any page on this wiki.  Don't fork it.  Just edit in place.**
