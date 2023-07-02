@@ -9,6 +9,8 @@ Dear Team,
 
 In this sprint, we will take the quality entires that were created for 0.5 and tune them to make them better.
 
+First, we welcome commentary (on any platform) about the 0.5 list as a whole and how it could be better.  If you find or post commentary, please [link it here](commentary).
+
 [0.9 Vulns Directory](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/0_9_vulns)
 
 We're asking the authors of the selected 0.5 entries to build groups of interested expert to bulletproof and tune their entries.  In this way we'll ensure we have the best possible descriptions and guidance.  Updates to your entries can be submitted to he 0.9 directory via Pull Request.
