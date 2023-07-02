@@ -1,6 +1,6 @@
 ## General Notes
 
-*place general V0.5 & Phase 2 notes up here!*
+*place general V0.5 notes here during Phase 3*
 
 ## OWASP Top 10 List for Large Language Models Version 0.5
 
