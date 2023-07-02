@@ -1,0 +1,32 @@
+# Phase 2 Instructions for the Expert Group
+
+Dear Team,
+
+**Phase 2** was highly successful.  We built 43 high quality entires in Sprint 1 and then narrowed to a new Top 2 in Phase 2. Phase 3 will again be divided into two "sprints" each lasting one week. Our objective during this phase is to generate version 1.0 of our Top 10 list - completing the initial phase of the project
+
+## Sprint 1: Getting to the 0.9 Release Candidate
+**Dates: July 1 to July 15**
+
+In this sprint, we will take the quality entires that were created for 0.5 and tune them to make them better.
+
+[0.9 Vulns Directory](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/0_9_vulns)
+
+We're asking the authors of the selected 0.5 entries to build groups of interested expert to bulletproof and tune their entries.  In this way we'll ensure we have the best possible descriptions and guidance.  Updates to your entries can be submitted to he 0.9 directory via Pull Request.
+
+## Sprint 2: Getting to 1.0
+**Dates: July 16 to July 30**
+
+Sprint 1 was a big success with dozens of entry submissions.  Now we need to review, evaluate and grade them to facilitate narrowing of the list.
+
+More info to come
+
+## More Info
+For more details on this phase, please refer to the recording from Meeting 3 of the expert group, which can be found on our [Meeting Page](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Meetings).
+
+Thank you for your contributions to this important initiative. We're looking forward to seeing what we can accomplish together during this phase!
+
+Thank you for your efforts and involvement!
+
+Steve Wilson
+
+Project Lead, OWASP Top 10 for LLM Applications
