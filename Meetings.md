@@ -8,12 +8,9 @@ June 29th, 2023: Meeting 3
 * [Meeting Recording](https://youtu.be/scomSqYvGos)
 * [Slide Deck](https://docs.google.com/presentation/d/1OQEQoCSLBsY9Tlmnueed8CIPdTEgebXC2E0vVKbLo6A/edit?usp=sharing)
 
-
-# Previous Meeting Records
 June 15th, 2023: Meeting 2
 * [Meeting Recording](https://youtu.be/PbNtgJelQnw)
 * [Slide Deck](https://docs.google.com/presentation/d/1mKSnpw7kWt0ZMpni34kkRTu_hCSy0F7uW_2hN1WGL1s/edit?usp=sharing)
-
 
 May 31st, 2023: Project Kick-off
 * [Meeting Recording](https://youtu.be/g9PywhP4bLo)
