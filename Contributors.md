@@ -61,6 +61,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Vladimir Fedotov| [EPAM](https://www.epam.com/) | [LinkedIn](http://linkedin.com/in/vafedotov)|
 |Emmanuel Guilherme Junior| [McMaster University](https://www.mcmaster.ca/) | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
 |Brodie McRae| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/brodie-sec) |
+|Mike Jang| [Forescout](https://www.forescout.com/) | [LinkedIn](https://www.linkedin.com/in/mijang/) |
 
 
 # Supporting Organizations
