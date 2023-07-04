@@ -7,7 +7,7 @@ Dear Team,
 ## Sprint 1: Getting to the 0.9 Release Candidate
 **Dates: July 1 to July 15**
 
-In this sprint, we will take the quality entires that were created for 0.5 and tune them to make them better.
+In this sprint, we will take the quality entries that were created for 0.5 and tune them to make them better.
 
 There are four ways you can contribute now:
 
