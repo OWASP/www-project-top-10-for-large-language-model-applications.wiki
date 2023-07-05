@@ -62,6 +62,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Emmanuel Guilherme Junior| [McMaster University](https://www.mcmaster.ca/) | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
 |Brodie McRae| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/brodie-sec) |
 |Mike Jang| [Forescout](https://www.forescout.com/) | [LinkedIn](https://www.linkedin.com/in/mijang/) |
+|Ross Moore| Security Researcher and Writer | [LinkedIn](https://www.linkedin.com/in/rossamoore/) |
 
 
 # Supporting Organizations
