@@ -63,7 +63,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Brodie McRae| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/brodie-sec) |
 |Mike Jang| [Forescout](https://www.forescout.com/) | [LinkedIn](https://www.linkedin.com/in/mijang/) |
 |Ross Moore| Security Researcher and Writer | [LinkedIn](https://www.linkedin.com/in/rossamoore/) |
-
+| Nipun Gupta | [Bearer](https://www.bearer.com/) | [LinkedIn](https://www.linkedin.com/in/guptanipun/), [Twitter](https://twitter.com/nipungupta), [GitHub](https://github.com/nipundev)
 
 # Supporting Organizations
 
@@ -80,3 +80,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Cloud Security Podcast](https://cloudsecuritypodcast.tv/)
 *  [Trellix](www.trellix.com)
 *  [Coalfire](https://www.coalfire.com/)
+*  [Bearer](https://www.bearer.com/)
