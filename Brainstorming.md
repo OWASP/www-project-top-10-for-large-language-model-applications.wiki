@@ -1,7 +1,7 @@
 ## General Notes
 
-*place general V0.5 notes here during Phase 3*
-<!-- Based on the Phase 3 instructions, I assume we want to change this from v0.5 to v0.9 -->
+*place general V0.9 notes here during Phase 3*
+<!-- Based on the Phase 3 instructions, and confirmation in Slack, I've changed this from v0.5 to v0.9 -->
 
 ## OWASP Top 10 List for Large Language Models Version 0.5
 
