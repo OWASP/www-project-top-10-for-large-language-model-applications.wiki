@@ -63,7 +63,8 @@ If you'd like to show your support and affiliation for this project, please add 
 |Brodie McRae| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/brodie-sec) |
 |Mike Jang| [Forescout](https://www.forescout.com/) | [LinkedIn](https://www.linkedin.com/in/mijang/) |
 |Ross Moore| Security Researcher and Writer | [LinkedIn](https://www.linkedin.com/in/rossamoore/) |
-| Nipun Gupta | [Bearer](https://www.bearer.com/) | [LinkedIn](https://www.linkedin.com/in/guptanipun/), [Twitter](https://twitter.com/nipungupta), [GitHub](https://github.com/nipundev)
+| Nipun Gupta | [Bearer](https://www.bearer.com/) | [LinkedIn](https://www.linkedin.com/in/guptanipun/), [Twitter](https://twitter.com/nipungupta), [GitHub](https://github.com/nipundev) | 
+|Adesh Gairola | [AWS](https://aws.amazon.com/) | [LinkedIn](http://www.linkedin.com/in/adeshgairola) |
 
 # Supporting Organizations
 
