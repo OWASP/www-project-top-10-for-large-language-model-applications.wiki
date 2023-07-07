@@ -66,6 +66,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Nipun Gupta | [Bearer](https://www.bearer.com/) | [LinkedIn](https://www.linkedin.com/in/guptanipun/), [Twitter](https://twitter.com/nipungupta), [GitHub](https://github.com/nipundev) | 
 |Adesh Gairola | [AWS](https://aws.amazon.com/) | [LinkedIn](http://www.linkedin.com/in/adeshgairola) |
 |Stefano Amorelli |  | [LinkedIn](https://www.linkedin.com/in/stefanoamorelli/), [Website](https://amorelli.tech/) |
+|Cassio Goldschmidt |  | [LinkedIn](https://www.linkedin.com/in/cassiogoldschmidt/), [Website](https://cassiogoldschmidt.com/) |
 
 # Supporting Organizations
 
