@@ -65,6 +65,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Ross Moore| Security Researcher and Writer | [LinkedIn](https://www.linkedin.com/in/rossamoore/) |
 | Nipun Gupta | [Bearer](https://www.bearer.com/) | [LinkedIn](https://www.linkedin.com/in/guptanipun/), [Twitter](https://twitter.com/nipungupta), [GitHub](https://github.com/nipundev) | 
 |Adesh Gairola | [AWS](https://aws.amazon.com/) | [LinkedIn](http://www.linkedin.com/in/adeshgairola) |
+|Stefano Amorelli |  | [LinkedIn](https://www.linkedin.com/in/stefanoamorelli/), [Website](https://amorelli.tech/) |
 
 # Supporting Organizations
 
