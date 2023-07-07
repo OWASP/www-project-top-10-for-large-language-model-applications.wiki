@@ -7,3 +7,4 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 * **Fine-tuning** - A process of further training a model that has already been trained on a large dataset. Fine-tuning is often used to improve the performance of a model on a specific task.
 * **Transfer learning** - A process of using a model that has been trained on one task to improve the performance of a model on a different task. Transfer learning is often used to save time and resources when training new models.
 * **Inference** - The process of using a trained model to generate predictions or responses, usually as an API or web service.
+* **Hallucinate** - In the context of LLMs, hallucinate can refer to the process of generating text that is not based on any real-world input. This can happen for a variety of reasons. When an LLM hallucinates, the output text may be nonsensical, offensive, or even dangerous.
