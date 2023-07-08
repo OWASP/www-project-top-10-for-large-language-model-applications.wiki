@@ -7,7 +7,11 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 * **NLP (Natural Language Processing)** - The branch of computer science focused on teaching computers to speak.
 * **Transformer** - A type of neural network architecture that is commonly used to train LLMs. Transformers are able to learn long-range dependencies between words, which makes them well-suited for natural language processing tasks.
 * **Self-supervised learning** - A type of machine learning in which the model is trained to learn from unlabeled data. In the case of LLMs, self-supervised learning is often used to train the model to predict the next word in a sequence.
-* **Fine-tuning** - A process of further training a model that has already been trained on a large dataset. Fine-tuning is often used to improve the performance of a model on a specific task.
+* **Foundation Model** - A large language model that is trained on a broad set of diverese data to operate across a wide range of use cases.
+* **Fine-tuning** - The process of further refining a Foundation Model to improve the performance of the model on a specific task. Common methods of fine tuning include:
+  - Training on task-specific datasets
+  - Embeddings
+  - Engineering task-specific system prompts
 * **Transfer learning** - A process of using a model that has been trained on one task to improve the performance of a model on a different task. Transfer learning is often used to save time and resources when training new models.
 * **Supervised learning** is a machine learning approach that’s defined by its use of labeled datasets. These datasets are designed to train or “supervise” algorithms into classifying data or predicting outcomes accurately. Using labeled inputs and outputs, the model can measure its accuracy and learn over time.
 * **Unsupervised learning** uses machine learning algorithms to analyze and cluster unlabeled data sets. These algorithms discover hidden patterns in data without the need for human intervention (hence, they are “unsupervised”).
