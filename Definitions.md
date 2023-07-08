@@ -2,6 +2,8 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 
 
 * **LLM** - Large language model. A type of artificial intelligence (AI) that is trained on a massive dataset of text and code. LLMs used natural language processing to process requests and generate data.
+* **LLM Agent** - A piece of code that formulates prompts to an LLM and parses the output in order to perform an action or a series of actions (typically by calling one or more plugins/tools).
+* **LLM Plugin**  - A piece of code that exposes external functionality to an LLM Agent; e.g., reading a file, fetching the contest of a URL, querying a database, etc.
 * **NLP (Natural Language Processing)** - The branch of computer science focused on teaching computers to speak.
 * **Transformer** - A type of neural network architecture that is commonly used to train LLMs. Transformers are able to learn long-range dependencies between words, which makes them well-suited for natural language processing tasks.
 * **Self-supervised learning** - A type of machine learning in which the model is trained to learn from unlabeled data. In the case of LLMs, self-supervised learning is often used to train the model to predict the next word in a sequence.
