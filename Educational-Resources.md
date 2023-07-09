@@ -71,6 +71,13 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | YouTube | LiveOverflow | 27-Apr-23 | ['Accidental LLM Backdoor - Prompt Tricks'](https://youtu.be/h74oXb4Kk8k) |
 | YouTube | LiveOverflow | 11-May-23 | ['Defending LLM - Prompt Injection'](https://youtu.be/VbNPZ1n6_vY) |
 | YouTube | Cloud Security Podcast | 30-May-23 | ['CAN LLMs BE ATTACKED!'](https://www.youtube.com/watch?v=Yl9qqt9C5lE&pp=ygUTY2FuIGxsbSBiZSBhdHRhY2tlZA%3D%3D) |
+| YouTube | API Days | 28-Jun-23 | [Language AI Security at the API level:  Avoiding Hacks, Injections and Breaches](https://www.youtube.com/watch?v=KC9rV-8q-mQ) |
+
+
+## Live Presentations
+| Service | Channel | Date | Title and Link |
+|-------------|--------|---------|-------------|
+| YouTube | API Days | 28-Jun-23 | [Securing LLM and NLP APIs: A Journey to Avoiding Data breaches, Attacks and More](https://github.com/GangGreenTemperTatum/speaking/tree/main/apidays/2023/interface) |
 
 ## Companion Projects
 * [OWASP AI Security and Privacy Guide](https://owasp.org/www-project-ai-security-and-privacy-guide/)
