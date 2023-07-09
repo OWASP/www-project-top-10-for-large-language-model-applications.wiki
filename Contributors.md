@@ -67,6 +67,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Adesh Gairola | [AWS](https://aws.amazon.com/) | [LinkedIn](http://www.linkedin.com/in/adeshgairola) |
 |Stefano Amorelli |  | [LinkedIn](https://www.linkedin.com/in/stefanoamorelli/), [Website](https://amorelli.tech/) |
 |Cassio Goldschmidt | [ServiceTitan](https://www.servicetitan.com/) | [LinkedIn](https://www.linkedin.com/in/cassiogoldschmidt/) |
+|Dan Klein | [Accenture](https://www.accenture.com/) | [LinkedIn](https://www.linkedin.com/in/~danklein/) |
 
 # Supporting Organizations
 
