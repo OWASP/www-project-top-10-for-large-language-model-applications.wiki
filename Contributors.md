@@ -68,6 +68,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Stefano Amorelli |  | [LinkedIn](https://www.linkedin.com/in/stefanoamorelli/), [Website](https://amorelli.tech/) |
 |Cassio Goldschmidt | [ServiceTitan](https://www.servicetitan.com/) | [LinkedIn](https://www.linkedin.com/in/cassiogoldschmidt/) |
 |Dan Klein | [Accenture](https://www.accenture.com/) | [LinkedIn](https://www.linkedin.com/in/~danklein/) |
+|Golan Yosef | [Pynt](https://www.pynt.io/) | [LinkedIn](https://www.linkedin.com/in/golanyosef/) |
 
 # Supporting Organizations
 
