@@ -69,6 +69,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Cassio Goldschmidt | [ServiceTitan](https://www.servicetitan.com/) | [LinkedIn](https://www.linkedin.com/in/cassiogoldschmidt/) |
 |Dan Klein | [Accenture](https://www.accenture.com/) | [LinkedIn](https://www.linkedin.com/in/~danklein/) |
 |Golan Yosef | [Pynt](https://www.pynt.io/) | [LinkedIn](https://www.linkedin.com/in/golanyosef/) |
+|Jorge Pinto |  | [LinkedIn](https://www.linkedin.com/in/jorgepinto/) |
 
 # Supporting Organizations
 
