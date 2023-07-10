@@ -61,6 +61,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Vladimir Fedotov| [EPAM](https://www.epam.com/) | [LinkedIn](http://linkedin.com/in/vafedotov)|
 |Emmanuel Guilherme Junior| [McMaster University](https://www.mcmaster.ca/) | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
 |Brodie McRae| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/brodie-sec) |
+|Jason Axley| [AWS](https://aws.amazon.com/) | [Fediverse](https://federate.social/@axleyjc) |
 |Mike Jang| [Forescout](https://www.forescout.com/) | [LinkedIn](https://www.linkedin.com/in/mijang/) |
 |Ross Moore| Security Researcher and Writer | [LinkedIn](https://www.linkedin.com/in/rossamoore/) |
 | Nipun Gupta | [Bearer](https://www.bearer.com/) | [LinkedIn](https://www.linkedin.com/in/guptanipun/), [Twitter](https://twitter.com/nipungupta), [GitHub](https://github.com/nipundev) | 
