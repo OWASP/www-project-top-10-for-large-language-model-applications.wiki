@@ -70,7 +70,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Dan Klein | [Accenture](https://www.accenture.com/) | [LinkedIn](https://www.linkedin.com/in/~danklein/) |
 |Golan Yosef | [Pynt](https://www.pynt.io/) | [LinkedIn](https://www.linkedin.com/in/golanyosef/) |
 |Jorge Pinto |  | [LinkedIn](https://www.linkedin.com/in/jorgepinto/) |
-|Bajram Hoxha | [Databook] | [LinkedIn](https://www.linkedin.com/in/bajramhoxha/) |
+|Bajram Hoxha | [Databook](https://www.databook.com) | [LinkedIn](https://www.linkedin.com/in/bajramhoxha/) |
 
 # Supporting Organizations
 
