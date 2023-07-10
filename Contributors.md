@@ -72,6 +72,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Golan Yosef | [Pynt](https://www.pynt.io/) | [LinkedIn](https://www.linkedin.com/in/golanyosef/) |
 |Jorge Pinto |  | [LinkedIn](https://www.linkedin.com/in/jorgepinto/) |
 |Bajram Hoxha | [Databook](https://www.databook.com) | [LinkedIn](https://www.linkedin.com/in/bajramhoxha/) |
+| Johann Rehberger |  | [LinkedIn](https://www.linkedin.com/in/johannrehberger/), [Twitter](https://twitter.com/wunderwuzzi23), [GitHub](https://github.com/wunderwuzzi23), [Blog](https://embracethered.com/) |
 
 # Supporting Organizations
 
