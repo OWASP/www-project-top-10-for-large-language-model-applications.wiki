@@ -1,11 +1,13 @@
 # Upcoming Meetings
 
-Thursday July 13th at 9am Pacific Time
+**Thursday July 13th at 9am Pacific Time**
 
 Join Zoom Meeting
+
 https://contrastsecurity.zoom.us/j/91561526273?pwd=UXpNampsMzhhVm5XYm1TSHR4YmhIZz09
 
 Meeting ID: 915 6152 6273
+
 Passcode: 447216
 
 # Previous Meeting Records
