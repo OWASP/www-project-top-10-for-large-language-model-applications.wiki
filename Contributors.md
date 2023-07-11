@@ -74,6 +74,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Jorge Pinto |  | [LinkedIn](https://www.linkedin.com/in/jorgepinto/) |
 |Bajram Hoxha | [Databook](https://www.databook.com) | [LinkedIn](https://www.linkedin.com/in/bajramhoxha/) |
 | Johann Rehberger |  | [LinkedIn](https://www.linkedin.com/in/johannrehberger/), [Twitter](https://twitter.com/wunderwuzzi23), [GitHub](https://github.com/wunderwuzzi23), [Blog](https://embracethered.com/) |
+| Talesh Seeparsan | Bit79 | [LinkedIn](https://www.linkedin.com/in/talesh/), [Twitter](https://twitter.com/_Talesh), [GitHub](https://github.com/talesh) |
 
 # Supporting Organizations
 
@@ -91,3 +92,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Trellix](www.trellix.com)
 *  [Coalfire](https://www.coalfire.com/)
 *  [Bearer](https://www.bearer.com/)
+*  [Bit79](https://bit79.ca)
