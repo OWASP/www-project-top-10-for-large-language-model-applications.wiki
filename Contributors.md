@@ -21,6 +21,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Sarah Thornton| [Red Hat](https://www.redhat.com/en) | [LinkedIn](https://www.linkedin.com/in/code-poet-sarah/), [Github](https://github.com/CodePoetSarah) |
 | Andy Dyrcz | [Linkfire](https://www.linkfire.com) | [LinkedIn](https://www.linkedin.com/in/adyrcz/), [Github](https://github.com/adyrcz) |
 | Andy Smith | | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Bio](https://www.sans.org/profiles/andy-smith/)|
+|Idan Hen | [Microsoft](https://www.microsoft.com/) | |
 | Rich Harang | | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
 | Manjesh S | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/manjesh24/), [Twitter](https://twitter.com/Manjesh24) |
 | Patrick Biyaga | [See-Docs & Thenavigo](https://www.thenavigo.com/) | [LinkedIn](https://www.linkedin.com/in/patrickbiyaga/), [Twitter](https://twitter.com/patrickbiyaga), [GitHub](https://github.com/patbi), [Book]
