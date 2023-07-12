@@ -54,6 +54,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ashish Rajan | [Cloud Security Podcast](https://cloudsecuritypodcast.tv/) | [LinkedIn](https://www.linkedin.com/in/ashishrajan/), [GitHub](https://github.com/hashishrajan), [Twitter](https://twitter.com/hashishrajan), [YouTube](https://www.youtube.com/c/CloudSecurityPodcast?sub_confirmation=1) 
 |Adrian Culley|[Trellix](www.trellix.com) | [linkedin](https://www.linkedin.com/in/adrianculley) |
 |Priyadharshini Parthasarathy| [Coalfire](https://www.coalfire.com/) |[linkedin](https://www.linkedin.com/in/priyadharshini-p-628760a6/) | 
+|Aliaksei Bialko| [EPAM](https://www.epam.com/) |[Linkedin](https://www.linkedin.com/in/aliaksei-bialko-b836721a3/) | 
 |Kelvin Low | [aigos](https://securedbyaigos.com/) | [LinkedIn](https://www.linkedin.com/in/lowkelvin/)|
 |Jason Ross | [Salesforce](https://www.salesforce.com) | [LinkedIn](https://www.linkedin.com/in/algorythm/)|
 |Joshua Nussbaum | | [LinkedIn](https://www.linkedin.com/in/joshua-nussbaum/), [Fediverse](https://infosec.exchange/@mussar)|
