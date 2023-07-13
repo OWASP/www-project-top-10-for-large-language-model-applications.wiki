@@ -1,16 +1,22 @@
 # Upcoming Meetings
 
-**Thursday July 13th at 9am Pacific Time**
+**Thursday July 27th at 9am Pacific Time**
 
 Join Zoom Meeting
 
-https://contrastsecurity.zoom.us/j/91561526273?pwd=UXpNampsMzhhVm5XYm1TSHR4YmhIZz09
+https://contrastsecurity.zoom.us/j/95013429336?pwd=ZnlIVEE5Q2NBTmtLMHpyUkVGSDh2QT09
 
-Meeting ID: 915 6152 6273
+Meeting ID: 950 1342 9336
 
-Passcode: 447216
+Passcode: 067077
+
 
 # Previous Meeting Records
+
+July 13th, 2023: Meeting 4
+* [Meeting Recording](https://youtu.be/AgqxEYvZbL4)
+* [Slide Deck](https://docs.google.com/presentation/d/1KsjzeidqD958vHGdHxsskjUfS_erPpYC-_SCawMe3Wk/edit?usp=sharing)
+
 June 29th, 2023: Meeting 3
 * [Meeting Recording](https://youtu.be/scomSqYvGos)
 * [Slide Deck](https://docs.google.com/presentation/d/1OQEQoCSLBsY9Tlmnueed8CIPdTEgebXC2E0vVKbLo6A/edit?usp=sharing)
