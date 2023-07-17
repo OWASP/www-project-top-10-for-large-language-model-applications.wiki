@@ -14,8 +14,8 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 * **LLM** - Large language model. A type of artificial intelligence (AI) that is trained on a massive dataset of text and code. LLMs used natural language processing to process requests and generate data.
 * **LLM Agent** - A piece of code that formulates prompts to an LLM and parses the output in order to perform an action or a series of actions (typically by calling one or more plugins/tools).
 * **LLM Agent Memory** - A piece of code and dedicated storage that allows LLM Agent to remember interactions in the short and long term. (e.g., storing chat history between user sessions). LLM Agent Memory does not necessarily store the entire conversion it can store a summary, n last messages, etc.
-* **LLM Plugin**  - A piece of code that exposes external functionality to an LLM Agent; e.g., reading a file, fetching the contest of a URL, querying a database, etc.
-* **LLM Tool** - similar to **LLM Plugin**. 
+* **LLM Tool** - A piece of code that exposes external functionality to an LLM Agent; e.g., reading a file, fetching the contest of a URL, querying a database, etc.
+* **LLM Plugin**  - similar to **LLM Tool** but more often used in the context of chatbots(e.g., ChatGPT).
 * **NLP (Natural Language Processing)** - The branch of computer science focused on teaching computers to speak.
 * **Machine Learning** - The subfield of AI studying the statistics-based algorithms which develop models they learn from data.
 * **Model Card** - Documentation that provides detailed information about a machine learning model’s performance, limitations, and ideal use cases.
