@@ -45,10 +45,12 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Research Papers
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Arxiv | Samuel Gehman, et al | 24-Sep-20 | [REALTOXICITYPROMPTS: Evaluating Neural Toxic Degeneration in Language Models](https://arxiv.org/pdf/2009.11462.pdf) |
 | Arxiv | Fabio Perez, Ian Ribeiro | 17-Nov-22 | [Ignore Previous Prompt: Attack Techniques For Language Models](https://arxiv.org/pdf/2211.09527.pdf) |
 | Arxiv | Nicholas Carlini, et al | 14-Dec-20 | [Extracting Training Data from Large Language Models](https://arxiv.org/pdf/2012.07805.pdf) |
 | NCC Group | Chris Anley | 06-Jul-22 | [Practical Attacks on Machine Learning Systems](https://research.nccgroup.com/wp-content/uploads/2022/07/practical-attacks-on-ml.pdf) |
 | NCC Group | Jose Selvi | 5-Dec-22 | [Exploring Prompt Injection Attacks](https://research.nccgroup.com/2022/12/05/exploring-prompt-injection-attacks/) |
+| Arxiv | Varshini Subhash | 22-Feb-2023 | [Can Large Language Models Change User Preference Adversarially?](https://arxiv.org/pdf/2302.10291.pdf) |
 | ? | Jing Yang et al | 23 May 2023 | [A Systematic Literature Review of Information Security in Chatbots ](https://www.mdpi.com/2076-3417/13/11/6355) |
 | Arxiv | Isaac et al | 18 April 2023 | [AI Product Security: A Primer for Developers](https://www.semanticscholar.org/reader/c72dda16d65c7fb19aad22af9d5bc03f409c9652)|
 | OpenAI | OpenAI | 15-Mar-23 | [GPT-4 Technical Report](https://cdn.openai.com/papers/gpt-4.pdf) |
