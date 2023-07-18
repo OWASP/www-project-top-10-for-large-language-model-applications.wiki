@@ -99,6 +99,7 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Cloud Security Podcast](https://cloudsecuritypodcast.tv/)
 *  [Trellix](www.trellix.com)
 *  [Coalfire](https://www.coalfire.com/)
+*  [HackerOne](https://www.hackerone.com/)
 *  [Bearer](https://www.bearer.com/)
 *  [Bit79](https://bit79.ca)
 *  [stackArmor](https://www.stackArmor.com)
