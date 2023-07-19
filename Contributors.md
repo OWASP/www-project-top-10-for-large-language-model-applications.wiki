@@ -80,6 +80,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Adam Swanda |  | [LinkedIn](https://www.linkedin.com/in/adamswanda/), [GitHub](https://github.com/deadbits), [Blog](https://deadbits.substack.com/) |
 | Gaurav "GP" Pal | [stackArmor](https://www.stackArmor.com) | [LinkedIn](https://www.linkedin.com/in/gppal/), [GitHub](https://github.com/gpalstackarmorcom), [Blog](https://stackarmor.com/category/blog/) |
 | Dotan Nahum | [Check Point](https://www.checkpoint.com) | [LinkedIn](https://www.linkedin.com/in/jondot), [Twitter](https://twitter.com/jondot), [GitHub](https://github.com/jondot) |
+| Bob Simonoff | Blue Yonder | [LinkedIn](https://www.linkedin.com/in/bob-simonoff/) |
 
 
 
