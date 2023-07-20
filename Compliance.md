@@ -17,7 +17,9 @@ This page is for resources and discussion related to AI Compliance laws and stan
 |-------------|--------|---------|-------------|
 | European Parliament | Press Release | 11-Jun-23 | [AI Act: a step closer to the first rules on Artificial Intelligence](https://www.europarl.europa.eu/news/en/press-room/20230505IPR84904/ai-act-a-step-closer-to-the-first-rules-on-artificial-intelligence) |
 | E-book | The European Union Agency for Cybersecurity, ENISA | 07-Jun-23 | [Multilayer Framework for Good Cybersecurity Practices for AI](https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai) |
-Website | Bryan Cave Lighton Paisner, law firm|13-April-23| [US State-By-State AI Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/2023-state-by-state-artificial-intelligence-legislation-snapshot.html) |
+Website | Bryan Cave Lighton Paisner, law firm|13-April-23|[US State-By-State AI Legislation Snapshot](https://www.bclplaw.com/en-US/events-insights-news/2023-state-by-state-artificial-intelligence-legislation-snapshot.html) |
+|Website | Federal Trade Commission |11-Feb-23| [FTC AI Guidance](https://www.ftc.gov/business-guidance/blog/2023/02/keep-your-ai-claims-check)|
+
 
 ## Freeform Discussion Area
 
