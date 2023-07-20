@@ -29,7 +29,7 @@ It's suggested that leads form a Slack Channel with the name following the follo
 
 Sprint 1 was a big success with dozens of entry submissions.  Now we need to review, evaluate and grade them to facilitate narrowing of the list.
 
-More info to come
+After a round of survey data on the entries, we're now tuning each as we prepare for the 1.0 version.  Suggestions can be made on any entry in the corresponding Slack channel for each sub-team. 
 
 ## More Info
 For more details on this phase, please refer to the recording from Meeting 3 of the expert group, which can be found on our [Meeting Page](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Meetings).
