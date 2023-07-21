@@ -23,6 +23,7 @@ Website | Bryan Cave Lighton Paisner, law firm|13-April-23|[US State-By-State AI
 |pdf|U.S. Congressional Research Services |23-May-23| [Generative Artificial Intelligence and Copyright Law]( https://crsreports.congress.gov/product/pdf/LSB/LSB10922) |
 |pdf|U.S. Congressional Research Services |23-May-23| [Primer on generative AI and data privacy]( https://crsreports.congress.gov/product/pdf/R/R47569) |
 |pdf| Lexis Nexis |1-June-23| [Artificial Intelligence Key Legal Issues](https://www.hklaw.com/-/media/files/insights/publications/2023/06/artificial-intelligence-key-legal-issues.pdf)|
+|pdf| ENISA |27-June-23| [Artficial Intelligence and Cyber Security](https://www.enisa.europa.eu/publications/artificial-intelligence-and-cybersecurity-research)|
 
 
 ## Freeform Discussion Area
