@@ -11,6 +11,7 @@ This page is for resources and discussion related to AI Compliance laws and stan
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
 | LinkedIn | Steve Wilson | 19-Jun-23 | [My Take On The European Union's Landmark AI Act](https://www.linkedin.com/pulse/my-take-european-unions-landmark-ai-act-steve-wilson/) |
+| Stanford University | Rishi Bommasani, Percy Liang, Tony Lee |2021| [Language Models are Changing AI: The Need for Holistic Evaluation](https://crfm.stanford.edu/2022/11/17/helm.html)|
 
 ## Government and Regulator Links
 | Publication | Author | Date | Title and Link |
