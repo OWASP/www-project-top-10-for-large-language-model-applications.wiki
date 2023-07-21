@@ -30,6 +30,7 @@ Website | Bryan Cave Lighton Paisner, law firm|13-April-23|[US State-By-State AI
 |pdf| OECD |13-July-23| [Regulatory sandboxes in artificial intelligence](https://www.oecd.org/publications/regulatory-sandboxes-in-artificial-intelligence-8f80a0e6-en.htm#:~:text=This%20report%20focuses%20on%20regulatory,or%20compliance%20processes%20to%20innovate.)|
 |pdf| OECD |22-May-19| [Recommendation of the Council on Artificial Intelligence](https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449)|
 |pdf| UK Government |22-Jun-23| [A pro-innovation approach to AI regulation](https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper)|
+|pdf| Australian Government CSIRO Data61 |2019| [Artificial Intelligence Ethics Framework](https://www.csiro.au/en/research/technology-space/ai/ai-ethics-framework)|
 
 
 
