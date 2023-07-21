@@ -27,6 +27,7 @@ Website | Bryan Cave Lighton Paisner, law firm|13-April-23|[US State-By-State AI
 |pdf| ENISA |7-June-23| [Multilayer Framework for Good Cybersecurity Practices for AI](https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai)|
 |pdf| European Commission |8-April-19| [Ethics guidelines for trustworthy AI](https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai)|
 |pdf| OECD |13-July-23| [Regulatory sandboxes in artificial intelligence](https://www.oecd.org/publications/regulatory-sandboxes-in-artificial-intelligence-8f80a0e6-en.htm#:~:text=This%20report%20focuses%20on%20regulatory,or%20compliance%20processes%20to%20innovate.)|
+|pdf| OECD |22-May-19| [Recommendation of the Council on Artificial Intelligence](https://legalinstruments.oecd.org/en/instruments/oecd-legal-0449)|
 
 
 
