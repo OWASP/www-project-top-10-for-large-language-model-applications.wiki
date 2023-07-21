@@ -92,6 +92,7 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [HADESS](https://hadess.io/)
 *  [KLAVAN](https://www.klavansecurity.com/)
 *  [Precize](https://www.precize.io/)
+*  [Snyk](https://snyk.io/)
 *  [Astra Security](https://www.getastra.com/)
 *  [AWARE7 GmbH](https://www.aware7.com/)
 *  [iFood](https://www.ifood.com.br/)
