@@ -31,6 +31,7 @@ Website | Bryan Cave Lighton Paisner, law firm|13-April-23|[US State-By-State AI
 |pdf| UK Government |22-Jun-23| [A pro-innovation approach to AI regulation](https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper)|
 |pdf| Australian Government CSIRO Data61 |2019| [Artificial Intelligence Ethics Framework](https://www.csiro.au/en/research/technology-space/ai/ai-ethics-framework)|
 |press release| US Government White House|21-July-23| [FACT SHEET: Biden-⁠Harris Administration Secures Voluntary Commitments from Leading Artificial Intelligence Companies to Manage the Risks Posed by AI](https://www.whitehouse.gov/briefing-room/statements-releases/2023/07/21/fact-sheet-biden-harris-administration-secures-voluntary-commitments-from-leading-artificial-intelligence-companies-to-manage-the-risks-posed-by-ai/)
+|pdf| UNESCO |2022| [Recommendation on the Ethics of Artificial Intelligence](https://unesdoc.unesco.org/ark:/48223/pf0000381137) 
 
 
 
