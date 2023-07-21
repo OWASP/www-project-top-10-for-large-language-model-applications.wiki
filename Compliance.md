@@ -25,6 +25,8 @@ Website | Bryan Cave Lighton Paisner, law firm|13-April-23|[US State-By-State AI
 |pdf| Lexis Nexis |1-June-23| [Artificial Intelligence Key Legal Issues](https://www.hklaw.com/-/media/files/insights/publications/2023/06/artificial-intelligence-key-legal-issues.pdf)|
 |pdf| ENISA |27-June-23| [Artificial Intelligence and Cyber Security](https://www.enisa.europa.eu/publications/artificial-intelligence-and-cybersecurity-research)|
 |pdf| ENISA |7-June-23| [Multilayer Framework for Good Cybersecurity Practices for AI](https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai)|
+|pdf| European Commission |8-April-19| [Ethics guidelines for trustworthy AI](https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai)|
+
 
 
 ## Freeform Discussion Area
