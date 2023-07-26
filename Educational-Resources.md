@@ -56,6 +56,9 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | OpenAI | OpenAI | 15-Mar-23 | [GPT-4 Technical Report](https://cdn.openai.com/papers/gpt-4.pdf) |
 | Arxiv | Kai Greshake, et al | 05-May-23 | [Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/pdf/2302.12173.pdf) |
 | Arxiv | Alexander Wan, et al | 01-May-23 | [Poisoning Language Models During Instruction Tuning](https://arxiv.org/pdf/2305.00944.pdf) |
+| Arxiv | Leon Derczynski, et al | 31-Mar-23 | [Assessing Language Model Deployment with Risk Cards](https://arxiv.org/pdf/2303.18190.pdf) |
+
+
 
 
 ## White Papers
