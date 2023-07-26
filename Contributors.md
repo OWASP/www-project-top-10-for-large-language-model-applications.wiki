@@ -13,6 +13,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Brian Pendleton | [AVID](https://avidml.org) | [LinkedIn](https://www.linkedin.com/in/bwpen/) |
 | Guillaume Ehinger | [Google](https://about.google) | [LinkedIn](https://www.linkedin.com/in/gehinger/)
 | Nathan Hamiel | [Kudelski Security](https://kudelskisecurity.com) | [LinkedIn](https://www.linkedin.com/in/nathanhamiel/), [Twitter](https://twitter.com/nathanhamiel), [Mastodon](https://infosec.exchange/@nhamiel) |
+| Avinash Sinha | [GE HealthCare](https://www.gehealthcare.com) | [LinkedIn](https://in.linkedin.com/in/scadaexpertavinashsinha/) 
 | Leonardo Shikida | [IBM](https://www.ibm.com) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
 | James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
 | Will Chilcutt | [Yahoo](https://www.yahooinc.com/) | [LinkedIn](https://www.linkedin.com/in/willchilcutt/), [Twitter](https://twitter.com/WillChilcutt)|
