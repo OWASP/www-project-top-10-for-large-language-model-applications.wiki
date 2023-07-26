@@ -74,7 +74,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Videos
 | Service | Channel | Date | Title and Link |
 |-------------|--------|---------|-------------|
-| YouTube | RALFKAIROS | 05-Feb-23 | [ChatGPT for Attack and Defense- AI Risks: Privacy, IP, Phishing, Ransomware-By Avinash Sinha](https://youtu.be/MZk4h2UuLmo?t=235) |
+| YouTube | RALFKAIROS | 05-Feb-23 | [ChatGPT for Attack and Defense- AI Risks: Privacy, IP, Phishing, Ransomware-By Avinash Sinha](https://youtu.be/MZk4h2UuLmo?t=261) |
 | YouTube | AI Explained | 25-Mar-23 | ['Governing Superintelligence' - Synthetic Pathogens, The Tree of Thoughts Paper and Self-Awareness](https://www.youtube.com/watch?v=irLn5-pTkL0) |
 | YouTube | LiveOverflow | 14-Apr-23 | ['Attacking LLM - Prompt Injection'](https://youtu.be/Sv5OLj2nVAQ) |
 | YouTube | LiveOverflow | 27-Apr-23 | ['Accidental LLM Backdoor - Prompt Tricks'](https://youtu.be/h74oXb4Kk8k) |
