@@ -57,7 +57,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Priyadharshini Parthasarathy| [Coalfire](https://www.coalfire.com/) |[linkedin](https://www.linkedin.com/in/priyadharshini-p-628760a6/) | 
 |Aliaksei Bialko| [EPAM](https://www.epam.com/) |[Linkedin](https://www.linkedin.com/in/abialko/) | 
 |Kelvin Low | [aigos](https://securedbyaigos.com/) | [LinkedIn](https://www.linkedin.com/in/lowkelvin/)|
-|Jason Ross | [Salesforce](https://www.salesforce.com) | [LinkedIn](https://www.linkedin.com/in/algorythm/)|
+|Jason Ross | [Salesforce](https://www.salesforce.com) | [LinkedIn](https://www.linkedin.com/in/algorythm/), [Blog](https://freezion.com)|
 |Joshua Nussbaum | | [LinkedIn](https://www.linkedin.com/in/joshua-nussbaum/), [Fediverse](https://infosec.exchange/@mussar)|
 |Santosh Kumar | [Cisco](https://www.cisco.com) | [LinkedIn](https://www.linkedin.com/in/santokum/), [Twitter](https://twitter.com/santoshkjram)|
 |Vinay Vishwanatha | [Sprinklr](https://www.sprinklr.com) | [LinkedIn](https://www.linkedin.com/in/vinayvishwanatha/)|
