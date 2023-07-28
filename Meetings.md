@@ -1,15 +1,12 @@
 # Upcoming Meetings
 
-**Thursday July 27th at 9am Pacific Time**
+**August 9th at 8:30am Pacific Time**
 
 Join Zoom Meeting
+https://contrastsecurity.zoom.us/j/3647892504?pwd=enFpQUlhOXkxTDJjcWF3clJZaFhFQT09
 
-https://contrastsecurity.zoom.us/j/95013429336?pwd=ZnlIVEE5Q2NBTmtLMHpyUkVGSDh2QT09
-
-Meeting ID: 950 1342 9336
-
-Passcode: 067077
-
+Meeting ID: 364 789 2504
+Passcode: 902431
 
 # Previous Meeting Records
 
