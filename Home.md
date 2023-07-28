@@ -4,7 +4,7 @@ If you're interested in current stable release of the Top 10 list you can find t
 
 * If you'd like to contribute your expertise to the project, please consider adding yourself to the [Contributors Page](Contributors) so everyone knows who you are.
 * This project has [Periodic Meetings](Meetings) for interested parties
-* Please review the [Charter](Charter) and [Mock Press Release](Mock-Press-Release) to help you understand the goals of the group.
+* Please review the [Charter](Charter) to help you understand the goals of the group.
 
 **Just click the "Edit" button in the top-right corner to edit any page on this wiki.  Don't fork it.  Just edit in place.**
 
