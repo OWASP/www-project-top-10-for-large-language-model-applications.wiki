@@ -10,8 +10,6 @@ Passcode: 902431
 
 # Previous Meeting Records
 
-https://youtu.be/mIQZZTPs364
-
 July 27th, 2023: Meeting 5
 * [Meeting Recording](https://youtu.be/mIQZZTPs364)
 * [Slide Deck](https://docs.google.com/presentation/d/1YjvmPX3hvAWpowGMxEBuOOCQrxu8Xi8T0TRgDWUpf_I/edit?usp=sharing)
