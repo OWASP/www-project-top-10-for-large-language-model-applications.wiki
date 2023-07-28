@@ -6,6 +6,7 @@ Join Zoom Meeting
 https://contrastsecurity.zoom.us/j/3647892504?pwd=enFpQUlhOXkxTDJjcWF3clJZaFhFQT09
 
 Meeting ID: 364 789 2504
+
 Passcode: 902431
 
 # Previous Meeting Records
