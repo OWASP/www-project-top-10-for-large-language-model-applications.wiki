@@ -107,3 +107,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Bit79](https://bit79.ca)
 *  [stackArmor](https://www.stackArmor.com)
 *  [Cohere](https://cohere.com)
+*  [Quiq](https://quiq.com)
