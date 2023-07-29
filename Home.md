@@ -8,5 +8,3 @@ If you're interested in current stable release of the Top 10 list you can find t
 
 If you'd like to share feedback and suggestions about the list you can find [channels here](Feedback).
 
-**Just click the "Edit" button in the top-right corner to edit any page on this wiki.  Don't fork it.  Just edit in place.**
-
