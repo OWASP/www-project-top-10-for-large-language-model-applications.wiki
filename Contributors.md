@@ -83,7 +83,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Dotan Nahum | [Check Point](https://www.checkpoint.com) | [LinkedIn](https://www.linkedin.com/in/jondot), [Twitter](https://twitter.com/jondot), [GitHub](https://github.com/jondot) |
 | Bob Simonoff | [Blue Yonder](https://blueyonder.com/) | [LinkedIn](https://www.linkedin.com/in/bob-simonoff/) |
 | Chadd Watson |  | [LinkedIn](https://www.linkedin.com/in/chaddwatson/), [Twitter](https://twitter.com/casp1anx) | 
-| Aubrey King | [F5 DevCentral] (https://community.f5.com) | [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5) |
+| Aubrey King | [F5 DevCentral](https://community.f5.com) | [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5) |
 
 # Supporting Organizations
 
