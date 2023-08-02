@@ -109,3 +109,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [stackArmor](https://www.stackArmor.com)
 *  [Cohere](https://cohere.com)
 *  [Quiq](https://quiq.com)
+*  [Lakera](https://lakera.ai)
