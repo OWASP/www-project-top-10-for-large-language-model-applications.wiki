@@ -87,7 +87,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Aubrey King | [F5 DevCentral](https://community.f5.com) | [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5) |
 | Manish Kumar Yadav | [SAP](https://www.sap.com) | [LinkedIn](https://www.linkedin.com/in/manish-infosec/), [Twitter](https://twitter.com/YadavManish07) |
 | Ron F. Del Rosario| [SAP](https://www.sap.com) | [LinkedIn](https://www.linkedin.com/in/ronaldfloresdelrosario), [Twitter](https://twitter.com/guerilla7) |
-| Abubakkar khan Fazla Rabbi | [LinkedIn](https://www.linkedin.com/in/abubakkarkhanfazlarabbi), [Twitter](https://twitter.com/H4xor_Abub4kker)|
+| Abubakkar khan Fazla Rabbi| Security Researcher | [LinkedIn](https://www.linkedin.com/in/abubakkarkhanfazlarabbi), [Twitter](https://twitter.com/H4xor_Abub4kker)|
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
