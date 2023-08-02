@@ -90,3 +90,4 @@ Links to articles, papers, books, etc. that contain useful educational materials
 
 ## Companion Projects
 * [OWASP AI Security and Privacy Guide](https://owasp.org/www-project-ai-security-and-privacy-guide/)
+* [Damn Vulnerable LLM Project](https://github.com/harishsg993010/DamnVulnerableLLMProject)
