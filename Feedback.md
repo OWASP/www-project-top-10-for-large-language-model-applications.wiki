@@ -13,7 +13,7 @@ The LLM Top 10 project uses [Github issues](https://github.com/OWASP/www-project
 * `enhancement`: For a change or addition to the Top-10, such as clarifications/re-wordings, additional examples, links to external resources, etc
 * `extension`: For something that extends the Top-10 but is not part of the core project; for example cheat-sheets, guides, intentionally-vulnerable apps, etc.
 
-You can optionally add additional tags if your issue relates to specific Top 10 entries:
+You can optionally add additional labels if your issue relates to specific Top 10 entries or assets:
 * `llm-01`: Relates to LLM Top-10 entry #1
 * `llm-02`: Relates to LLM Top-10 entry #2
 * ...etc...
@@ -22,7 +22,7 @@ You can optionally add additional tags if your issue relates to specific Top 10 
 * `pdf`: Indicates an issue specific to the PDF document 
 * `website`: Indicates an issue specific to llmtop10.com
 
-As issues are managed by the project team, additional tags may be applied:
+As issues are managed by the project team, additional labels may be applied:
 * `duplicate`: Indicates this is a duplicate of an existing issue
 * `discuss`: Indicates that this issue requires a deeper discussion
 * `wontfix`: Indicates a deliberate decision has been made not to fix the issue
