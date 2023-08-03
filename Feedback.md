@@ -19,6 +19,8 @@ You can optionally add additional tags if your issue relates to specific Top 10 
 * ...etc...
 * `llm-10`: Relates to LLM Top-10 entry #10
 * `llm-other`: Relates to a topic that is not (yet) covered by the Top-10
+* `pdf`: Indicates an issue specific to the PDF document 
+* `website`: Indicates an issue specific to llmtop10.com
 
 As issues are managed by the project team, additional tags may be applied:
 * `duplicate`: Indicates this is a duplicate of an existing issue
