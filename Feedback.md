@@ -26,3 +26,24 @@ As issues are managed by the project team, additional labels may be applied:
 * `duplicate`: Indicates this is a duplicate of an existing issue
 * `discuss`: Indicates that this issue requires a deeper discussion
 * `wontfix`: Indicates a deliberate decision has been made not to fix the issue
+
+## Issue Triage
+Project contributors performing triage on newly-raised issues should:
+* Add/adjust relevant tags/labels (see above).
+* Perform a search to see if this is an obvious duplicate; if certain, label as `duplicate`, link to the original issue, and close the new issue.
+* Otherwise, assign the issue to the appropriate lead based on the following:
+
+| Topic | Lead | GitHub ID |
+|---|---|---|
+| LLM-01 Prompt Injection | GTK | GTKlondike |
+| LLM-02 Insecure Output Handling | GTK | GTKlondike |
+| LLM-03 Training Data Poisoning | Ads | GangGreenTemperTatum |
+| LLM-04 Model Denial of Service | Ken H | kenhuangus |
+| LLM-05 Supply Chain Vulnerabilities | John S | jsotiro |
+| LLM-06 Sensitive Information Disclosure | Ads | GangGreenTemperTatum |
+| LLM-07 Insecure Plugin Design | John S | jsotiro |
+| LLM-08 Excessive Agency | Andy S | rot169  |
+| LLM-09 Overreliance | Steve W | virtualsteve-star|
+| LLM-10 Model Theft | Ads | GangGreenTemperTatum |
+| PDF | Mike F | <tbc> |
+| Website | Mike F | <tbc> |
