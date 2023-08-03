@@ -10,7 +10,7 @@ These individuals played especially key roles in the creation of the version 1.0
 | Autumn Moulder     | PR Lead        |                       |                                                                                     |
 | Ads Dawson         | Expert         | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Andy Smith         | Expert         |                       | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/)|
-| David Rowe         | Expert         |                       |                                                                                     |
+| David Rowe         | Expert         |   [AWS](http://aws.amazon.com)                    |    [LinkedIn](https://www.linkedin.com/in/davidprowe/),    [Twitter](https://twitter.com/davidprowe/), [GitHub](https://github.com/davidprowe)                                                                             |
 | Eugene Neelou      | Expert         |                       | [LinkedIn](https://www.linkedin.com/in/eneelou/), [Twitter](https://twitter.com/eneelou) |
 | Gavin Klondike     | Expert         | [AI Village](https://aivillage.org/) | [Twitter](https://twitter.com/GTKlondike), [YouTube](https://www.youtube.com/@NetsecExplained), [Personal](https://netsecexplained.com/) |
 | Itamar Golan       | Expert         |                       | [LinkedIn](https://www.linkedin.com/in/itamar-g1), [GitHub](https://github.com/itamargol/openai/), [Twitter](https://twitter.com/ItakGol?t=7TpWIZxdszI22K0eSkatjA&s=09/) |
