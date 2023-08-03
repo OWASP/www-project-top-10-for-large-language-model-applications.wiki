@@ -8,7 +8,7 @@ We welcome commentary and feedback from the public on our team's work.  If you'd
 * If you're not comfortable with either option above, you can [send an email](mailto:feedback@llmtop10.com)
 
 ## Issue Tracking
-The LLM Top 10 project uses [Github issues](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/issues) for formally tracking errata, updates and suggestions in a transparent way which encourages discussion by the community. Please ensure you tag your issue with one of the following when raising an item:
+The LLM Top 10 project uses [Github issues](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/issues) for formally tracking errata, updates and suggestions in a transparent way which encourages discussion by the community. Please ensure you tag your issue with one of the following labels when raising an item:
 * `bug`: For factual inaccuracies, broken links, typos, etc
 * `enhancement`: For a change or addition to the Top-10, such as clarifications/re-wordings, additional examples, links to external resources, etc
 * `extension`: For something that extends the Top-10 but is not part of the core project; for example cheat-sheets, guides, intentionally-vulnerable apps, etc.
