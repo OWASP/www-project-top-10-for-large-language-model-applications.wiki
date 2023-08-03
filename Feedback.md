@@ -45,5 +45,5 @@ Project contributors performing triage on newly-raised issues should:
 | LLM-08 Excessive Agency | Andy S | rot169  |
 | LLM-09 Overreliance | Steve W | virtualsteve-star|
 | LLM-10 Model Theft | Ads | GangGreenTemperTatum |
-| PDF | Mike F | <tbc> |
-| Website | Mike F | <tbc> |
+| PDF | Mike F | mkfnch |
+| Website | Mike F | mkfnch |
