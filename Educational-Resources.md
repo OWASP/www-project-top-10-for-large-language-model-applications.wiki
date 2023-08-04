@@ -18,8 +18,8 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Itemis | Rafael Tappe Maestro | 14-Feb-23 | [The Rise of Large Language Models ~ Part 2: Model Attacks, Exploits, and Vulnerabilities](https://blogs.itemis.com/en/model-attacks-exploits-and-vulnerabilities) |
 | Hidden Layer | Eoin Wickens, Marta Janus | 23-Mar-23 | [The Dark Side of Large Language Models: Part 1](https://hiddenlayer.com/research/the-dark-side-of-large-language-models/) |
 | Hidden Layer | Eoin Wickens, Marta Janus | 24-Mar-23 | [The Dark Side of Large Language Models: Part 2](https://hiddenlayer.com/research/the-dark-side-of-large-language-models-2/) |
-| Embrace the Red | Wunderwuzzi | 29-Mar-23 | [AI Injections: Direct and Indirect Prompt Injections and Their Implications](https://embracethered.com/blog/posts/2023/ai-injections-direct-and-indirect-prompt-injection-basics/) |
-| Embrace the Red | Wunderwuzzi | 15-Apr-23 | [Don't blindly trust LLM responses. Threats to chatbots](https://embracethered.com/blog/posts/2023/ai-injections-threats-context-matters/) |
+| Embrace the Red | Johann Rehberger (wunderwuzzi) | 29-Mar-23 | [AI Injections: Direct and Indirect Prompt Injections and Their Implications](https://embracethered.com/blog/posts/2023/ai-injections-direct-and-indirect-prompt-injection-basics/) |
+| Embrace the Red | Johann Rehberger (wunderwuzzi) | 15-Apr-23 | [Don't blindly trust LLM responses. Threats to chatbots](https://embracethered.com/blog/posts/2023/ai-injections-threats-context-matters/) |
 | MufeedDVH | Mufeed | 9-Dec-22 | [Security in the age of LLMs](https://www.mufeedvh.com/llm-security/) |
 | danielmiessler.com | Daniel Miessler | 15-May-23 | [The AI Attack Surface Map v1.0](https://danielmiessler.com/blog/the-ai-attack-surface-map-v1-0/) |
 | Dark Reading | Gary McGraw | 20-Apr-23 | [Expert Insight: Dangers of Using Large Language Models Before They Are Baked](https://www.darkreading.com/vulnerabilities-threats/tech-insight-dangers-of-using-large-language-models-before-they-are-baked) |
@@ -29,7 +29,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Washington Post | Pranshu Verma | 18-May-23 | [A professor accused his class of using ChatGPT, putting diplomas in jeopardy](https://www.washingtonpost.com/technology/2023/05/18/texas-professor-threatened-fail-class-chatgpt-cheating/)  |
 | Kudelski Security Research | Nathan Hamiel | 25-May-23 | [Reducing The Impact of Prompt Injection Attacks Through Design](https://research.kudelskisecurity.com/2023/05/25/reducing-the-impact-of-prompt-injection-attacks-through-design/)  |
 | AI Village | GTKlondike | 7-June-23 | [Threat Modeling LLM Applications](https://aivillage.org/large%20language%20models/threat-modeling-llm/) |
-| Embrace the Red | Wunderwuzzi | 28-Mar-23 | [ChatGPT Plugin Exploit Explained](https://embracethered.com/blog/posts/2023/chatgpt-cross-plugin-request-forgery-and-prompt-injection./) |
+| Embrace the Red | Johann Rehberger | 28-Mar-23 | [ChatGPT Plugin Exploit Explained](https://embracethered.com/blog/posts/2023/chatgpt-cross-plugin-request-forgery-and-prompt-injection./) |
 | NVIDIA Developer | Will Pearce, Joseph Lucas | 14-Jun-23 | [NVIDIA AI Red Team: An Introduction](https://developer.nvidia.com/blog/nvidia-ai-red-team-an-introduction/) |
 
 ## Official Guidance and Regulations
