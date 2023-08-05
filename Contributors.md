@@ -115,3 +115,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Cohere](https://cohere.com)
 *  [Quiq](https://quiq.com)
 *  [Lakera](https://lakera.ai)
+*  [Credal.ai](https://credal.ai)
