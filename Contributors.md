@@ -91,6 +91,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Abubakkar khan Fazla Rabbi| Security Researcher | [LinkedIn](https://www.linkedin.com/in/abubakkarkhanfazlarabbi), [Twitter](https://twitter.com/H4xor_Abub4kker)|
 | Manojava Bharadwaj Bhagavathula |  | [LinkedIn](https://www.linkedin.com/in/manojbhagavathula/) |
 | Ravi Bhandia | | [LinkedIn](https://www.linkedin.com/in/ravibhandia/) |
+| Ravin Thambapillai | [Credal.ai](https://credal.ai/) | [LinkedIn](https://www.linkedin.com/in/ravin-thambapillai-77aa0a11/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
