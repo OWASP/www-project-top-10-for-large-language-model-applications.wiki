@@ -21,3 +21,4 @@ These individuals played especially key roles in the creation of the version 1.0
 | Manjesh S          | Expert         | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/manjesh24/), [Twitter](https://twitter.com/Manjesh24) | 
 | Rachit Sood        | Expert         |  | [LinkedIn](https://www.linkedin.com/in/composedsecurity/), [Twitter](https://twitter.com/sn4kecharming)                                                                                    |
 | Rich Harang        | Expert         |    [NVIDIA](http://www.nvidia.com/)                   | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
+| Vishwas Manral        | Expert         |    [Precize](http://www.precize.io/)                   | [LinkedIn](https://www.linkedin.com/in/vishwasmanral/), [Twitter](https://twitter.com/vmanral) |
