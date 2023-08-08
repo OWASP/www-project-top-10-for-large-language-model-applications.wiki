@@ -37,13 +37,13 @@ Project contributors performing triage on newly-raised issues should:
 |---|---|---|
 | LLM-01 Prompt Injection | GTK | GTKlondike |
 | LLM-02 Insecure Output Handling | GTK | GTKlondike |
-| LLM-03 Training Data Poisoning | Ads | GangGreenTemperTatum |
+| LLM-03 Training Data Poisoning | Ads | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
 | LLM-04 Model Denial of Service | Ken H | kenhuangus |
 | LLM-05 Supply Chain Vulnerabilities | John S | jsotiro |
-| LLM-06 Sensitive Information Disclosure | Ads | GangGreenTemperTatum |
+| LLM-06 Sensitive Information Disclosure | Ads | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
 | LLM-07 Insecure Plugin Design | John S | jsotiro |
 | LLM-08 Excessive Agency | Andy S | rot169  |
 | LLM-09 Overreliance | Steve W | virtualsteve-star|
-| LLM-10 Model Theft | Ads | GangGreenTemperTatum |
+| LLM-10 Model Theft | Ads | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
 | PDF | Mike F | mkfnch |
 | Website | Mike F | mkfnch |
