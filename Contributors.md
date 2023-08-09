@@ -8,6 +8,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ads Dawson | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Vishwas Manral | [Precize](https://www.precize.io) | [LinkedIn](https://www.linkedin.com/in/vishwasmanral/), [GitHub](https://github.com/vishwasmanral) |
 | Ravi Singh | [AddValueMachine Inc](https://www.addvaluemachine.com) | [LinkedIn](https://www.linkedin.com/in/ravisingh0/) |
+| Fernando Calderon | [Unit42 Palo Alto Networks](https://unit42.paloaltonetworks.com/) | |
 | Jeff Williams | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/planetlevel/), [Twitter](https://twitter.com/planetlevel), [GitHub](https://github.com/planetlevel) |
 | Leon Derczynski | [U Washington](https://www.uw.edu), [IT University Copenhagen](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/)|
 | Reza Rashidi | [HADESS](https://hadess.io/) | [LinkedIn](https://www.linkedin.com/in/rezaduty/), [GitHub](https://github.com/rezaduty) |
