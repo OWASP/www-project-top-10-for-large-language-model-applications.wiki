@@ -95,6 +95,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ravin Thambapillai | [Credal.ai](https://credal.ai/) | [LinkedIn](https://www.linkedin.com/in/ravin-thambapillai-77aa0a11/) |
 | Shali Mor |  | [LinkedIn](https://www.linkedin.com/in/shali-mor/) |
 | Jenn Slawson | [FedEx](https://www.fedex.com) | [LinkedIn](https://www.linkedin.com/in/jenn-slawson/) |
+| Yevhenii Molchanov | [SumUp](https://sumup.com/) | [LinkedIn](https://www.linkedin.com/in/yevhenii-m-aa565212c/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
