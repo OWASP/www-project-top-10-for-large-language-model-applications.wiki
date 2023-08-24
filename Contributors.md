@@ -97,6 +97,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Jenn Slawson | [FedEx](https://www.fedex.com) | [LinkedIn](https://www.linkedin.com/in/jenn-slawson/) |
 | Yevhenii Molchanov | [SumUp](https://sumup.com/) | [LinkedIn](https://www.linkedin.com/in/yevhenii-m-aa565212c/) |
 | Ophir Dror|  | [LinkedIn](https://www.linkedin.com/in/ophirdror/), [Twitter](https://twitter.com/DrorOphir)|
+| Alycia DuBry |  | [LinkedIn](https://www.linkedin.com/in/alycia-dubry-b7452066/)
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
