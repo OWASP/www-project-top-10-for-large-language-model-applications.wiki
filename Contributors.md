@@ -98,6 +98,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Yevhenii Molchanov | [SumUp](https://sumup.com/) | [LinkedIn](https://www.linkedin.com/in/yevhenii-m-aa565212c/) |
 | Ophir Dror|  | [LinkedIn](https://www.linkedin.com/in/ophirdror/), [Twitter](https://twitter.com/DrorOphir)|
 | Alycia DuBry |  | [LinkedIn](https://www.linkedin.com/in/alycia-dubry-b7452066/)
+| Sanket Naik |  | [LinkedIn](https://www.linkedin.com/in/sanketnaik/)
+
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
@@ -123,3 +125,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Quiq](https://quiq.com)
 *  [Lakera](https://lakera.ai)
 *  [Credal.ai](https://credal.ai)
+*  [Palosade](https://palosade.com)
