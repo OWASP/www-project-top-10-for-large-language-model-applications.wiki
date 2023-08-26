@@ -2,37 +2,68 @@
 
 # Phase 3 Instructions for the Expert Group
 
-Dear Team,
+Dear Team and our fantastic community,
 
-Following our phenomenal efforts from the launch of the project to achieve v1.0, we are still continuing our mission of continuous and development and therefore look to produce a minor version of v1.1 by October 1 2023.
+Following our phenomenal research efforts, discussions and publication from the launch of the project to achieve v1.0, we are still continuing our mission of continuous and development and therefore look to produce a minor version of v1.1 by October 1 2023.
 
-**-----TBC-----**
+This page is to define, explain and orchestrate a set of sprints for the project to achieve the above timeline milestone.
 
-Thank you for your continued dedication, hard work and never ending drive from the [project leaders](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/leaders.md).
+From the [project leaders](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/leaders.md), thank you for your continued dedication, hard work and never ending drive.
 
-## Sprint 1: Fine-tuning the low-hanging fruit of v1.0
+We are OWASP.
+
+<br>
+
+## Sprint 1: Fine-tuning v1.0
 **Dates: September 1 2023 to September 9 2023**
 
-In this sprint, we will **-----TBC-----**
+In this sprint, we will initially remediate fix typo's, grammatical errors and inconsistencies from the initial publication to ensure we have solid conformity. This will mainly be driven on the initiative of the nominated vulnerability leads to focus soley on their assigned vulnerabilities as well as the summary page. Once complete, this will be fed back to the style and design teams for curating.
 
-There are four ways you can contribute now:
+Our style team ([**#team-llm-style**](https://owasp.slack.com/archives/C05N6PWC1M2)) will tasked to idealize new ways of enhancing our style and approach to the design, working closely with the design team. Similar to the above, any inconsistencies or feedback will be collected at this stage.
 
-* 
-* 
-* 
+There are four ways you can contribute during this sprint:
+
+* Report any criteria mentioned above in the specific vulnerability channels (**#team-llm-**`X`)
+* Raise a GitHub issue against the project with the relevant vulnerability and label, identifying the problem and working the vulnerability lead to resolution
 * Team up on improving an Entry
+* Continue to build and enhance the [Definitions](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Definitions) glossary within the wiki
 
-## Sprint 2: **-----TBC-----**
+## Sprint 2: Call for Amendments from the Project Community
 **Dates: September 9 2023 to September 15 2023**
 
-**-----TBC-----**
+In this sprint, we will open up the current publication to scrutizing from the OWASP community as well as project leads to enhance the list, fix inconsistencies or suggest improvements.
 
-## Sprint 3: **-----TBC-----**
+This is mainly encouraged through raising a GitHub issue against the project with the relevant vulnerability and label, identifying the problem and working the vulnerability lead to resolution. This is also encouraged via the specific vulnerability channels (**#team-llm-**`X`).
+
+Anything that does not meet this deadline will be incorporate into later versions. During this phase, we will encourage and welcome any suggestions to adding or removing vulnerability entries into or from the top 10, but is out of scope for this minor version release.
+
+There are three ways you can contribute during this sprint:
+
+* Report any criteria mentioned above in the specific vulnerability channel(s) (**#team-llm-**`X`)
+* Raise a GitHub issue against the project with the relevant vulnerability and label, identifying the problem and working the vulnerability lead to resolution
+* Team up on improving an Entry
+
+## Sprint 3: Follow-Up Feedback Tuning
 **Dates: September 16 2023 to September 22 2023**
 
-**-----TBC-----**
+In this short sprint, vulnerability leads will be responsible to refine and submit their PR's to the [v1_1 directory](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/1_1_vulns) based on feedback and data sources from Sprint 2.
 
-## Sprint 3: Launching and publishing v1.1
+A `CODEOWNERS` file was [introduced](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/commit/9d088fb07cb23208e0f5be7b1cadbc87d1dd021c) to improve the accuracy of PR content. It is asked upon the vulnerability leads to team up with another lead to cross-check each other's submission before finalizing.
+
+There is one main method you can contribute during this sprint:
+
+* Work with the dedicated leads and provide support via GitHub issues or Slack channels during refinement and fine-tuning
+
+## Sprint 4: Launching and publishing v1.1
 **Dates: September 23 2023 to October 1 22 2023**
 
-**-----TBC-----**
+In this slightly longer sprint, the style and design leads will be responsible for distributing workloads in their respective teams to shift the efforts from v1_1 source code control into the publications and design documents such as the website, a new curated PDF (including an "improvements and changes" section to distinguish key differences between releases as well as the localization releases where significant changes have been made.
+
+<br>
+
+## Other Information:
+
+- Please follow the [#project-top10-for-llm](https://owasp.slack.com/archives/C05956H7R8R) to stay up to date with news, announcements and other information
+- We encourage you to join our biweekly [meetings](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Meetings)
+- Please encourage others to join this fantastic community and the OWASP family
+- Spread the word of the project, be proud!
