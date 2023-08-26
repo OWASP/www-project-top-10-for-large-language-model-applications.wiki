@@ -8,9 +8,11 @@ Following our phenomenal research efforts, discussions and publication from the 
 
 This page is to define, explain and orchestrate a set of sprints for the project to achieve the above timeline milestone.
 
-From the [project leaders](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/leaders.md), thank you for your continued dedication, hard work and never ending drive.
+Thank you for your continued dedication, hard work and never ending drive.
 
 We are OWASP.
+
+-Ads Dawson, Version 1.1 Project Lead
 
 <br>
 
