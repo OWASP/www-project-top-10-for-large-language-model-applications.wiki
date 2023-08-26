@@ -1,6 +1,6 @@
 # 👷 **Not yet live - WIP** 👷
 
-# Phase 3 Instructions for the Expert Group
+# v1.1 Instructions for the Expert Group
 
 Dear Team and our fantastic community,
 
