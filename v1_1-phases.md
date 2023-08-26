@@ -26,7 +26,8 @@ There are four ways you can contribute during this sprint:
 * Report any criteria mentioned above in the specific vulnerability channels (**#team-llm-**`X`)
 * Raise a GitHub issue against the project with the relevant vulnerability and label, identifying the problem and working the vulnerability lead to resolution
 * Team up on improving an Entry
-* Continue to build and enhance the [Definitions](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Definitions) glossary within the wiki
+* Continue to build and enhance the [Definitions](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Definitions) glossary within the project wiki
+* Continue to build and enhance the [Educational Resources](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Educational-Resources) within the project wiki
 
 ## Sprint 2: Call for Amendments from the Project Community
 **Dates: September 9 2023 to September 15 2023**
@@ -40,7 +41,7 @@ Anything that does not meet this deadline will be incorporate into later version
 There are three ways you can contribute during this sprint:
 
 * Report any criteria mentioned above in the specific vulnerability channel(s) (**#team-llm-**`X`)
-* Raise a GitHub issue against the project with the relevant vulnerability and label, identifying the problem and working the vulnerability lead to resolution
+* Raise a GitHub [issue](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Feedback#issue-tracking) against the project with the relevant vulnerability and label, identifying the problem and working the vulnerability lead to resolution
 * Team up on improving an Entry
 
 ## Sprint 3: Follow-Up Feedback Tuning
@@ -52,7 +53,7 @@ A `CODEOWNERS` file was [introduced](https://github.com/OWASP/www-project-top-10
 
 There is one main method you can contribute during this sprint:
 
-* Work with the dedicated leads and provide support via GitHub issues or Slack channels during refinement and fine-tuning
+* Work with the dedicated leads and provide support via GitHub [issues](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Feedback#issue-tracking) or Slack channels during refinement and fine-tuning
 
 ## Sprint 4: Launching and publishing v1.1
 **Dates: September 23 2023 to October 1 22 2023**
@@ -61,7 +62,7 @@ In this slightly longer sprint, the style and design leads will be responsible f
 
 <br>
 
-## Other Information:
+## Other Information
 
 - Please follow the [#project-top10-for-llm](https://owasp.slack.com/archives/C05956H7R8R) to stay up to date with news, announcements and other information
 - We encourage you to join our biweekly [meetings](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Meetings)
