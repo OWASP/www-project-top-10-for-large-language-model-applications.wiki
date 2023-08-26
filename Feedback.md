@@ -31,19 +31,20 @@ As issues are managed by the project team, additional labels may be applied:
 Project contributors performing triage on newly-raised issues should:
 * Add/adjust relevant tags/labels (see above).
 * Perform a search to see if this is an obvious duplicate; if certain, label as `duplicate`, link to the original issue, and close the new issue.
-* Otherwise, assign the issue to the appropriate lead based on the following:
+* Otherwise, assign the issue to the appropriate lead based on the defined project `CODEOWNERS` [file](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/CODEOWNERS) which is deemed the single source of truth for current vulnerability leads
+* The below is a different visual aid to represent this
 
 | Topic | Lead | GitHub ID |
 |---|---|---|
-| LLM-01 Prompt Injection | GTK | GTKlondike |
-| LLM-02 Insecure Output Handling | GTK | GTKlondike |
-| LLM-03 Training Data Poisoning | Ads | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
-| LLM-04 Model Denial of Service | Ken H | kenhuangus |
-| LLM-05 Supply Chain Vulnerabilities | John S | jsotiro |
-| LLM-06 Sensitive Information Disclosure | Ads | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
-| LLM-07 Insecure Plugin Design | John S | jsotiro |
-| LLM-08 Excessive Agency | Andy S | rot169  |
-| LLM-09 Overreliance | Steve W | virtualsteve-star|
-| LLM-10 Model Theft | Ads | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
-| PDF | Mike F | mkfnch |
-| Website | Mike F | mkfnch |
+| LLM-01 Prompt Injection | Leon | [leondz](https://github.com/leondz/) |
+| LLM-02 Insecure Output Handling | Ken H | [kenguangus](https://github.com/kenhuangus) |
+| LLM-03 Training Data Poisoning | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
+| LLM-04 Model Denial of Service | Ken H | [kenguangus](https://github.com/kenhuangus) |
+| LLM-05 Supply Chain Vulnerabilities | John S | [jsotiro](https://github.com/jsotiro) |
+| LLM-06 Sensitive Information Disclosure | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
+| LLM-07 Insecure Plugin Design | John S | [jsotiro](https://github.com/jsotiro) |
+| LLM-08 Excessive Agency | Andy S | [rot169](https://github.com/rot169) |
+| LLM-09 Overreliance | Steve W | [virtualsteve-star](https://github.com/virtualsteve-star) |
+| LLM-10 Model Theft | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
+| PDF | Mike F | [mkfnch](https://github.com/mkfnch) | 
+| Website | Mike F | [mkfnch](https://github.com/mkfnch) |
