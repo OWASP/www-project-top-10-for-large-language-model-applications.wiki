@@ -34,17 +34,17 @@ Project contributors performing triage on newly-raised issues should:
 * Otherwise, assign the issue to the appropriate lead based on the defined project `CODEOWNERS` [file](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/CODEOWNERS) which is deemed the single source of truth for current vulnerability leads
 * The below is a different visual aid to represent this
 
-| Topic | Lead | GitHub ID |
-|---|---|---|
-| LLM-01 Prompt Injection | Leon | [leondz](https://github.com/leondz/) |
-| LLM-02 Insecure Output Handling | Ken H | [kenguangus](https://github.com/kenhuangus) |
-| LLM-03 Training Data Poisoning | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
-| LLM-04 Model Denial of Service | Ken H | [kenguangus](https://github.com/kenhuangus) |
-| LLM-05 Supply Chain Vulnerabilities | John S | [jsotiro](https://github.com/jsotiro) |
-| LLM-06 Sensitive Information Disclosure | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
-| LLM-07 Insecure Plugin Design | John S | [jsotiro](https://github.com/jsotiro) |
-| LLM-08 Excessive Agency | Andy S | [rot169](https://github.com/rot169) |
-| LLM-09 Overreliance | Steve W | [virtualsteve-star](https://github.com/virtualsteve-star) |
-| LLM-10 Model Theft | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) |
-| PDF | Mike F | [mkfnch](https://github.com/mkfnch) | 
-| Website | Mike F | [mkfnch](https://github.com/mkfnch) |
+| **Topic** | **Lead** | **GitHub ID** | **Slack Channel** |
+|---|---|---|---|
+| LLM-01 Prompt Injection | Leon | [leondz](https://github.com/leondz/) | [#team-llm-promptinjection](https://owasp.slack.com/archives/C05FHTB7QH0) |
+| LLM-02 Insecure Output Handling | Ken H | [kenguangus](https://github.com/kenhuangus) | [#team-llm-insecureoutput](https://owasp.slack.com/archives/C05FWGLNLN5) |
+| LLM-03 Training Data Poisoning | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) | [#team-llm-ads_data_poisoning](https://owasp.slack.com/archives/C05F7JWFYBU) |
+| LLM-04 Model Denial of Service | Ken H | [kenguangus](https://github.com/kenhuangus) | #team-llm-denial |
+| LLM-05 Supply Chain Vulnerabilities | John S | [jsotiro](https://github.com/jsotiro) | [#team-llm-suppy_chain](https://owasp.slack.com/archives/C05EV6GJ0ET) |
+| LLM-06 Sensitive Information Disclosure | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) | [#team-llm_sensitive_information_disclosure](https://owasp.slack.com/archives/C05FL7WB1BK) |
+| LLM-07 Insecure Plugin Design | John S | [jsotiro](https://github.com/jsotiro) | [#team-llm-insecure-plugins](https://owasp.slack.com/archives/C05FES921DL) |
+| LLM-08 Excessive Agency | Andy S | [rot169](https://github.com/rot169) | [#team-llm-excessiveagency](https://owasp.slack.com/archives/C05F5FS9WD9) |
+| LLM-09 Overreliance | Steve W | [virtualsteve-star](https://github.com/virtualsteve-star) | [#team-llm-insecure-plugins](https://owasp.slack.com/archives/C05FES921DL) |
+| LLM-10 Model Theft | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) | [#team-llm-ads_model_theft](https://owasp.slack.com/archives/C05GY6S3YJD) |
+| PDF | Mike F | [mkfnch](https://github.com/mkfnch) | NA |
+| Website | Mike F | [mkfnch](https://github.com/mkfnch) | NA |
