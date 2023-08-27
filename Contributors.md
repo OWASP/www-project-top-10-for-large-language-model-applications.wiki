@@ -126,3 +126,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Lakera](https://lakera.ai)
 *  [Credal.ai](https://credal.ai)
 *  [Palosade](https://palosade.com)
+*  [Prompt Security](https://prompt.security)
