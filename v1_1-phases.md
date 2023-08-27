@@ -1,5 +1,3 @@
-# 👷 **Not yet live - WIP** 👷
-
 # v1.1 Instructions for the Expert Group
 
 Dear Team and our fantastic community,
