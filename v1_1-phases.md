@@ -56,7 +56,7 @@ There is one main method you can contribute during this sprint:
 * Work with the dedicated leads and provide support via GitHub [issues](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Feedback#issue-tracking) or Slack channels during refinement and fine-tuning
 
 ## Sprint 4: Launching and publishing v1.1
-**Dates: September 23 2023 to October 1 22 2023**
+**Dates: September 23 2023 to October 1 2023**
 
 In this slightly longer sprint, the style and design leads will be responsible for distributing workloads in their respective teams to shift the efforts from v1_1 source code control into the publications and design documents such as the website, a new curated PDF (including an "improvements and changes" section to distinguish key differences between releases as well as the localization releases where significant changes have been made.
 
