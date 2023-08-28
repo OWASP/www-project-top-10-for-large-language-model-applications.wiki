@@ -15,7 +15,7 @@ We are OWASP.
 <br>
 
 ## Sprint 1: Fine-tuning v1.0
-**Dates: September 1 2023 to September 9 2023**
+**Dates: September 1 2023 to September 8 2023**
 
 In this sprint, we will initially remediate fix typo's, grammatical errors and inconsistencies from the initial publication to ensure we have solid conformity. This will mainly be driven on the initiative of the nominated vulnerability leads to focus soley on their assigned vulnerabilities as well as the summary page. Once complete, this will be fed back to the style and design teams for curating.
 
