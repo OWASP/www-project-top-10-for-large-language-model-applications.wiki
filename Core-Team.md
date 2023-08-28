@@ -21,6 +21,6 @@ These individuals are currently helping to lead and govern the project.
 | Rachit Sood        | Expert         |  | [LinkedIn](https://www.linkedin.com/in/composedsecurity/), [Twitter](https://twitter.com/sn4kecharming)                                                                                    |
 | Rich Harang        | Expert         |    [NVIDIA](http://www.nvidia.com/)                   | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
 | Will Chilcutt | Postmaster | [Yahoo](https://www.yahooinc.com/) | [LinkedIn](https://www.linkedin.com/in/willchilcutt/), [Twitter](https://twitter.com/WillChilcutt) |
-| Emmanuel Guilherme Junior | 2.0 Methodology Lead | [McMaster University](https://www.mcmaster.ca/) | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
+| Emmanuel Guilherme Junior | 2.0 Methodology Lead |  | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
 | Bob Simonoff | Diagram Lead | [Blue Yonder](https://blueyonder.com/) | [LinkedIn](https://www.linkedin.com/in/bob-simonoff/) |
 | Jason Ross | Style Lead | [Salesforce](https://www.salesforce.com/) | [LinkedIn](https://www.linkedin.com/in/algorythm/), [Blog](https://freezion.com) |
