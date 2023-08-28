@@ -9,7 +9,7 @@ These individuals are currently helping to lead and govern the project.
 | Mike Finch         | Design Lead    | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
 | Autumn Moulder     | PR Lead        |                       |                                                                                     |
 | Ads Dawson         | v1.1 Release Lead & Entry Lead | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
-| Andy Smith         | Feedback Lead |                       | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/)|
+| Andy Smith         | Feedback Lead & Entry Lead |                       | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/)|
 | David Rowe         | Expert         |   [AWS](http://aws.amazon.com)                    |    [LinkedIn](https://www.linkedin.com/in/davidprowe/),    [Twitter](https://twitter.com/davidprowe/), [GitHub](https://github.com/davidprowe)                                                                             |
 | Eugene Neelou      | Expert         |                       | [LinkedIn](https://www.linkedin.com/in/eneelou/), [Twitter](https://twitter.com/eneelou) |
 | Gavin Klondike     | Expert         | [AI Village](https://aivillage.org/) | [Twitter](https://twitter.com/GTKlondike), [YouTube](https://www.youtube.com/@NetsecExplained), [Personal](https://netsecexplained.com/) |
