@@ -99,6 +99,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ophir Dror|  | [LinkedIn](https://www.linkedin.com/in/ophirdror/), [Twitter](https://twitter.com/DrorOphir)|
 | Alycia DuBry |  | [LinkedIn](https://www.linkedin.com/in/alycia-dubry-b7452066/)
 | Sanket Naik | [Palosade](https://palosade.com) | [LinkedIn](https://www.linkedin.com/in/sanketnaik/)
+| Mehdi Karimi | | [LinkedIn](https://www.linkedin.com/in/mbiuki/)
 
 # Supporting Organizations
 
@@ -127,3 +128,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Credal.ai](https://credal.ai)
 *  [Palosade](https://palosade.com)
 *  [Prompt Security](https://prompt.security)
+*  [NuBinary](https://nubinary.com/)
