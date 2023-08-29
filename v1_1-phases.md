@@ -51,6 +51,9 @@ In this short sprint, vulnerability leads will be responsible to refine and subm
 
 A `CODEOWNERS` file was [introduced](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/commit/9d088fb07cb23208e0f5be7b1cadbc87d1dd021c) to improve the accuracy of PR content. It is asked upon the vulnerability leads to team up with another lead to cross-check each other's submission before finalizing.
 
+**Instructions for Entry Leads:**
+- As per my message on Slack [here](https://owasp.slack.com/archives/C05CM6DUZ1D/p1693236782739689), please ensure to submit all commit's and PR's using a linter on your IDE. [This extension](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) is recommended as most people use `vscode` for us to match across the board and in aid for us to fix easy low-hanging fruit such as typo's, grammatical errors for consistency and solid conformity across all vulnerability entries.
+
 There is one main method you can contribute during this sprint:
 
 * Work with the dedicated leads and provide support via GitHub [issues](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Feedback#issue-tracking) or Slack channels during refinement and fine-tuning
