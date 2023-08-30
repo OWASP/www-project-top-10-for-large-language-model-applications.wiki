@@ -71,3 +71,5 @@ In this slightly longer sprint, the style and design leads will be responsible f
 - We encourage you to join our biweekly [meetings](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Meetings)
 - Please encourage others to join this fantastic community and the OWASP family
 - Spread the word of the project, be proud!
+
+For v1.1 and the project going forward, I also create an `.ical` link [here](https://calendar.google.com/calendar/ical/c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com/private-0ddc3b9c19bf2a24a92a2aef3ea4c6b7/basic.ics) for automatic calendar imports and notifications. See updated Wiki link for `Meetings` [here](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Meetings).
