@@ -10,6 +10,8 @@ Meeting ID: 997 0990 6099
 
 Passcode: 791296
 
+👉 Download the official `.ical` [here](https://calendar.google.com/calendar/ical/c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com/private-0ddc3b9c19bf2a24a92a2aef3ea4c6b7/basic.ics) to import into your calendar application.
+
 # Previous Meeting Records
 
 August 17th, 2023: Meeting 6
