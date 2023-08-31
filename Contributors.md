@@ -97,10 +97,13 @@ If you'd like to show your support and affiliation for this project, please add 
 | Jenn Slawson | [FedEx](https://www.fedex.com) | [LinkedIn](https://www.linkedin.com/in/jenn-slawson/) |
 | Yevhenii Molchanov | [SumUp](https://sumup.com/) | [LinkedIn](https://www.linkedin.com/in/yevhenii-m-aa565212c/) |
 | Ophir Dror|  | [LinkedIn](https://www.linkedin.com/in/ophirdror/), [Twitter](https://twitter.com/DrorOphir)|
-| Alycia DuBry |  | [LinkedIn](https://www.linkedin.com/in/alycia-dubry-b7452066/)
-| Sanket Naik | [Palosade](https://palosade.com) | [LinkedIn](https://www.linkedin.com/in/sanketnaik/)
-| Mehdi Karimi | | [LinkedIn](https://www.linkedin.com/in/mbiuki/)
-| Sandy Dunn | | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/)|[GitHub](https://github.com/subzer0girl2)
+| Alycia DuBry |  | [LinkedIn](https://www.linkedin.com/in/alycia-dubry-b7452066/)|
+| Sanket Naik | [Palosade](https://palosade.com) | [LinkedIn](https://www.linkedin.com/in/sanketnaik/)|
+| Mehdi Karimi | | [LinkedIn](https://www.linkedin.com/in/mbiuki/)|
+| Sandy Dunn | | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/)|[GitHub](https://github.com/subzer0girl2)|
+|Riotaro OKADA| [Asterisk Research, Inc](https://asteriskresearch.com/),[OWASP JAPAN](https://owasp.org/www-chapter-japan/) | [LinkedIn](https://www.linkedin.com/in/riotaro/), [X(exTwitter)](https://x.com/okdt), [GitHub](https://github.com/okdt),[SpeakerDeck](https://speakerdeck.com/okdt/) |
+| Hiroaki Kuramochi | [LAC](https://www.lac.co.jp/) | [LinkedIn](https://www.linkedin.com/in/cramoty/) | 
+
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
