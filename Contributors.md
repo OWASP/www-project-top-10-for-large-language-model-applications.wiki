@@ -101,7 +101,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Sanket Naik | [Palosade](https://palosade.com) | [LinkedIn](https://www.linkedin.com/in/sanketnaik/)|
 | Mehdi Karimi | | [LinkedIn](https://www.linkedin.com/in/mbiuki/)|
 | Sandy Dunn | | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/)|[GitHub](https://github.com/subzer0girl2)|
-|Riotaro OKADA| [Asterisk Research, Inc](https://asteriskresearch.com/),[OWASP JAPAN](https://owasp.org/www-chapter-japan/) | [LinkedIn](https://www.linkedin.com/in/riotaro/), [X(exTwitter)](https://x.com/okdt), [GitHub](https://github.com/okdt),[SpeakerDeck](https://speakerdeck.com/okdt/) |
+|Riotaro OKADA| [Asterisk Research](https://asteriskresearch.com/),[OWASP JAPAN](https://owasp.org/www-chapter-japan/) | [LinkedIn](https://www.linkedin.com/in/riotaro/), [X(exTwitter)](https://x.com/okdt), [GitHub](https://github.com/okdt),[SpeakerDeck](https://speakerdeck.com/okdt/) |
 | Hiroaki Kuramochi | [LAC](https://www.lac.co.jp/) | [LinkedIn](https://www.linkedin.com/in/cramoty/) | 
 
 # Supporting Organizations
