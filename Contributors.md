@@ -100,7 +100,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Alycia DuBry |  | [LinkedIn](https://www.linkedin.com/in/alycia-dubry-b7452066/)
 | Sanket Naik | [Palosade](https://palosade.com) | [LinkedIn](https://www.linkedin.com/in/sanketnaik/)
 | Mehdi Karimi | | [LinkedIn](https://www.linkedin.com/in/mbiuki/)
-| Sandy Dunn | | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/)
+| Sandy Dunn | | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/)[GitHub](https://github.com/subzer0girl2)
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
