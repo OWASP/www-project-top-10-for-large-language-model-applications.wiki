@@ -101,8 +101,12 @@ If you'd like to show your support and affiliation for this project, please add 
 | Sanket Naik | [Palosade](https://palosade.com) | [LinkedIn](https://www.linkedin.com/in/sanketnaik/)|
 | Mehdi Karimi | | [LinkedIn](https://www.linkedin.com/in/mbiuki/)|
 | Sandy Dunn | | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/)|[GitHub](https://github.com/subzer0girl2)|
-|Riotaro OKADA| [Asterisk Research](https://asteriskresearch.com/),[OWASP JAPAN](https://owasp.org/www-chapter-japan/) | [LinkedIn](https://www.linkedin.com/in/riotaro/), [X(exTwitter)](https://x.com/okdt), [GitHub](https://github.com/okdt),[SpeakerDeck](https://speakerdeck.com/okdt/) |
+|Riotaro OKADA| [OWASP JAPAN](https://owasp.org/www-chapter-japan/), [Asterisk Research](https://asteriskresearch.com/)| [LinkedIn](https://www.linkedin.com/in/riotaro/), [X(exTwitter)](https://x.com/okdt), [GitHub](https://github.com/okdt), [SpeakerDeck](https://speakerdeck.com/okdt/) |
 | Hiroaki Kuramochi | [LAC](https://www.lac.co.jp/) | [LinkedIn](https://www.linkedin.com/in/cramoty/) | 
+| Natsu Ooke | [Aeye Security Lab Inc.](https://www.aeyesec.jp/en) | [GitHub](https://github.com/n-ooke) | 
+| Koichiro Watanabe | [Microsoft](https://www.microsoft.com/) | [LinkedIn](https://www.linkedin.com/in/koichiro-watanabe-00a17a27/) , [Twitter](https://twitter.com/felicsjp), [GitHub](https://github.com/kwata516) |
+|Yusuke Karasawa| [Japan Digital Design, Inc.](https://japan-d2.com/) | [LinkedIn](https://www.linkedin.com/in/yusuke-karasawa-b013ab87/), [X(exTwitter)](https://x.com/tsukarata), [GitHub](https://github.com/yu-kara420s) |
+|Akitsugu Ito | | [LinkedIn](https://www.linkedin.com/in/%E5%BD%B0%E5%97%A3-%E4%BC%8A%E8%97%A4-724273176/), [X(exTwitter)](https://x.com/springmoon6), [GitHub](https://github.com/springmoon6) |
 
 # Supporting Organizations
 
