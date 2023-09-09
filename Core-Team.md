@@ -7,7 +7,7 @@ These individuals are currently helping to lead and govern the project.
 | ------------------ | -------------- | --------------------- | ----------------------------------------------------------------------------------- |
 | Steve Wilson       | Overall Lead   | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
 | Mike Finch         | Design Lead    | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
-| TBD     | PR Lead        |                       |                                                                                     |
+| Aubrey King     | PR Lead        |   [F5 DevCentral](https://community.f5.com)                    |    [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5)                                                                               |
 | Ads Dawson         | v1.1 Release Lead & Entry Lead | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Andy Smith         | Feedback Lead & Entry Lead |                       | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/)|
 | David Rowe         | Expert         |   [AWS](http://aws.amazon.com)                    |    [LinkedIn](https://www.linkedin.com/in/davidprowe/),    [Twitter](https://twitter.com/davidprowe/), [GitHub](https://github.com/davidprowe)                                                                             |
@@ -24,3 +24,4 @@ These individuals are currently helping to lead and govern the project.
 | Emmanuel Guilherme Junior | 2.0 Methodology Lead |  | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
 | Bob Simonoff | Diagram Lead | [Blue Yonder](https://blueyonder.com/) | [LinkedIn](https://www.linkedin.com/in/bob-simonoff/) |
 | Jason Ross | Style Lead | [Salesforce](https://www.salesforce.com/) | [LinkedIn](https://www.linkedin.com/in/algorythm/), [Blog](https://freezion.com) |
+| Sandy Dunn | Sub-project Lead |  | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/)|[GitHub](https://github.com/subzer0girl2) |
