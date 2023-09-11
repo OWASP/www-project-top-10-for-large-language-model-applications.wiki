@@ -36,6 +36,17 @@ In this sprint, we will open up the current publication to scrutizing from the O
 
 This is mainly encouraged through raising a GitHub issue against the project with the relevant vulnerability and label, identifying the problem and working the vulnerability lead to resolution. This is also encouraged via the specific vulnerability channels (**#team-llm-**`X`).
 
+### How to Submit Your Request for v1.1:
+
+As per sprint two of [v1.1 phase instructions](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/v1_1-phases) (sprint 2) for the project, **only designated vulnerability entry leads** will be submitting PR's for their respective vulnerabilities and merging them to main.
+
+**How The Project Community can Participate**
+
+1. Submit GitHub issues against the project - [Here](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/issues) on a per-vulnerability basis (LLM1 through LLM10)
+  - When submitting an issue (I.E spelling and grammar), ensure you are referring to the latest version of the entry. In this case, it will be under the `main` branch against the `v1.1` repo (being our current planned version) which the directory is listed [here](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/1_1_vulns).
+2. The GitHub issue is triaged to the associated vulnerability entry lead (see "[Core Team Members](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Core-Team)" who will work with you on your requests, improvements and enhancements etc.
+3. If this is deemed as accepted, then the vulnerability entry lead will submit a PR and merge the change(s) to the codebase for the [v1.1 entries](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/1_1_vulns)
+
 Anything that does not meet this deadline will be incorporate into later versions. During this phase, we will encourage and welcome any suggestions to adding or removing vulnerability entries into or from the top 10, but is out of scope for this minor version release.
 
 There are three ways you can contribute during this sprint:
