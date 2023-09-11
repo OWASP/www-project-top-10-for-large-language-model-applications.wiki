@@ -109,6 +109,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Akitsugu Ito | | [LinkedIn](https://www.linkedin.com/in/%E5%BD%B0%E5%97%A3-%E4%BC%8A%E8%97%A4-724273176/), [X(exTwitter)](https://x.com/springmoon6), [GitHub](https://github.com/springmoon6) |
 |Anurag Pal | [SAFE Security](https://www.safe.security/)| [LinkedIn](https://www.linkedin.com/in/anurag-pal-591400192/) |
 |Oleksandr Yaremchuk | [LLM Guard](https://github.com/laiyer-ai/llm-guard) | [LinkedIn](https://www.linkedin.com/in/oleksandr-yaremchuk-28273a55/) |
+| Chie Tazawa | [BroadBand Security, Inc.](https://www.bbsec.co.jp/) ||
 
 # Supporting Organizations
 
