@@ -1,18 +1,21 @@
 # Upcoming Meetings
 
-**August 31st at 9:00am Pacific Time**
+**September 14th at 9:00am Pacific Time**
 
 Join Zoom Meeting
 
-https://contrastsecurity.zoom.us/j/99709906099?pwd=a0duVys2QWhlYytGWUdYYjVReEhCZz09
+https://contrastsecurity.zoom.us/j/94077523575?pwd=UThtamd5SEhacFVlTDUrVEdFKzVhdz09
 
-Meeting ID: 997 0990 6099
+Meeting ID: 940 7752 3575
 
-Passcode: 791296
+Passcode: 618792
 
 👉 Download the official `.ical` [here](https://calendar.google.com/calendar/ical/c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com/private-0ddc3b9c19bf2a24a92a2aef3ea4c6b7/basic.ics) to import into your calendar application.
 
 # Previous Meeting Records
+
+August 31th, 2023: Meeting 7
+* [Meeting Recording](https://youtu.be/iNXaGr834Jo)
 
 August 17th, 2023: Meeting 6
 * [Meeting Recording](https://youtu.be/Oh7YLf5wInI)
