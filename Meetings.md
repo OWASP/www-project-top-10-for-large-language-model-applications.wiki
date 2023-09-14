@@ -2,8 +2,7 @@
 
 **Join Google Meeting** (_updated link from September 28 onwards_)
 <br>
-OWASP Top 10 for Large Language Model Applications - BiWeekly Sync
-<br>
+### **OWASP Top 10 for Large Language Model Applications - BiWeekly Sync**
 Thursday, September 28 · 09:00 – 10:00
 <br>
 Time zone: America/Vancouver
