@@ -30,7 +30,7 @@ There are four ways you can contribute during this sprint:
 * Continue to build and enhance the [Educational Resources](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Educational-Resources) within the project wiki
 
 ## Sprint 2: Call for Amendments from the Project Community
-**Dates: September 9 2023 to September 15 2023**
+**Dates: September 9 2023 to September ~15~ 20 2023** | **EDIT** 09-13-2023 [Ads](https://github.com/GangGreenTemperTatum) (see below `Sprint 3`)
 
 In this sprint, we will open up the current publication to scrutizing from the OWASP community as well as project leads to enhance the list, fix inconsistencies or suggest improvements.
 
@@ -57,6 +57,13 @@ There are three ways you can contribute during this sprint:
 
 ## Sprint 3: Follow-Up Feedback Tuning
 **Dates: September 16 2023 to September 22 2023**
+
+--------
+
+### **EDIT** 09-13-2023 [Ads](https://github.com/GangGreenTemperTatum)
+As per our OWASP [meeting](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Meetings) on September 14 2023, we have decided to extend the submission period for GitHub issues to roll in from the community to facilitate additional participation. This comes at a disclaimer as it causes additional pressure and commitments to [Entry Leads](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Core-Team). I.E if an issue is unconfirmed fix/no-fix due to being fairly recent and close to the deadline, this will be postponed to v1.2/v2.0 stage.
+
+--------
 
 In this short sprint, vulnerability leads will be responsible to refine and submit their PR's to the [v1_1 directory](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/1_1_vulns) based on feedback and data sources from Sprint 2.
 
