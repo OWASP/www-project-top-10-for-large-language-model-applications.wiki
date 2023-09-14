@@ -18,6 +18,11 @@ Or dial: ‪(US) +1 385-269-0073‬ PIN: ‪142 885 226‬#
 
 # Previous Meeting Records
 
+
+September 14th, 2023: Meeting 8
+* [Meeting Recording](https://youtu.be/u0CBHVyxGP8)
+* [Slide Deck](https://docs.google.com/presentation/d/14nWVhbVLqTJ1l9KZuV5RrobQVfEE8kgiWzSxS1j335U/edit?usp=sharing)
+
 August 31th, 2023: Meeting 7
 * [Meeting Recording](https://youtu.be/iNXaGr834Jo)
 
