@@ -1,15 +1,19 @@
 # Upcoming Meetings
 
-**September 14th at 9:00am Pacific Time**
-
-Join Google Meeting (updated September 28 onwards)
-
+**Join Google Meeting** (_updated link from September 28 onwards_)
+<br>
 OWASP Top 10 for Large Language Model Applications - BiWeekly Sync
+<br>
 Thursday, September 28 · 09:00 – 10:00
+<br>
 Time zone: America/Vancouver
+<br>
 Google Meet joining info
+<br>
 Video call link: https://meet.google.com/akr-chjg-ytc
+<br>
 Or dial: ‪(US) +1 385-269-0073‬ PIN: ‪142 885 226‬#
+
 
 👉 Download the official `.ical` [here](https://calendar.google.com/calendar/ical/c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com/private-0ddc3b9c19bf2a24a92a2aef3ea4c6b7/basic.ics) to import into your calendar application.
 
