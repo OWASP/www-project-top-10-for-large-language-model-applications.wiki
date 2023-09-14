@@ -97,6 +97,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Jenn Slawson | [FedEx](https://www.fedex.com) | [LinkedIn](https://www.linkedin.com/in/jenn-slawson/) |
 | Yevhenii Molchanov | [SumUp](https://sumup.com/) | [LinkedIn](https://www.linkedin.com/in/yevhenii-m-aa565212c/) |
 | Ophir Dror|  | [LinkedIn](https://www.linkedin.com/in/ophirdror/), [Twitter](https://twitter.com/DrorOphir)|
+| Bar Lanyado|  | [LinkedIn](https://www.linkedin.com/in/bar-lanyado/), [Twitter](https://twitter.com/BLanyado)
 | Alycia DuBry |  | [LinkedIn](https://www.linkedin.com/in/alycia-dubry-b7452066/)|
 | Sanket Naik | [Palosade](https://palosade.com) | [LinkedIn](https://www.linkedin.com/in/sanketnaik/)|
 | Mehdi Karimi | | [LinkedIn](https://www.linkedin.com/in/mbiuki/)|
