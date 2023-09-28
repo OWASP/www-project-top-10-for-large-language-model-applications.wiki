@@ -111,7 +111,8 @@ If you'd like to show your support and affiliation for this project, please add 
 |Oleksandr Yaremchuk | [LLM Guard](https://github.com/laiyer-ai/llm-guard) | [LinkedIn](https://www.linkedin.com/in/oleksandr-yaremchuk-28273a55/) |
 |Neal Swaelens | [LLM Guard](https://github.com/laiyer-ai/llm-guard) | [LinkedIn](https://www.linkedin.com/in/nealswaelens/) |
 | Chie Tazawa | [BroadBand Security, Inc.](https://www.bbsec.co.jp/) ||
-| Bar Lanyado|  | [LinkedIn](https://www.linkedin.com/in/bar-lanyado/), [Twitter](https://twitter.com/BLanyado)
+| Bar Lanyado|  | [LinkedIn](https://www.linkedin.com/in/bar-lanyado/), [Twitter](https://twitter.com/BLanyado) |
+| Nicholas Grove | Security, AI, [Microsoft](https://microsoft.com) | [LinkedIn](https://www.linkedin.com/in/nicholasgrove/), [GitHub](https://github.com/nicholasgrove) |
 
 # Supporting Organizations
 
