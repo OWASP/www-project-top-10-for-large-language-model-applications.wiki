@@ -3,24 +3,22 @@
 **Join Google Meeting** (_updated link from September 28 onwards_)
 <br>
 ### **OWASP Top 10 for Large Language Model Applications - BiWeekly Sync**
-Thursday, September 28 · 09:00 – 10:00
 <br>
 Time zone: America/Vancouver
 <br>
 Google Meet joining info
 <br>
-Video call link: https://meet.google.com/oxu-doun-ttk
+Video call link: https://meet.google.com/akr-chjg-ytc 
+<br>
 Otherwise, to join by phone, dial 
 <br>
-Or dial: ‪(US) +1 904-323-0209 and enter this PIN: 469 882 807#
+Or dial: ‪(US) +1 385-269-0073‬ PIN: ‪142 885 226‬#
 <br>
 To view more phone numbers, click this link: https://tel.meet/oxu-doun-ttk?hs=5
-
 
 👉 Download the official `.ical` [here](https://calendar.google.com/calendar/ical/c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com/private-0ddc3b9c19bf2a24a92a2aef3ea4c6b7/basic.ics) to import into your calendar application.
 
 # Previous Meeting Records
-
 
 September 14th, 2023: Meeting 8
 * [Meeting Recording](https://youtu.be/u0CBHVyxGP8)
