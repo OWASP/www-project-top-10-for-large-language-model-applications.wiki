@@ -32,6 +32,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | AI Village | GTKlondike | 7-June-23 | [Threat Modeling LLM Applications](https://aivillage.org/large%20language%20models/threat-modeling-llm/) |
 | Embrace the Red | Johann Rehberger | 28-Mar-23 | [ChatGPT Plugin Exploit Explained](https://embracethered.com/blog/posts/2023/chatgpt-cross-plugin-request-forgery-and-prompt-injection./) |
 | NVIDIA Developer | Will Pearce, Joseph Lucas | 14-Jun-23 | [NVIDIA AI Red Team: An Introduction](https://developer.nvidia.com/blog/nvidia-ai-red-team-an-introduction/) |
+| Kanaries | Naomi Clarkson | 7-Apr-23 | [Google Bard Jailbreak](https://docs.kanaries.net/articles/google-bard-jailbreak)
 
 ## Official Guidance and Regulations
 | Institution | Date | Title and Link |
