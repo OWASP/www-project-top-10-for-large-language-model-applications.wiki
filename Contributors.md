@@ -113,6 +113,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Chie Tazawa | [BroadBand Security, Inc.](https://www.bbsec.co.jp/) ||
 | Bar Lanyado|  | [LinkedIn](https://www.linkedin.com/in/bar-lanyado/), [Twitter](https://twitter.com/BLanyado) |
 | Nicholas Grove | Security, AI, [Microsoft](https://microsoft.com) | [LinkedIn](https://www.linkedin.com/in/nicholasgrove/), [GitHub](https://github.com/nicholasgrove) |
+| Manuel S. Lemos | [BeDisruptive](https://www.bedisruptive.com/), [ANBAN](https://asociacionbigdata.es/) | [Twitter](https://twitter.com/ManuelS_Lemos), [LinkedIn](https://www.linkedin.com/in/manuelslemos/), [MyPublicInbox](https://mypublicinbox.com/ManuelSlemos), [GitHub](https://github.com/ManuelSLemos) |
 
 # Supporting Organizations
 
@@ -143,3 +144,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Prompt Security](https://prompt.security)
 *  [NuBinary](https://nubinary.com/)
 *  [SAFE Security](https://safe.security/)
+*  [BeDisruptive](https://www.bedisruptive.com/)
