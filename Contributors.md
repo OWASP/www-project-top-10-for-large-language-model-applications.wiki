@@ -114,6 +114,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Bar Lanyado|  | [LinkedIn](https://www.linkedin.com/in/bar-lanyado/), [Twitter](https://twitter.com/BLanyado) |
 | Nicholas Grove | Security, AI, [Microsoft](https://microsoft.com) | [LinkedIn](https://www.linkedin.com/in/nicholasgrove/), [GitHub](https://github.com/nicholasgrove) |
 | Manuel S. Lemos | [BeDisruptive](https://www.bedisruptive.com/), [ANBAN](https://asociacionbigdata.es/) | [Twitter](https://twitter.com/ManuelS_Lemos), [LinkedIn](https://www.linkedin.com/in/manuelslemos/), [MyPublicInbox](https://mypublicinbox.com/ManuelSlemos), [GitHub](https://github.com/ManuelSLemos) |
+| Jeremy McHugh | [Preamble](https://www.preamble.com) | [LinkedIn](https://www.linkedin.com/in/jeremy-mchugh-preamble/), [Twitter](https://twitter.com/jer_mchugh) |
+|Jon Cefalu | [Preamble](https://www.preamble.com)|[LinkedIn](https://www.linkedin.com/in/jonrodriguezspectacles/) | 
 
 # Supporting Organizations
 
@@ -145,3 +147,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [NuBinary](https://nubinary.com/)
 *  [SAFE Security](https://safe.security/)
 *  [BeDisruptive](https://www.bedisruptive.com/)
+*  [Preamble](https://www.preamble.com)
