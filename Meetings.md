@@ -1,20 +1,13 @@
 # Upcoming Meetings
 
-**Join Google Meeting** (_updated link from September 28 onwards_)
-<br>
 ### **OWASP Top 10 for Large Language Model Applications - BiWeekly Sync**
+
+Time zone: America/Vancouver (Pacific)
 <br>
-Time zone: America/Vancouver
+Time: 08:00am
 <br>
-Google Meet joining info
+Video call link: https://f5networks.zoom.us/j/92613393395?pwd=dHNrMGNhbU92dHdlK0ZLL05DbkhIQT09
 <br>
-Video call link: https://meet.google.com/akr-chjg-ytc 
-<br>
-Otherwise, to join by phone, dial 
-<br>
-Or dial: ‪(US) +1 385-269-0073‬ PIN: ‪142 885 226‬#
-<br>
-To view more phone numbers, click this link: https://tel.meet/oxu-doun-ttk?hs=5
 
 👉 Download the official `.ical` [here](https://calendar.google.com/calendar/ical/c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com/private-0ddc3b9c19bf2a24a92a2aef3ea4c6b7/basic.ics) to import into your calendar application.
 
