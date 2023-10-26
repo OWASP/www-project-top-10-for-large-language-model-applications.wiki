@@ -116,6 +116,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Manuel S. Lemos | [BeDisruptive](https://www.bedisruptive.com/), [ANBAN](https://asociacionbigdata.es/) | [Twitter](https://twitter.com/ManuelS_Lemos), [LinkedIn](https://www.linkedin.com/in/manuelslemos/), [MyPublicInbox](https://mypublicinbox.com/ManuelSlemos), [GitHub](https://github.com/ManuelSLemos) |
 | Jeremy McHugh | [Preamble](https://www.preamble.com) | [LinkedIn](https://www.linkedin.com/in/jeremy-mchugh-preamble/), [Twitter](https://twitter.com/jer_mchugh) |
 |Jon Cefalu | [Preamble](https://www.preamble.com)|[LinkedIn](https://www.linkedin.com/in/jonrodriguezspectacles/) | 
+| John Whalen | | [LinkedIn] (http://linkedin.com/in/john-r-whalen/) |
 
 # Supporting Organizations
 
