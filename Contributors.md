@@ -62,6 +62,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Jason Ross | [Salesforce](https://www.salesforce.com) | [LinkedIn](https://www.linkedin.com/in/algorythm/), [Blog](https://freezion.com)|
 |Joshua Nussbaum | | [LinkedIn](https://www.linkedin.com/in/joshua-nussbaum/), [Fediverse](https://infosec.exchange/@mussar)|
 |Santosh Kumar | [Cisco](https://www.cisco.com) | [LinkedIn](https://www.linkedin.com/in/santokum/), [Twitter](https://twitter.com/santoshkjram)|
+| Omar Santos | [Cisco](https://cisco.com) | [LinkedIn](http://linkedin.com/in/santosomar), [Twitter](https://twitter.com/santosomar), [GitHub](https://github.com/santosomar/), [Blog](https://becomingahacker.org) |
 |Vinay Vishwanatha | [Sprinklr](https://www.sprinklr.com) | [LinkedIn](https://www.linkedin.com/in/vinayvishwanatha/)|
 |Alexander Zai |  | [Twitter](https://twitter.com/azai91/)|
 |Vladimir Fedotov| [EPAM](https://www.epam.com/) | [LinkedIn](http://linkedin.com/in/vafedotov)|
@@ -117,7 +118,6 @@ If you'd like to show your support and affiliation for this project, please add 
 | Jeremy McHugh | [Preamble](https://www.preamble.com) | [LinkedIn](https://www.linkedin.com/in/jeremy-mchugh-preamble/), [Twitter](https://twitter.com/jer_mchugh) |
 |Jon Cefalu | [Preamble](https://www.preamble.com)|[LinkedIn](https://www.linkedin.com/in/jonrodriguezspectacles/) | 
 | John Whalen | | [LinkedIn](http://linkedin.com/in/john-r-whalen/) |
-| Omar Santos | [Cisco](https://cisco.com) | [LinkedIn](http://linkedin.com/in/santosomar) |
 
 
 # Supporting Organizations
