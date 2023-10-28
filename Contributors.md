@@ -117,6 +117,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Jeremy McHugh | [Preamble](https://www.preamble.com) | [LinkedIn](https://www.linkedin.com/in/jeremy-mchugh-preamble/), [Twitter](https://twitter.com/jer_mchugh) |
 |Jon Cefalu | [Preamble](https://www.preamble.com)|[LinkedIn](https://www.linkedin.com/in/jonrodriguezspectacles/) | 
 | John Whalen | | [LinkedIn](http://linkedin.com/in/john-r-whalen/) |
+| Omar Santos | [Cisco](https://cisco.com) | [LinkedIn](http://linkedin.com/in/santosomar) |
+
 
 # Supporting Organizations
 
