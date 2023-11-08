@@ -12,7 +12,7 @@ A centralized glossary of terms and their meaning, to clarify the language used 
   - Embeddings
   - Engineering task-specific system prompts
 * **Foundation Model** - A large language model that is trained on a broad set of diverse data to operate across a wide range of use cases.
-* **Hallucinate** - In the context of LLMs, the term *hallucinate* can refer to the process of generated content (usually text or code) that is not based on any real-world artifacts. Describing this behavior using the term *confabulation* is becoming preferred preferred among AI scientists and researchers, as it avoids anthropomorphizing the underlying technology.
+* **Hallucinate** - In the context of LLMs, the term *hallucinate* can refer to the process of generated content (usually text or code) that diverges from the expected response. Often this results in responses that are not based on any real-world artifacts or truths. Describing this behavior using the term *confabulation* is becoming preferred preferred among AI scientists and researchers, as it avoids anthropomorphizing the underlying technology.
 * **Inference** - The process of using a trained model to generate predictions or responses, usually as an API or web service.
 * **LLM** - Large language model. A type of artificial intelligence (AI) that is trained on a massive dataset of text and code. LLMs used natural language processing to process requests and generate data.
 * **LLM Agent** - A piece of code that formulates prompts to an LLM and parses the output in order to perform an action or a series of actions (typically by calling one or more plugins/tools).
