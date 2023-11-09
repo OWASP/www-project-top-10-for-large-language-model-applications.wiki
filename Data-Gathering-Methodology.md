@@ -29,4 +29,52 @@ Our Slack channel is [#team-llm-datagathering-methodology](https://owasp.slack.c
 ![Data Gathering Methodology ROADMAP](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/assets/129134995/acd00fb5-46f2-4fd9-b53e-dd2e4469cea3)
 
 
+## OWASP Top 10 for LLM - Literature Review Repository
+
+This repository hosts a curated literature review that focuses on the OWASP Top 10 vulnerabilities within the context of Language Learning Models (LLMs). It systematically categorizes research papers to enhance understanding of various aspects of security and application in the field.
+
+### [Categorized Papers](https://github.com/emmanuelgjr/OWASP-Top-10-for-LLM---Literature-Review/blob/main/categorized_papers.csv)
+
+The `categorized_papers.csv` file is a compilation of research articles categorized using a custom Python script. The script categorizes articles based on the following criteria:
+
+- **Research Methods:**
+  - `Case Studies`: In-depth analysis of individual or group subjects.
+  - `Interviews`: Qualitative data through structured conversations.
+  - `Ethnography`: Systematic study of people and cultures.
+  - `Content Analysis`: Quantitative and qualitative analysis of document content.
+  - `Surveys and Questionnaires`: Structured data collection from samples.
+  - `Experiments`: Empirical research to validate hypotheses.
+  - `Statistical Analysis`: Quantitative analysis to explore data patterns.
+  - `Mixed Methods`: Combination of qualitative and quantitative research methods.
+
+- **Focus Areas:**
+  - `Risk Assessment`: Evaluating potential vulnerabilities or threats.
+  - `Expert Opinions`: Insights from subject-matter experts.
+  - `Technological Assessments`: Analysis of technology applications.
+  - `Policy and Regulation`: Examination of governance and compliance issues.
+
+- **Topics and Themes:**
+  - `LLM Security`: Security aspects related to Language Learning Models.
+  - `Industry Applications`: Practical applications of LLMs in industry settings.
+  - `Emerging Threats`: Identification of new and evolving security threats.
+  - `Solutions and Mitigations`: Strategies to address vulnerabilities and threats.
+
+- **Geographical Focus:**
+  - `Global`: Concerns and studies with worldwide implications.
+  - `Regional`: Research focused on specific areas such as Asia, Europe, the Americas, or Africa.
+
+- **Temporal Focus:**
+  - `Historical Analyses`: Lessons from the past and their impact on the present.
+  - `Current Issues`: Contemporary challenges in the field.
+  - `Future Predictions`: Projections and foresight into future trends and concerns.
+
+The dataset aims to provide researchers, practitioners, and enthusiasts with a structured overview of the existing literature, enabling more efficient knowledge discovery and gap analysis in the domain of cybersecurity for LLMs.
+
+We encourage collaboration and contributions to continually enhance the repository. For more information on how you can contribute, please visit the [contributing guidelines](https://github.com/emmanuelgjr/OWASP-Top-10-for-LLM---Literature-Review/blob/main/CONTRIBUTING.md).
+
+*Note: The categorization script and methodology are also included in the repository for transparency and reproducibility.*
+
+---
+
+**Access the full dataset and scripts:** [Literature Review Repository](https://github.com/emmanuelgjr/OWASP-Top-10-for-LLM---Literature-Review)
 
