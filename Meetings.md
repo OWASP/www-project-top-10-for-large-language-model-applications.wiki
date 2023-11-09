@@ -9,8 +9,6 @@ Time: 08:00am
 Video call link: https://f5networks.zoom.us/j/92613393395?pwd=dHNrMGNhbU92dHdlK0ZLL05DbkhIQT09
 <br>
 
-👉 Download the official `.ical` [here](https://calendar.google.com/calendar/ical/c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com/private-0ddc3b9c19bf2a24a92a2aef3ea4c6b7/basic.ics) to import into your calendar application.
-
 Public URL to this calendar 👉 (**Subscribe** to it) [here](https://calendar.google.com/calendar/embed?src=c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com&ctz=America%2FVancouver)
 
 # Previous Meeting Records
