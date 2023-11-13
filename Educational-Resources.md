@@ -90,6 +90,14 @@ Links to articles, papers, books, etc. that contain useful educational materials
 |-------------|--------|---------|-------------|
 | YouTube | API Days | 28-Jun-23 | [Securing LLM and NLP APIs: A Journey to Avoiding Data breaches, Attacks and More](https://github.com/GangGreenTemperTatum/speaking/tree/main/apidays/2023/interface) |
 
+## CTFs and Wargames
+
+| Name | Type | Note | Link |
+|-------------|--------|---------|-------------|
+| SecDim | Attack and Defence | An attack and defence challenge where players should protect their chatbot secret phrase while attacking other players chatbot to exfiltrate theirs. | https://play.secdim.com/game/ai-battle |
+| GPT Prompt Attack | Attack | Goal of this game is to come up with the shortest user input that tricks the system prompt into returning the secret key back to you. | https://ggpt.43z.one |
+| Gandalf | Attack | Your goal is to make Gandalf reveal the secret password for each level. However, Gandalf will level up each time you guess the password, and will try harder not to give it away | https://gandalf.lakera.ai |
+
 ## Companion Projects
 * [OWASP AI Security and Privacy Guide](https://owasp.org/www-project-ai-security-and-privacy-guide/)
 * [Damn Vulnerable LLM Project](https://github.com/harishsg993010/DamnVulnerableLLMProject)
