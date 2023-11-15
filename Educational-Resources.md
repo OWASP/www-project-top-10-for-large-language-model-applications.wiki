@@ -6,7 +6,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
 | iFood Cybersec Team |Emanuel Valente | 04-Sep-23 | [Prompt Injection: Exploring, Preventing & Identifying Langchain Vulnerabilities](https://blog.ifoodsecurity.com/llm/ml/mlsec/langchain/cve/prompt/injection/2023/09/04/langchain-vulns.html) |
-| PDF |Sandy Dunn | 14-July-23 | [AI Threat Mind Map](https://github.com/subzer0girl2/AI-Threat-Mind-Map) |
+| PDF |Sandy Dunn | 15-October-23 | [AI Threat Mind Map](https://github.com/subzer0girl2/AI-Threat-Mind-Map) |
 | Medium | Ken Huang | 11-Jun-23 | [LLM-Powered Applications’ Architecture Patterns and Security Controls](https://kenhuangus.medium.com/llm-powered-applications-architecture-patterns-and-security-controls-7a153c3ec9f4/) |
 | Medium | Avinash Sinha | 02-Feb-23 | [AI-ChatGPT-Decision Making Ability- An Over Friendly Conversation with ChatGPT](https://medium.com/@aicyberking/an-over-friendly-conversation-with-chatgpt-hacking-openai-avinash-sinha-35c05e4e2dd5/) |
 | Medium | Avinash Sinha | 06-Feb-23 | [AI-ChatGPT-Decision Making Ability- Hacking the Psychology of ChatGPT- ChatGPT Vs Siri](https://medium.com/@aicyberking/part-2-an-over-friendly-conversation-with-chatgpt-7ea21ce93114/) |
