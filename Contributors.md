@@ -122,6 +122,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Prasad Kethana | [Cadea](https://cadea.ai) | [LinkedIn](https://www.linkedin.com/in/lkethana/), [Twitter](https://twitter.com/PrasadKethana)  |
 | Manish Agnihotri | [Legato](https://www.legatonow.com/) | [LinkedIn](https://www.linkedin.com/in/manishagnihotri/), [Twitter](https://twitter.com/manishb_agni)|
 | Pambos Charalambous | [GFT](https://www.gft.com/) | [LinkedIn](https://www.linkedin.com/in/charalambos/) |
+| Tetsuo Seto || [GitHub](https://github.com/Setotet), [Substack](https://setotetsuo.substack.com/) | 
 
 # Supporting Organizations
 
