@@ -5,7 +5,7 @@ These individuals are currently helping to lead and govern the project.
 
 | Name               | Role           | Organization          | Personal Links                                                                       |
 | ------------------ | -------------- | --------------------- | ----------------------------------------------------------------------------------- |
-| Steve Wilson       | Overall Lead   | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
+| Steve Wilson       | Overall Lead   | [Exabeam](https://www.exabeam.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
 | Mike Finch         | Design Lead    | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
 | Aubrey King        | PR Lead        | [F5 DevCentral](https://community.f5.com) | [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5) |
 | Bob Simonoff       | Diagram Lead   | [Blue Yonder](https://blueyonder.com/) | [LinkedIn](https://www.linkedin.com/in/bob-simonoff/) |
