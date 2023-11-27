@@ -22,6 +22,7 @@ These individuals are currently helping to lead and govern the project.
 | Eugene Neelou      | Expert          |  | [LinkedIn](https://www.linkedin.com/in/eneelou/), [Twitter](https://twitter.com/eneelou) |
 | Gavin Klondike     | Expert          | [AI Village](https://aivillage.org/) | [Twitter](https://twitter.com/GTKlondike), [YouTube](https://www.youtube.com/@NetsecExplained), [Personal](https://netsecexplained.com/) |
 | Itamar Golan       | Expert          | [Prompt Security](https://prompt.security) | [LinkedIn](https://www.linkedin.com/in/itamar-g1), [GitHub](https://github.com/itamargol/openai/), [Twitter](https://twitter.com/ItakGol?t=7TpWIZxdszI22K0eSkatjA&s=09/) |
+| Dan Klein          | Expert          | [Accenture](https://www.accenture.com/) | [LinkedIn](https://www.linkedin.com/in/~danklein/), [Twitter](https://twitter.com/@_danklein/) |
 | Manjesh S          | Expert          | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/manjesh24/), [Twitter](https://twitter.com/Manjesh24) |
 | Rachit Sood        | Expert          |  | [LinkedIn](https://www.linkedin.com/in/composedsecurity/), [Twitter](https://twitter.com/sn4kecharming) |
 | Rich Harang        | Expert          | [NVIDIA](http://www.nvidia.com/) | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
