@@ -38,7 +38,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Institution | Date | Title and Link |
 |-------------|------|----------------|
 |NIST|8-March-2023|[White Paper NIST AI 100-2e2023 (Draft)](https://csrc.nist.gov/publications/detail/white-paper/2023/03/08/adversarial-machine-learning-taxonomy-and-terminology/draft) |
-|UK Information Commisioner's Office (ICO)|3-April-2023|[Generative AI: eight questions that developers and users need to ask](https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk) |
+|UK Information Commisioner's Office (ICO)|3-April-2023|[Generative AI: eight questions that developers and users need to ask](https://ico.org.uk/about-the-ico/media-centre/blog-generative-ai-eight-questions-that-developers-and-users-need-to-ask/) |
 |UK National Cyber Security Centre (NCSC)|2-June-2023|[ChatGPT and large language models: what's the risk?](https://www.ncsc.gov.uk/blog-post/chatgpt-and-large-language-models-whats-the-risk) |
 |UK National Cyber Security Centre (NCSC)|31 August 2022|[Principles for the security of machine learning](https://www.ncsc.gov.uk/collection/machine-learning) |
 |European Parliament|31 August 2022|[EU AI Act: first regulation on artificial intelligence](https://www.europarl.europa.eu/news/en/headlines/society/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence) |
