@@ -1,10 +1,10 @@
 Links to articles, papers, books, etc. that contain useful educational materials relevant to the project.  
 
 **Please add to this list!**
-
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Cyber Security Against AI Wiki | Aditya Rana | 04-Dec-23 | [Cyber Security AI Wiki](https://cyber-security.wiki/docs/machine-learning/learning/) |
 | iFood Cybersec Team |Emanuel Valente | 04-Sep-23 | [Prompt Injection: Exploring, Preventing & Identifying Langchain Vulnerabilities](https://blog.ifoodsecurity.com/llm/ml/mlsec/langchain/cve/prompt/injection/2023/09/04/langchain-vulns.html) |
 | PDF |Sandy Dunn | 15-Oct-23 | [AI Threat Mind Map](https://github.com/subzer0girl2/AI-Threat-Mind-Map) |
 | Medium | Ken Huang | 11-Jun-23 | [LLM-Powered Applications’ Architecture Patterns and Security Controls](https://kenhuangus.medium.com/llm-powered-applications-architecture-patterns-and-security-controls-7a153c3ec9f4/) |
