@@ -4,6 +4,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Prompt Injection in LLM Agents (ReAct, Langchain) | Donato Capitella | 04-Dec-23 | [Prompt Injection in LLM Agents (ReAct, Langchain) - Video](https://www.youtube.com/watch?v=43qfHaKh0Xk) / [A Case Study in Prompt Injection for ReAct LLM Agents](https://labs.withsecure.com/publications/llm-agent-prompt-injection) |
 | Cyber Security Against AI Wiki | Aditya Rana | 04-Dec-23 | [Cyber Security AI Wiki](https://cyber-security.wiki/docs/machine-learning/learning/) |
 | iFood Cybersec Team |Emanuel Valente | 04-Sep-23 | [Prompt Injection: Exploring, Preventing & Identifying Langchain Vulnerabilities](https://blog.ifoodsecurity.com/llm/ml/mlsec/langchain/cve/prompt/injection/2023/09/04/langchain-vulns.html) |
 | PDF |Sandy Dunn | 15-Oct-23 | [AI Threat Mind Map](https://github.com/subzer0girl2/AI-Threat-Mind-Map) |
