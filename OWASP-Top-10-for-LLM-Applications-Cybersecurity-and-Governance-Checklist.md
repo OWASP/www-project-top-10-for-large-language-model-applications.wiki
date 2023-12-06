@@ -10,7 +10,7 @@ The primary purpose of the check list is for organizations to consider distinct 
 See [OWASP AI Security and Privacy Guide](https://owasp.org/www-project-ai-security-and-privacy-guide/)for guidance for on regulatory and legal compliance on bias, fairness, explainability, and transparency
 
 ## II. Planned Updates
-1. Mapping [MITRE ATLAS](https://atlas.mitre.org/)TTPS to mitigations 
+1. Mapping [MITRE ATLAS](https://atlas.mitre.org/) TTPS to mitigations 
 2. Security LLM Use Cases
 
 ## II. Road Map
