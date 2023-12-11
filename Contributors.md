@@ -123,6 +123,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Manish Agnihotri | [Legato](https://www.legatonow.com/) | [LinkedIn](https://www.linkedin.com/in/manishagnihotri/), [Twitter](https://twitter.com/manishb_agni)|
 | Pambos Charalambous | [GFT](https://www.gft.com/) | [LinkedIn](https://www.linkedin.com/in/charalambos/) |
 | Tetsuo Seto || [GitHub](https://github.com/Setotet), [Substack](https://setotetsuo.substack.com/) | 
+| Rubens Zimbres | | [Website](https://rubenszimbres.phd), [LinkedIn](https://www.linkedin.com/in/rubens-zimbres/) [Google Developers](https://developers.google.com/profile/u/rubens-zimbres) | 
 
 # Supporting Organizations
 
