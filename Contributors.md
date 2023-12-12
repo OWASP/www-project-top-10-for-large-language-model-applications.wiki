@@ -124,7 +124,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Pambos Charalambous | [GFT](https://www.gft.com/) | [LinkedIn](https://www.linkedin.com/in/charalambos/) |
 | Tetsuo Seto || [GitHub](https://github.com/Setotet), [Substack](https://setotetsuo.substack.com/) | 
 | Rubens Zimbres | | [Website](https://rubenszimbres.phd), [LinkedIn](https://www.linkedin.com/in/rubens-zimbres/) [Google Developers](https://developers.google.com/profile/u/rubens-zimbres) |
-| Micheal Troutman | | [Nexus](https://www.nexsec.co/) |[LinkedIn] (https://www.linkedin.com/in/mike-troutman/) |
+| Micheal Troutman | [Nexus](https://www.nexsec.co/) |[LinkedIn] (https://www.linkedin.com/in/mike-troutman/) |
 
 # Supporting Organizations
 
