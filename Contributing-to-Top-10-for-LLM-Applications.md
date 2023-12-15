@@ -18,10 +18,13 @@ The OWASP Top 10 for LLM Applications is an 🏋️‍♀️ open source effort 
 * 💡Support for your ideas
 
 ### Where we could use your 💁🏿 help 
-* 📖 Translation contact
-* 🖻 Publishing contact
-* 📈 Data Gathering contact
+* 📖 Translation 
+* 🖻 Publishing 
+* 📈 Data Gathering 
 * ⛯ [OWASP Top 10 for LLM Applications Cybersecurity and Governance Checklist](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/OWASP-Top-10-for-LLM-Applications-Cybersecurity-and-Governance-Checklist)
+
+### Do you need to be an 🐝 OWASP Member to contribute
+* ❤️‍🔥 You do not need to be an OWASP member to contribute but it's a great community that benefits a large audience and we encourage you to [join!](https://owasp.org/membership/) 
 
 
  
