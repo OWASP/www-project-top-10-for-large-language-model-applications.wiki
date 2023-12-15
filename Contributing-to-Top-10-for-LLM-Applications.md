@@ -1,0 +1,13 @@
+# Contributing to Top 10 for LLM Applications
+Please be sure and 🌟in Github!
+
+The OWASP Top 10 for LLM Applications is an open source effort and we welcome all expert ideas, contributions, suggestions, and remarks.
+
+### Where to start
+* Read our [Charter](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Charter)
+* Read the [Feedback](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Feedback) to learn more about the different Slack channels, leads for each channel, and how to report an issue. (read through the previous discussions to learn more about what we are doing and where you may contribute)
+
+### Join our BiWeekly Sync 
+* [meeting](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Meetings)
+* Watch previous meeting [YouTube] (https://www.youtube.com/@LLMTop10/videos) older meetings [here](https://www.youtube.com/@SteveWilsonNinja/videos)
+ 
