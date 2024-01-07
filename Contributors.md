@@ -125,6 +125,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Tetsuo Seto || [GitHub](https://github.com/Setotet), [Substack](https://setotetsuo.substack.com/) | 
 | Rubens Zimbres | | [Website](https://rubenszimbres.phd), [LinkedIn](https://www.linkedin.com/in/rubens-zimbres/) [Google Developers](https://developers.google.com/profile/u/rubens-zimbres) |
 | Micheal Troutman | [Nexus](https://www.nexsec.co/) |[LinkedIn](https://www.linkedin.com/in/mike-troutman/) |
+| Fabrizio Cilli | | [LinkedIn](https://www.linkedin.com/in/fabriziocilli/) |
 
 # Supporting Organizations
 
