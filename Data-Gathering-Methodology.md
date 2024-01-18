@@ -69,7 +69,7 @@ The `categorized_papers.csv` file is a compilation of research articles categori
 
 The dataset aims to provide researchers, practitioners, and enthusiasts with a structured overview of the existing literature, enabling more efficient knowledge discovery and gap analysis in the domain of cybersecurity for LLMs.
 
-We encourage collaboration and contributions to continually enhance the repository. For more information on how you can contribute, please visit the [contributing guidelines](https://github.com/emmanuelgjr/OWASP-Top-10-for-LLM---Literature-Review/blob/main/CONTRIBUTING.md).
+We welcome collaboration and invite contributions to further improve our repository. For detailed information on how to contribute, please join our Slack channel as mentioned above. Forking the repository is the preferred method for substantial contributions. For additional guidance and best practices, we encourage you to visit our [contributing guidelines](https://github.com/emmanuelgjr/OWASP-Top-10-for-LLM---Literature-Review/blob/main/CONTRIBUTING.md).
 
 *Note: The categorization script and methodology are also included in the repository for transparency and reproducibility.*
 
