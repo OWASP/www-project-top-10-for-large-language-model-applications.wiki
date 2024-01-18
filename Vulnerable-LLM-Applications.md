@@ -3,6 +3,7 @@ Links to current available vulnerable LLM applications that contain useful educa
 Please add to this list! (in no particular order)
 
 - [Lakera Gandalf](https://gandalf.lakera.ai/)
+- [PortSwiger Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) 
 - [@hxs220034/DamnVulnerableLLMApplication-Demo](https://replit.com/@hxs220034/DamnVulnerableLLMApplication-Demo)
 - [@hxs220034/SecureLLMCTF](https://replit.com/@hxs220034/SecureLLMCTF)
 - [@harishsg993010/SecureLLM](https://github.com/harishsg993010/SecureLLM/)
