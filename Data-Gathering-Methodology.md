@@ -40,7 +40,6 @@ The `categorized_papers.csv` file is a compilation of research articles categori
 - **Research Methods:**
   - `Case Studies`: In-depth analysis of individual or group subjects.
   - `Interviews`: Qualitative data through structured conversations.
-  - `Ethnography`: Systematic study of people and cultures.
   - `Content Analysis`: Quantitative and qualitative analysis of document content.
   - `Surveys and Questionnaires`: Structured data collection from samples.
   - `Experiments`: Empirical research to validate hypotheses.
