@@ -126,6 +126,10 @@ If you'd like to show your support and affiliation for this project, please add 
 | Rubens Zimbres | | [Website](https://rubenszimbres.phd), [LinkedIn](https://www.linkedin.com/in/rubens-zimbres/) [Google Developers](https://developers.google.com/profile/u/rubens-zimbres) |
 | Micheal Troutman | [Nexus](https://www.nexsec.co/) |[LinkedIn](https://www.linkedin.com/in/mike-troutman/) |
 | Fabrizio Cilli | | [LinkedIn](https://www.linkedin.com/in/fabriziocilli/) |
+| Shankar Krishnan | [PromptArmor](https://www.promptarmor.com/) |[LinkedIn](https://www.linkedin.com/in/shankar-krishnan/) |
+| Vikram Jayanthi | [PromptArmor](https://www.promptarmor.com/) |[LinkedIn](https://www.linkedin.com/in/vikramjayanthi/) |
+
+
 
 # Supporting Organizations
 
@@ -159,3 +163,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [BeDisruptive](https://www.bedisruptive.com/)
 *  [Preamble](https://www.preamble.com)
 *  [Nexus](https://www.nexsec.co/)
+*  [PromptArmor](https://www.promptarmor.com/)
