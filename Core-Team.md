@@ -26,3 +26,4 @@ These individuals are currently helping to lead and govern the project.
 | Manjesh S          | Expert          | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/manjesh24/), [Twitter](https://twitter.com/Manjesh24) |
 | Rachit Sood        | Expert          |  | [LinkedIn](https://www.linkedin.com/in/composedsecurity/), [Twitter](https://twitter.com/sn4kecharming) |
 | Rich Harang        | Expert          | [NVIDIA](http://www.nvidia.com/) | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
+| Talesh Seeparsan   | Expert          | [Bit79](https://www.bit79.ca/) | [LinkedIn](https://www.linkedin.com/in/talesh), [Twitter](https://twitter.com/_Talesh) |
