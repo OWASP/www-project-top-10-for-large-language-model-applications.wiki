@@ -128,7 +128,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Fabrizio Cilli | | [LinkedIn](https://www.linkedin.com/in/fabriziocilli/) |
 | Shankar Krishnan | [PromptArmor](https://www.promptarmor.com/) |[LinkedIn](https://www.linkedin.com/in/shankar-krishnan/) |
 | Vikram Jayanthi | [PromptArmor](https://www.promptarmor.com/) |[LinkedIn](https://www.linkedin.com/in/vikramjayanthi/) |
-
+| Mor Weinberger | [Aqua Security](https://www.aquasec.com/) |[LinkedIn](https://www.linkedin.com/in/morwn/), [Twitter](https://twitter.com/morwnbrg) |
 
 
 # Supporting Organizations
