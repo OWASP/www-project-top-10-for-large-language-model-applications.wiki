@@ -26,8 +26,7 @@ Whether you're a seasoned security expert, a researcher in AI, or just someone k
 
 Our Slack channel is [#team-llm-datagathering-methodology](https://owasp.slack.com/archives/C05P16PKD7W)
 
-![Data Gathering Methodology ROADMAP](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/assets/129134995/acd00fb5-46f2-4fd9-b53e-dd2e4469cea3)
-
+![OWASP DG v2 0](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/assets/129134995/722b863e-7519-4515-969d-1a725b163d03)
 
 ## OWASP Top 10 for LLM - Literature Review Repository
 
@@ -77,3 +76,40 @@ We welcome collaboration and invite contributions to further improve our reposit
 
 **Access the full dataset and scripts:** [Literature Review Repository](https://github.com/emmanuelgjr/OWASP-Top-10-for-LLM---Literature-Review)
 
+---
+
+# Frameworks for Mapping OWASP Top 10 for Large Language Model Applications
+
+This repository, [owaspllmtop10mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping), provides mappings of the [OWASP Top 10 for Large Language Model Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/#) to various cybersecurity frameworks and standards. These mappings offer guidance on aligning LLM security practices with established cybersecurity guidelines.
+
+## Mapped Frameworks and Standards
+
+Explore each framework and standard for detailed insights:
+
+1. **[NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)** - A foundational framework for managing cybersecurity risk.
+
+2. **[ISO/IEC 27001: Information Security Management](https://www.iso.org/standard/54534.html)** and **[ISO/IEC 20547-4:2020: Big Data Reference Architecture Security and Privacy](https://www.iso.org/standard/74438.html)** - Key international standards for global business compliance and security controls.
+
+3. **[MITRE ATT&CK](https://attack.mitre.org/)** - Detailed knowledge base for understanding and defending against cyber attacks.
+
+4. **[CIS Controls](https://www.cisecurity.org/controls/)** - Actionable controls developed by the Centre for Internet Security.
+
+5. **[CVEs (Common Vulnerabilities and Exposures)](https://cve.mitre.org/)** and **[CWEs (Common Weakness Enumeration)](https://cwe.mitre.org/)** - Cataloging vulnerabilities and weaknesses, crucial in vulnerability management.
+
+6. **[FAIR (Factor Analysis of Information Risk)](https://www.fairinstitute.org/what-is-fair)** - Framework for risk quantification and management.
+
+7. **[STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege)](https://en.wikipedia.org/wiki/STRIDE_(security))** - Threat modeling methodology for identifying security threats.
+
+8. **[ENISA (The European Union Agency for Network and Information Security)](https://www.enisa.europa.eu/)** - Offers a range of cybersecurity advice, especially for European contexts.
+
+9. **[ASVS (Application Security Verification Standard)](https://owasp.org/www-project-application-security-verification-standard/)** - A standard for web application security.
+
+10. **[SAMM (Software Assurance Maturity Model)](https://owaspsamm.org/model/)** - A model for integrating security into software development.
+
+11. **[MITRE ATLAS](https://atlas.mitre.org/)** - Focused on adversarial behaviors in threat modeling and analysis.
+
+12. **[BSIMM (Building Security In Maturity Model)](https://www.bsimm.com/)** - Measures and improves software security initiatives.
+
+13. **[OPENCRE (Open Control Requirement Enumeration)](https://www.opencre.org/)** - Facilitates understanding and implementation of various cybersecurity controls.
+
+These frameworks and standards provide comprehensive guidelines for enhancing the security of Large Language Model applications, aiding in understanding, preventing, and mitigating potential vulnerabilities.
