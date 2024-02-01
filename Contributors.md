@@ -129,7 +129,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Shankar Krishnan | [PromptArmor](https://www.promptarmor.com/) |[LinkedIn](https://www.linkedin.com/in/shankar-krishnan/) |
 | Vikram Jayanthi | [PromptArmor](https://www.promptarmor.com/) |[LinkedIn](https://www.linkedin.com/in/vikramjayanthi/) |
 | Mor Weinberger | [Aqua Security](https://www.aquasec.com/) |[LinkedIn](https://www.linkedin.com/in/morwn/), [Twitter](https://twitter.com/morwnbrg) |
-
+| Mark Roxberry | [DSI](https://www.waveseeker.com) | [Github](https://github.com/owasprox), [X](https://x.com/owasprox) |
 
 # Supporting Organizations
 
