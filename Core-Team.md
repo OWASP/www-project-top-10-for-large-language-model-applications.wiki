@@ -14,7 +14,8 @@ These individuals are currently helping to lead and govern the project.
 | Andy Smith         | Feedback Lead & Entry Lead |  | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/) |
 | Emmanuel Guilherme Junior | 2.0 Methodology Lead |  | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
 | Will Chilcutt      | Postmaster     | [Yahoo](https://www.yahooinc.com/) | [LinkedIn](https://www.linkedin.com/in/willchilcutt/), [Twitter](https://twitter.com/WillChilcutt) |
-| John Sotiropoulos  | Standards Liaison | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro), [Twitter](https://twitter.com/johnsotiro) |
+| John Sotiropoulos  | Standards Liaison | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro)|
+| Scott Clinton  | Commercial Partner Lead / Liaison | | [LinkedIn](https://www.linkedin.com/in/scottjclinton/), [GitHub](https://github.com/sclinton) |
 | Sandy Dunn         | Sub-project Lead |  | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/), [GitHub](https://github.com/subzer0girl2) |
 | Ken Huang          | Entry Lead      | [DistributedApps.ai](https://distributedapps.ai/) | [LinkedIn](https://www.linkedin.com/in/kenhuang8), [GitHub](https://github.com/kenhuangus), [Twitter](https://twitter.com/kenhuangus) |
 | Leon Derczynski    | Entry Lead      | [U Washington](https://www.uw.edu), [IT University Copenhagen](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/) |
