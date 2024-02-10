@@ -4,7 +4,7 @@ If you'd like to show your support and affiliation for this project, please add 
 
 | Name         | Organization          | Personal Links                                                                       |
 | ------------ | --------------------- | ----------------------------------------------------------------------------------- |
-| Steve Wilson | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
+| Steve Wilson | [Exabeam](https://www.exabeam.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
 | Ads Dawson | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Vishwas Manral | [Precize](https://www.precize.io) | [LinkedIn](https://www.linkedin.com/in/vishwasmanral/), [GitHub](https://github.com/vishwasmanral) |
 | Ravi Singh | [AddValueMachine Inc](https://www.addvaluemachine.com) | [LinkedIn](https://www.linkedin.com/in/ravisingh0/) |
