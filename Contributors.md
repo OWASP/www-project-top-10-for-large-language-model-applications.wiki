@@ -135,7 +135,7 @@ If you'd like to show your support and affiliation for this project, please add 
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
 
-*  [Contrast Security](https://www.contrastsecurity.com/)
+
 *  [HADESS](https://hadess.io/)
 *  [KLAVAN](https://www.klavansecurity.com/)
 *  [Precize](https://www.precize.io/)
@@ -164,3 +164,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Preamble](https://www.preamble.com)
 *  [Nexus](https://www.nexsec.co/)
 *  [PromptArmor](https://www.promptarmor.com/)
+*  [Exabeam](https://www.exabeam.com/)
