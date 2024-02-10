@@ -167,3 +167,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Nexus](https://www.nexsec.co/)
 *  [PromptArmor](https://www.promptarmor.com/)
 *  [Exabeam](https://www.exabeam.com/)
+*  [Modus Create](https://www.moduscreate.com/)
