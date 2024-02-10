@@ -130,6 +130,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Vikram Jayanthi | [PromptArmor](https://www.promptarmor.com/) |[LinkedIn](https://www.linkedin.com/in/vikramjayanthi/) |
 | Mor Weinberger | [Aqua Security](https://www.aquasec.com/) |[LinkedIn](https://www.linkedin.com/in/morwn/), [Twitter](https://twitter.com/morwnbrg) |
 | Mark Roxberry | [DSI](https://www.waveseeker.com) | [Github](https://github.com/owasprox), [X](https://x.com/owasprox) |
+| Bob Wall | [IronCore Labs](https://www.ironcorelabs.com) | [Github](https://github.com/BobWall23), [LinkedIn](https://www.linkedin.com/in/bobwall23/), [X](https://x.com/bithead_bob) |
 
 # Supporting Organizations
 
