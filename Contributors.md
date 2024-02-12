@@ -133,7 +133,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Bob Wall | [IronCore Labs](https://www.ironcorelabs.com) | [Github](https://github.com/BobWall23), [LinkedIn](https://www.linkedin.com/in/bobwall23/), [X](https://x.com/bithead_bob) |
 | Bill Reyor | [Modus Create](https://moduscreate.com) | [GitHub](https://github.com/BillReyor), [LinkedIn](https://www.linkedin.com/in/billreyor/) |
 | Ashish Verma |  | [LinkedIn](https://www.linkedin.com/in/ashish-verma-27773313/) |
-
+| Kenneth Yeung |  | [LinkedIn](https://www.linkedin.com/in/kenyeungtech/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
