@@ -135,6 +135,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ashish Verma |  | [LinkedIn](https://www.linkedin.com/in/ashish-verma-27773313/) |
 | Kenneth Yeung |  | [LinkedIn](https://www.linkedin.com/in/kenyeungtech/) |
 | Abhinav Singh | [Normalyze](https://www.normalyze.ai) | [LinkedIn](https://www.linkedin.com/in/abhinavbom/) |
+| Chase Peterson |  | [LinkedIn](https://www.linkedin.com/in/petersonchase/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
