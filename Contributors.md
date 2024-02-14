@@ -136,6 +136,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Kenneth Yeung |  | [LinkedIn](https://www.linkedin.com/in/kenyeungtech/) |
 | Abhinav Singh | [Normalyze](https://www.normalyze.ai) | [LinkedIn](https://www.linkedin.com/in/abhinavbom/) |
 | Chase Peterson |  | [LinkedIn](https://www.linkedin.com/in/petersonchase/) |
+| Meenakshi Kaushik |  | [LinkedIn](https://www.linkedin.com/in/kaushikmeenakshi/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
