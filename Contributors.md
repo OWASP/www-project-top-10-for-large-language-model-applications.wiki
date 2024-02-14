@@ -136,6 +136,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Kenneth Yeung |  | [LinkedIn](https://www.linkedin.com/in/kenyeungtech/) |
 | Abhinav Singh | [Normalyze](https://www.normalyze.ai) | [LinkedIn](https://www.linkedin.com/in/abhinavbom/) |
 | Chase Peterson |  | [LinkedIn](https://www.linkedin.com/in/petersonchase/) |
+| Rob Cappiello |  | [LinkedIn](https://www.linkedin.com/in/robertcappiello/) |
 | Meenakshi Kaushik |  | [LinkedIn](https://www.linkedin.com/in/kaushikmeenakshi/) |
 # Supporting Organizations
 
