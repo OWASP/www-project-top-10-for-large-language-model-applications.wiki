@@ -112,4 +112,8 @@ Explore each framework and standard for detailed insights:
 
 13. **[OPENCRE (Open Control Requirement Enumeration)](https://www.opencre.org/)** - Facilitates understanding and implementation of various cybersecurity controls.
 
+14. **[CycloneDX Machine Learning Software Bill of Materials (SBOM)](https://cyclonedx.org/)**
+    - Standard that provides advanced supply chain capabilities for cyber risk reduction.
+    - Standard capable of representing software, hardware, services, and other types of inventory.
+
 These frameworks and standards provide comprehensive guidelines for enhancing the security of Large Language Model applications, aiding in understanding, preventing, and mitigating potential vulnerabilities.
