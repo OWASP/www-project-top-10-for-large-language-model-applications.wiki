@@ -138,6 +138,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Chase Peterson |  | [LinkedIn](https://www.linkedin.com/in/petersonchase/) |
 | Rob Cappiello | [Smiling Prophet](https://smilingprophet.ai) | [LinkedIn](https://www.linkedin.com/in/robertcappiello/) |
 | Meenakshi Kaushik |  | [LinkedIn](https://www.linkedin.com/in/kaushikmeenakshi/) |
+| Nate Lee | [Cloudsec.ai](https://cloudsec.ai/) | [LinkedIn](https://www.linkedin.com/in/nate-lee-2179302/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
@@ -174,3 +175,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Exabeam](https://www.exabeam.com/)
 *  [Modus Create](https://www.moduscreate.com/)
 *  [IronCore Labs](https://www.ironcorelabs.com/)
+*  [Cloudsec.ai](https://cloudsec.ai/)
