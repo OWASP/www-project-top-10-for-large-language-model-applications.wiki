@@ -11,7 +11,7 @@ Video call link: https://f5networks.zoom.us/j/92613393395?pwd=dHNrMGNhbU92dHdlK0
 
 Public URL to this calendar 👉 (**Subscribe** to it) [here](https://calendar.google.com/calendar/embed?src=c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com&ctz=America%2FVancouver)
 
-The easiest way to consume our meetings is from our [YouTube channel](https://www.youtube.com/@LLMTop10)
+## View previous meetings on our [YouTube channel](https://www.youtube.com/@LLMTop10)
 
 # Old Archived Meeting Records (before we had a dedicated YouTube Channel)
 
