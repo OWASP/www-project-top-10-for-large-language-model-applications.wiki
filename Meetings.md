@@ -13,9 +13,9 @@ Public URL to this calendar 👉 (**Subscribe** to it) [here](https://calendar.g
 
 ## View previous meetings on our [YouTube channel](https://www.youtube.com/@LLMTop10)
 
-# Old Archived Meeting Records (before we had a dedicated YouTube Channel)
+## Old Archived Meeting Records (before we had a dedicated YouTube Channel)
 
-For historical purposes only
+###For historical purposes only
 
 October 12th, 2023: Meeting 10
 * [Slide Deck](https://docs.google.com/presentation/d/1Nzux2yAeerK722OUvaHTgNqJWkjESqVMFf1QhYZMpxI/edit?usp=sharing)
