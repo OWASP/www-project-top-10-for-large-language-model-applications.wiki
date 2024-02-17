@@ -11,9 +11,11 @@ Video call link: https://f5networks.zoom.us/j/92613393395?pwd=dHNrMGNhbU92dHdlK0
 
 Public URL to this calendar 👉 (**Subscribe** to it) [here](https://calendar.google.com/calendar/embed?src=c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com&ctz=America%2FVancouver)
 
-# Previous Meeting Records
-
 The easiest way to consume our meetings is from our [YouTube channel](https://www.youtube.com/@LLMTop10)
+
+# Old Archived Meeting Records (before we had a dedicated YouTube Channel)
+
+For historical purposes only
 
 October 12th, 2023: Meeting 10
 * [Slide Deck](https://docs.google.com/presentation/d/1Nzux2yAeerK722OUvaHTgNqJWkjESqVMFf1QhYZMpxI/edit?usp=sharing)
