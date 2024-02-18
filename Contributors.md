@@ -140,6 +140,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Meenakshi Kaushik |  | [LinkedIn](https://www.linkedin.com/in/kaushikmeenakshi/) |
 | Nate Lee | [Cloudsec.ai](https://cloudsec.ai/) | [LinkedIn](https://www.linkedin.com/in/nate-lee-2179302/) |
 | Harshit Chawla | | [Linkedin](https://www.linkedin.com/in/harshit-chawla16), [GitHub](https://github.com/harshit160497) |
+| Lillian Peterson  | | [Linkedin](https://www.linkedin.com/in/webdevlp/) |
 
 # Supporting Organizations
 
