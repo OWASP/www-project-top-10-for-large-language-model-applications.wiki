@@ -139,6 +139,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Rob Cappiello | [Smiling Prophet](https://smilingprophet.ai) | [LinkedIn](https://www.linkedin.com/in/robertcappiello/) |
 | Meenakshi Kaushik |  | [LinkedIn](https://www.linkedin.com/in/kaushikmeenakshi/) |
 | Nate Lee | [Cloudsec.ai](https://cloudsec.ai/) | [LinkedIn](https://www.linkedin.com/in/nate-lee-2179302/) |
+| Harshit Chawla | | [Linkedin](https://www.linkedin.com/in/harshit-chawla16), [GitHub](https://github.com/harshit160497) |
+
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
