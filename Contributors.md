@@ -142,7 +142,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Harshit Chawla | | [Linkedin](https://www.linkedin.com/in/harshit-chawla16), [GitHub](https://github.com/harshit160497) |
 | Lillian Peterson  | | [Linkedin](https://www.linkedin.com/in/webdevlp/) |
 | Anna Bhavana | | [Linkedin](https://www.linkedin.com/in/anna-bhavana/) |
-| Jason Morton | | [Linkedin](https://www.linkedin.com/in/jasonfmorton/) |
+| Jason Morton | | [Linkedin](https://www.linkedin.com/in/jasonfmorton/), [Github](https://github.com/jasonfmorton) |
 
 # Supporting Organizations
 
