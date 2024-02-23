@@ -143,7 +143,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Lillian Peterson  | | [Linkedin](https://www.linkedin.com/in/webdevlp/) |
 | Anna Bhavana | | [Linkedin](https://www.linkedin.com/in/anna-bhavana/) |
 | Jason Morton | | [Linkedin](https://www.linkedin.com/in/jasonfmorton/), [Github](https://github.com/jasonfmorton) |
-| Shubham Verma | [NFCU] | [Linkedin] (https://www.linkedin.com/in/smoo4h/), [Github](https://github.com/smoo4h) |
+| Shubham Verma | | [Linkedin](https://www.linkedin.com/in/smoo4h/), [Github](https://github.com/smoo4h) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
