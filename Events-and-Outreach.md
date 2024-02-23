@@ -7,7 +7,7 @@ Listing of Events and Outreach Activities
 To share an outreach activty/event please complete this [Outreach Form](https://docs.google.com/forms/d/e/1FAIpQLSdv38zS0ABMW4HIZvSngt0ZDLe40Xh65Iw0WodDVleIizRMDw/viewform). 
 
 ## Request an LLM Top 10 SME
-If you are hosting an avect / activity and need a OWASP LLM SME please drop a request in the #llm-sme-request channel or complete this [SME Request Form].
+If you are hosting an avect / activity and need a OWASP LLM SME please drop a request in the [#team-llm-sme-request](https://owasp.slack.com/archives/C06LEJFSLE6) channel or complete this [SME Request Form].
 
 ### Outreach Activities
 
