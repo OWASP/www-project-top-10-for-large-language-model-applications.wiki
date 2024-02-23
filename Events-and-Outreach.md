@@ -4,5 +4,6 @@ Listing of Events and Outreach Activities
 
 ## Outreach
 
-| Event Name | Date | Location | Description and Link |
-|-------------|--------|---------|-------------|
+| Event Name | Dates | Location/City | Virtual/In-person |
+Description and Link |
+|-------------|--------|---------|-------------|-------------|
