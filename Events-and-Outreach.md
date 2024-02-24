@@ -12,5 +12,5 @@ If you are hosting an avect / activity and need a OWASP LLM SME please drop a re
 | Event Name | Dates & Location | Outreach Type | Details | Sponsor |
 |-------------|--------|---------|-------------|-------------|
 |[RSA Conference 2024 - US](https://www.rsaconference.com/usa)| May 6 - 9, 2024, San Francisco, CA, Moscone Center | Conference, Session | Session Title: TBF| |
-|[OWASP Global AppSec - Europe](https://lisbon.globalappsec.org/)| June 24 - 28, 2024, Lisbon, Lisbon Congress Centre | Conference, Session | Session Title: To be finalized|[OWASP.org](https://owasp.org)|
-|[OWASP Global AppSec - North America](https://sf.globalappsec.org/)|Sept 23 - 27, 2024, San Francisco, Hyatt Regency| Conference, Session | Session Title: To be finalized|[OWASP.org](https://owasp.org)|
+|[OWASP Global AppSec - Europe](https://lisbon.globalappsec.org/)| June 24 - 28, 2024, Lisbon, PT, Lisbon Congress Centre | Conference, Session | Session Title: To be finalized|[OWASP.org](https://owasp.org)|
+|[OWASP Global AppSec - North America](https://sf.globalappsec.org/)|Sept 23 - 27, 2024, San Francisco, CA, Hyatt Regency| Conference, Session | Session Title: To be finalized|[OWASP.org](https://owasp.org)|
