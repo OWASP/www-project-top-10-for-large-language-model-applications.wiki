@@ -1,6 +1,4 @@
-Listing of Events and Outreach Activities
-
-**Please **Do Not** edit this page directly **
+Listing of Events and Outreach Activities **Please **Do Not** edit this page directly **
 
 ## Share Your Outreach Activity
 
