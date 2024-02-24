@@ -11,4 +11,4 @@ If you are hosting an avect / activity and need a OWASP LLM SME please drop a re
 
 | Event Name | Dates | Location/City | Virtual/In-person | Sponsor |Description and Link |
 |-------------|--------|---------|-------------|-------------|-------------|
-|[RSA Conference 2024 - US] (https://www.rsaconference.com/usa) | May 6 - 9, 2024, San Francisco, CA | Conference, Session | Session Title & Link: TBF| | |
+|[RSA Conference 2024 - US](https://www.rsaconference.com/usa) | May 6 - 9, 2024, San Francisco, CA | Conference, Session | Session Title & Link: TBF| | |
