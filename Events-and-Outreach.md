@@ -11,4 +11,10 @@ If you are hosting an avect / activity and need a OWASP LLM SME please drop a re
 
 | Event Name | Dates & Location | Outreach Type | Details | Sponsor |
 |-------------|--------|---------|-------------|-------------|
-|<small>[RSA Conference 2024 - US](https://www.rsaconference.com/usa)</small> | <small>May 6 - 9, 2024, San Francisco, CA</small> | Conference, Session | Session Title & Link: TBF| </small>|
+|<small>[RSA Conference 2024 - US](https://www.rsaconference.com/usa)</small> | <small>May 6 - 9, 2024, San Francisco, CA</small> | Conference, Session | Session Title & Link: TBF|
+
+{| class="wikitable"
+|- style="vertical-align: top;"
+!style="width:34%;"| Description
+!style="width:33%;"| What you type
+!style="width:33%;"| What it looks like}
