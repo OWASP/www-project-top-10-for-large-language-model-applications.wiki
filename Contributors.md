@@ -146,6 +146,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Shubham Verma | | [Linkedin](https://www.linkedin.com/in/smoo4h/), [Github](https://github.com/smoo4h) |
 | Arnav Bathla | [Layerup](https://uselayerup.com/) |[LinkedIn](https://www.linkedin.com/in/arnav-bathla-6b49ab194/) |
 | Jamsheed Mistri | [Layerup](https://uselayerup.com/) |[LinkedIn](https://www.linkedin.com/in/jamsheedmistri/) |
+| Bar-El Tayouri | [Mend.io](https://mend.io/) |[LinkedIn](https://www.linkedin.com/in/barel-cyber/), [Twitter](https://twitter.com/BarelTayouri), [GitHub](https://github.com/turiPO) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
@@ -184,3 +185,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [IronCore Labs](https://www.ironcorelabs.com/)
 *  [Cloudsec.ai](https://cloudsec.ai/)
 *  [Layerup](https://uselayerup.com/)
+*  [Mend.io](https://mend.io/)
