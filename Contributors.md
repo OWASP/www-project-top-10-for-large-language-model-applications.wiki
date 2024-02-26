@@ -144,6 +144,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Anna Bhavana | | [Linkedin](https://www.linkedin.com/in/anna-bhavana/) |
 | Jason Morton | | [Linkedin](https://www.linkedin.com/in/jasonfmorton/), [Github](https://github.com/jasonfmorton) |
 | Shubham Verma | | [Linkedin](https://www.linkedin.com/in/smoo4h/), [Github](https://github.com/smoo4h) |
+| Arnav Bathla | [Layerup](https://uselayerup.com/) |[LinkedIn](https://www.linkedin.com/in/arnav-bathla-6b49ab194/) |
+| Jamsheed Mistri | [Layerup](https://uselayerup.com/) |[LinkedIn](https://www.linkedin.com/in/jamsheedmistri/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
