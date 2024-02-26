@@ -183,3 +183,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Modus Create](https://www.moduscreate.com/)
 *  [IronCore Labs](https://www.ironcorelabs.com/)
 *  [Cloudsec.ai](https://cloudsec.ai/)
+*  [Layerup](https://uselayerup.com/)
