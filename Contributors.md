@@ -149,6 +149,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Bar-El Tayouri | [Mend.io](https://mend.io/) |[LinkedIn](https://www.linkedin.com/in/barel-cyber/), [Twitter](https://twitter.com/BarelTayouri), [GitHub](https://github.com/turiPO) |
 | Matteo Dora | [Giskard](https://giskard.ai) | [LinkedIn](https://www.linkedin.com/in/mattbit/), [GitHub](https://github.com/mattbit) |
 | Conrad Bhuiyan-Volkoff | | [LinkedIn](https://www.linkedin.com/in/cbv1/), [GitHub](https://github.com/otkd) |
+| David Tubia | [BBVA](https://www.bbva.com/) |[LinkedIn](https://www.linkedin.com/in/dtubia/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
