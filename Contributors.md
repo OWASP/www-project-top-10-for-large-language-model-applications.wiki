@@ -190,3 +190,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Layerup](https://uselayerup.com/)
 *  [Mend.io](https://mend.io/)
 *  [Giskard](https://giskard.ai)
+*  [BBVA](https://www.bbva.com/)
