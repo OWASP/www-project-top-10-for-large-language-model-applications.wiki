@@ -14,6 +14,6 @@ If you are hosting an avect / activity and need a OWASP LLM SME please drop a re
 |[RSA Conference 2024 - US](https://www.rsaconference.com/usa)| May 6 - 9, 2024, San Francisco, CA, Moscone Center | Conference, Session | Session Title: TBF| |
 |[OWASP Global AppSec - Europe](https://lisbon.globalappsec.org/)| June 24 - 28, 2024, Lisbon, PT, Lisbon Congress Centre | Conference, Session | Session Title: To be finalized|[OWASP.org](https://owasp.org)|
 |[OWASP Global AppSec - North America](https://sf.globalappsec.org/)|Sept 23 - 27, 2024, San Francisco, CA, Hyatt Regency| Conference, Session | Session Title: To be finalized|[OWASP.org](https://owasp.org)|
-|[Cyber in Healthtech at ZEISS - ISC2 East Bay Winter Conference](https://isc2-eastbay-chapter.org/conferences/march-2024-winter-conference-at-zeiss-cyber-in-healthtech/)|Mar 8, 2024, Dublin, CA| Event : Physical | Session Title: Keynote: Standards & the Future of AI, Cybersecurity // Speaker: Steve Wilson|[ISC2](https://isc2.org)|
+|[Cyber in Healthtech at ZEISS - ISC2 East Bay Winter Conference](https://isc2-eastbay-chapter.org/conferences/march-2024-winter-conference-at-zeiss-cyber-in-healthtech/)|Mar 8, 2024, Dublin, CA| Event : Physical | Session Title: Keynote: Standards & the Future of AI, Cybersecurity \\ Speaker: Steve Wilson|[ISC2](https://isc2.org)|
 
 
