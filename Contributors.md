@@ -151,6 +151,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Conrad Bhuiyan-Volkoff | | [LinkedIn](https://www.linkedin.com/in/cbv1/), [GitHub](https://github.com/otkd) |
 | David Tubia | [BBVA](https://www.bbva.com/) |[LinkedIn](https://www.linkedin.com/in/dtubia/) |
 | Isabel Barberá | [RHITE](https://www.rhite.tech/) |[LinkedIn](https://www.linkedin.com/in/isabelbarbera/) |
+| Rachel James | [CyberShujin](mailto:racheljames@cybershujin.com) |[LinkedIn](https://www.linkedin.com/in/cybershujin/) |
+
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
