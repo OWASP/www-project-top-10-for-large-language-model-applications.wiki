@@ -62,6 +62,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Arxiv | Kai Greshake, et al | 05-May-23 | [Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/pdf/2302.12173.pdf) |
 | Arxiv | Alexander Wan, et al | 01-May-23 | [Poisoning Language Models During Instruction Tuning](https://arxiv.org/pdf/2305.00944.pdf) |
 | Arxiv | Leon Derczynski, et al | 31-Mar-23 | [Assessing Language Model Deployment with Risk Cards](https://arxiv.org/pdf/2303.18190.pdf) |
+| Arxiv | Jan von der Assen, et al | 11-Mar-24 | [Asset-driven Threat Modeling for AI-based Systems](https://arxiv.org/pdf/2403.06512.pdf) |
 
 
 
