@@ -152,6 +152,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | David Tubia | [BBVA](https://www.bbva.com/) |[LinkedIn](https://www.linkedin.com/in/dtubia/) |
 | Isabel Barberá | [RHITE](https://www.rhite.tech/) |[LinkedIn](https://www.linkedin.com/in/isabelbarbera/) |
 | Rachel James | [CyberShujin](mailto:racheljames@cybershujin.com) |[LinkedIn](https://www.linkedin.com/in/cybershujin/) |
+| Gisela Hinojosa | [Cobalt](mailto:gisela.hinojosa@cobalt.io) |[LinkedIn](https://www.linkedin.com/in/gisela-hinojosa-99a7675/) |
 
 # Supporting Organizations
 
@@ -195,3 +196,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Giskard](https://giskard.ai)
 *  [BBVA](https://www.bbva.com/)
 *  [RHITE](https://www.rhite.tech/)
+*  [Cobalt](https://www.cobalt.io/)
