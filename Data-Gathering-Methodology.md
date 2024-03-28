@@ -86,33 +86,33 @@ This repository, [LLMtop10mapping](https://github.com/emmanuelgjr/owaspllmtop10m
 
 Explore each framework and standard for detailed insights:
 
-1. **[NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)** - A foundational framework for managing cybersecurity risk. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/NIST.md)]
+1. **[NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)** - A foundational framework for managing cybersecurity risk. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/NIST.md)
 
-2. **[ISO/IEC 27001: Information Security Management](https://www.iso.org/standard/54534.html)** and **[ISO/IEC 20547-4:2020: Big Data Reference Architecture Security and Privacy](https://www.iso.org/standard/74438.html)** - Key international standards for global business compliance and security controls. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/ISO27001.md)]
+2. **[ISO/IEC 27001: Information Security Management](https://www.iso.org/standard/54534.html)** and **[ISO/IEC 20547-4:2020: Big Data Reference Architecture Security and Privacy](https://www.iso.org/standard/74438.html)** - Key international standards for global business compliance and security controls. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/ISO27001.md)
 
-3. **[MITRE ATT&CK](https://attack.mitre.org/)** - Detailed knowledge base for understanding and defending against cyber attacks. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/MITREATT%26CK.md)]
+3. **[MITRE ATT&CK](https://attack.mitre.org/)** - Detailed knowledge base for understanding and defending against cyber attacks. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/MITREATT%26CK.md)
 
-4. **[CIS Controls](https://www.cisecurity.org/controls/)** - Actionable controls developed by the Centre for Internet Security. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CIS_Controls.md)]
+4. **[CIS Controls](https://www.cisecurity.org/controls/)** - Actionable controls developed by the Centre for Internet Security. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CIS_Controls.md)
 
-5. **[CVEs (Common Vulnerabilities and Exposures)](https://cve.mitre.org/)** and **[CWEs (Common Weakness Enumeration)](https://cwe.mitre.org/)** - Cataloging vulnerabilities and weaknesses, crucial in vulnerability management. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CVE_CWE.md)]
+5. **[CVEs (Common Vulnerabilities and Exposures)](https://cve.mitre.org/)** and **[CWEs (Common Weakness Enumeration)](https://cwe.mitre.org/)** - Cataloging vulnerabilities and weaknesses, crucial in vulnerability management. [Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CVE_CWE.md)
 
-6. **[FAIR (Factor Analysis of Information Risk)](https://www.fairinstitute.org/what-is-fair)** - Framework for risk quantification and management. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/FAIR.md)]
+6. **[FAIR (Factor Analysis of Information Risk)](https://www.fairinstitute.org/what-is-fair)** - Framework for risk quantification and management. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/FAIR.md)
 
-7. **[STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege)](https://en.wikipedia.org/wiki/STRIDE_(security))** - Threat modeling methodology for identifying security threats. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/STRIDE.md)]
+7. **[STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege)](https://en.wikipedia.org/wiki/STRIDE_(security))** - Threat modeling methodology for identifying security threats. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/STRIDE.md)
 
-8. **[ENISA (The European Union Agency for Network and Information Security)](https://www.enisa.europa.eu/)** - Offers a range of cybersecurity advice, especially for European contexts. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/ENISA.md)]
+8. **[ENISA (The European Union Agency for Network and Information Security)](https://www.enisa.europa.eu/)** - Offers a range of cybersecurity advice, especially for European contexts. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/ENISA.md)
 
-9. **[ASVS (Application Security Verification Standard)](https://owasp.org/www-project-application-security-verification-standard/)** - A standard for web application security. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/ASVS.md)]
+9. **[ASVS (Application Security Verification Standard)](https://owasp.org/www-project-application-security-verification-standard/)** - A standard for web application security. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/ASVS.md)
 
-10. **[SAMM (Software Assurance Maturity Model)](https://owaspsamm.org/model/)** - A model for integrating security into software development. [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/SAMM.md)]
+10. **[SAMM (Software Assurance Maturity Model)](https://owaspsamm.org/model/)** - A model for integrating security into software development. [Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/SAMM.md)
 
-11. **[MITRE ATLAS](https://atlas.mitre.org/)** - Focused on adversarial behaviors in threat modeling and analysis.[Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/MITREATLAS.md)]
+11. **[MITRE ATLAS](https://atlas.mitre.org/)** - Focused on adversarial behaviors in threat modeling and analysis.[Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/MITREATLAS.md)
 
-12. **[BSIMM (Building Security In Maturity Model)](https://www.bsimm.com/)** - Measures and improves software security initiatives.[Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/BSIMM.md)]
+12. **[BSIMM (Building Security In Maturity Model)](https://www.bsimm.com/)** - Measures and improves software security initiatives.[Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/BSIMM.md)
 
-13. **[OPENCRE (Open Control Requirement Enumeration)](https://www.opencre.org/)** - Facilitates understanding and implementation of various cybersecurity controls.[Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/OPEN_CRE.md)]
+13. **[OPENCRE (Open Control Requirement Enumeration)](https://www.opencre.org/)** - Facilitates understanding and implementation of various cybersecurity controls.[Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/OPEN_CRE.md)
 
-14. **[CycloneDX Machine Learning Software Bill of Materials (SBOM)](https://cyclonedx.org/)** [Mapping (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CycloneDX_Software-Bill-of-Materials(SBOM).md)]
+14. **[CycloneDX Machine Learning Software Bill of Materials (SBOM)](https://cyclonedx.org/)** [Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CycloneDX_Software-Bill-of-Materials(SBOM).md)
     - Standard that provides advanced supply chain capabilities for cyber risk reduction.
     - Standard capable of representing software, hardware, services, and other types of inventory.
 
@@ -147,31 +147,31 @@ It is expected that the provided scripts will need to be adapted for each specif
 - **Custom Checks**: Adding or modifying checks and validations to address unique aspects of the data or research objectives.
 - **Integration with Other Tools**: Modifying the scripts to work seamlessly with other tools or platforms used in the research process.
 
-1. **[NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/NIST.md)]
+1. **[NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/NIST.md)
 
-2. **[ISO/IEC 27001: Information Security Management](https://www.iso.org/standard/54534.html)** and **[ISO/IEC 20547-4:2020: Big Data Reference Architecture Security and Privacy](https://www.iso.org/standard/74438.html)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ISO27001.md)]
+2. **[ISO/IEC 27001: Information Security Management](https://www.iso.org/standard/54534.html)** and **[ISO/IEC 20547-4:2020: Big Data Reference Architecture Security and Privacy](https://www.iso.org/standard/74438.html)** - [Data Validation Code based on OWASP Top 10 for LLM AI App] (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ISO27001.md)
 
-3. **[MITRE ATT&CK](https://attack.mitre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/MITREATT%26CK.md)]
+3. **[MITRE ATT&CK](https://attack.mitre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/MITREATT%26CK.md)
 
-4. **[CIS Controls](https://www.cisecurity.org/controls/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/CIS-CONTROLS.md)]
+4. **[CIS Controls](https://www.cisecurity.org/controls/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/CIS-CONTROLS.md)
 
-5. **[CVEs (Common Vulnerabilities and Exposures)](https://cve.mitre.org/)** and **[CWEs (Common Weakness Enumeration)](https://cwe.mitre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/CWE.md)]
+5. **[CVEs (Common Vulnerabilities and Exposures)](https://cve.mitre.org/)** and **[CWEs (Common Weakness Enumeration)](https://cwe.mitre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/CWE.md)
 
-6. **[FAIR (Factor Analysis of Information Risk)](https://www.fairinstitute.org/what-is-fair)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/FAIR.md)]
+6. **[FAIR (Factor Analysis of Information Risk)](https://www.fairinstitute.org/what-is-fair)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/FAIR.md)
 
-7. **[STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege)](https://en.wikipedia.org/wiki/STRIDE_(security))** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/STRIDE.md)]
+7. **[STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege)](https://en.wikipedia.org/wiki/STRIDE_(security))** - [Data Validation Code based on OWASP Top 10 for LLM AI App] (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/STRIDE.md)
 
-8. **[ENISA (The European Union Agency for Network and Information Security)](https://www.enisa.europa.eu/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ENISA.md)]
+8. **[ENISA (The European Union Agency for Network and Information Security)](https://www.enisa.europa.eu/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ENISA.md)
 
-9. **[ASVS (Application Security Verification Standard)](https://owasp.org/www-project-application-security-verification-standard/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ASVS.md)]
+9. **[ASVS (Application Security Verification Standard)](https://owasp.org/www-project-application-security-verification-standard/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ASVS.md)
 
-10. **[SAMM (Software Assurance Maturity Model)](https://owaspsamm.org/model/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/SAMM.md)]
+10. **[SAMM (Software Assurance Maturity Model)](https://owaspsamm.org/model/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/SAMM.md)
 
-11. **[MITRE ATLAS](https://atlas.mitre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/MITREATLAS.md)]
+11. **[MITRE ATLAS](https://atlas.mitre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/MITREATLAS.md)
 
-12. **[BSIMM (Building Security In Maturity Model)](https://www.bsimm.com/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/BSIMM.md)]
+12. **[BSIMM (Building Security In Maturity Model)](https://www.bsimm.com/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/BSIMM.md)
 
-13. **[OPENCRE (Open Control Requirement Enumeration)](https://www.opencre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/OPENCRE.md)]
+13. **[OPENCRE (Open Control Requirement Enumeration)](https://www.opencre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/OPENCRE.md)
 
-14. **[CycloneDX Machine Learning Software Bill of Materials (SBOM)](https://cyclonedx.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/CycloneDX-SBOM.md)]
+14. **[CycloneDX Machine Learning Software Bill of Materials (SBOM)](https://cyclonedx.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/CycloneDX-SBOM.md)
 
