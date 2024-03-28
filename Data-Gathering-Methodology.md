@@ -94,7 +94,7 @@ Explore each framework and standard for detailed insights:
 
 4. **[CIS Controls](https://www.cisecurity.org/controls/)** - Actionable controls developed by the Centre for Internet Security. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CIS_Controls.md)
 
-5. **[CVEs (Common Vulnerabilities and Exposures)](https://cve.mitre.org/)** and **[CWEs (Common Weakness Enumeration)](https://cwe.mitre.org/)** - Cataloging vulnerabilities and weaknesses, crucial in vulnerability management. [Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CVE_CWE.md)
+5. **[CVEs (Common Vulnerabilities and Exposures)](https://cve.mitre.org/)** and **[CWEs (Common Weakness Enumeration)](https://cwe.mitre.org/)** - Cataloging vulnerabilities and weaknesses, crucial in vulnerability management. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CVE_CWE.md)
 
 6. **[FAIR (Factor Analysis of Information Risk)](https://www.fairinstitute.org/what-is-fair)** - Framework for risk quantification and management. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/FAIR.md)
 
@@ -104,15 +104,15 @@ Explore each framework and standard for detailed insights:
 
 9. **[ASVS (Application Security Verification Standard)](https://owasp.org/www-project-application-security-verification-standard/)** - A standard for web application security. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/ASVS.md)
 
-10. **[SAMM (Software Assurance Maturity Model)](https://owaspsamm.org/model/)** - A model for integrating security into software development. [Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/SAMM.md)
+10. **[SAMM (Software Assurance Maturity Model)](https://owaspsamm.org/model/)** - A model for integrating security into software development. [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/SAMM.md)
 
-11. **[MITRE ATLAS](https://atlas.mitre.org/)** - Focused on adversarial behaviors in threat modeling and analysis.[Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/MITREATLAS.md)
+11. **[MITRE ATLAS](https://atlas.mitre.org/)** - Focused on adversarial behaviors in threat modeling and analysis.[Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/MITREATLAS.md)
 
-12. **[BSIMM (Building Security In Maturity Model)](https://www.bsimm.com/)** - Measures and improves software security initiatives.[Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/BSIMM.md)
+12. **[BSIMM (Building Security In Maturity Model)](https://www.bsimm.com/)** - Measures and improves software security initiatives.[Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/BSIMM.md)
 
 13. **[OPENCRE (Open Control Requirement Enumeration)](https://www.opencre.org/)** - Facilitates understanding and implementation of various cybersecurity controls.[Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/OPEN_CRE.md)
 
-14. **[CycloneDX Machine Learning Software Bill of Materials (SBOM)](https://cyclonedx.org/)** [Mapping] (https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CycloneDX_Software-Bill-of-Materials(SBOM).md)
+14. **[CycloneDX Machine Learning Software Bill of Materials (SBOM)](https://cyclonedx.org/)** [Mapping](https://github.com/emmanuelgjr/owaspllmtop10mapping/blob/main/CycloneDX_Software-Bill-of-Materials(SBOM).md)
     - Standard that provides advanced supply chain capabilities for cyber risk reduction.
     - Standard capable of representing software, hardware, services, and other types of inventory.
 
