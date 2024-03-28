@@ -149,7 +149,7 @@ It is expected that the provided scripts will need to be adapted for each specif
 
 1. **[NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/NIST.md)
 
-2. **[ISO/IEC 27001: Information Security Management](https://www.iso.org/standard/54534.html)** and **[ISO/IEC 20547-4:2020: Big Data Reference Architecture Security and Privacy](https://www.iso.org/standard/74438.html)** - [Data Validation Code based on OWASP Top 10 for LLM AI App] (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ISO27001.md)
+2. **[ISO/IEC 27001: Information Security Management](https://www.iso.org/standard/54534.html)** and **[ISO/IEC 20547-4:2020: Big Data Reference Architecture Security and Privacy](https://www.iso.org/standard/74438.html)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ISO27001.md)
 
 3. **[MITRE ATT&CK](https://attack.mitre.org/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/MITREATT%26CK.md)
 
@@ -159,7 +159,7 @@ It is expected that the provided scripts will need to be adapted for each specif
 
 6. **[FAIR (Factor Analysis of Information Risk)](https://www.fairinstitute.org/what-is-fair)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/FAIR.md)
 
-7. **[STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege)](https://en.wikipedia.org/wiki/STRIDE_(security))** - [Data Validation Code based on OWASP Top 10 for LLM AI App] (https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/STRIDE.md)
+7. **[STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege)](https://en.wikipedia.org/wiki/STRIDE_(security))** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/STRIDE.md)
 
 8. **[ENISA (The European Union Agency for Network and Information Security)](https://www.enisa.europa.eu/)** - [Data Validation Code based on OWASP Top 10 for LLM AI App](https://github.com/emmanuelgjr/llmtop10_datavalidation/blob/main/ENISA.md)
 
