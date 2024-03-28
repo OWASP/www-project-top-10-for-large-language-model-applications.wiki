@@ -79,6 +79,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Videos
 | Service | Channel | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| YouTube | Layerup | 03-Mar-24 | [GenAI Worms Explained: The Emerging Cyber Threat to LLMs](https://www.youtube.com/watch?v=ECvek8JFXG4&t=9s&ab_channel=Layerup) |
 | YouTube | RALFKAIROS | 05-Feb-23 | [ChatGPT for Attack and Defense- AI Risks: Privacy, IP, Phishing, Ransomware-By Avinash Sinha](https://youtu.be/MZk4h2UuLmo?t=261) |
 | YouTube | AI Explained | 25-Mar-23 | ['Governing Superintelligence' - Synthetic Pathogens, The Tree of Thoughts Paper and Self-Awareness](https://www.youtube.com/watch?v=irLn5-pTkL0) |
 | YouTube | LiveOverflow | 14-Apr-23 | ['Attacking LLM - Prompt Injection'](https://youtu.be/Sv5OLj2nVAQ) |
