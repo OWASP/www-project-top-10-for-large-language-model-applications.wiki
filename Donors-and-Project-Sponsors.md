@@ -9,4 +9,6 @@ More details will be forthcoming.
 
 If you are interested in becoming a donor/sponsor please join our slack channel [#team-llm-donor-sponsor-interest](https://owasp.slack.com/archives/C06LJ3WJU6N) and send a note indicating your interest.
 
-To donate now to this project right now, click [here](https://owasp.org/donate/?reponame=www-project-top-10-for-large-language-model-applications&title=OWASP+Top+10+for+Large+Language+Model+Applications). 
+Alternatively, complete the Sponsor Interest [Google form](https://forms.gle/GruPkq81jLEKXHNt6), and a community member will contact you with details and next steps.
+
+To donate to this project right now, click [here](https://owasp.org/donate/?reponame=www-project-top-10-for-large-language-model-applications&title=OWASP+Top+10+for+Large+Language+Model+Applications). 
