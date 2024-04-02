@@ -16,4 +16,4 @@ The "OWASP Top 10 for LLM Applications" concentrates on security vulnerabilities
 ## V. Relation to Other OWASP Initiatives
 Our work complements existing OWASP resources like the Top 10 lists for Web, Mobile, and API vulnerabilities, positioning our document as a peer within the OWASP ecosystem. We strive for synergy with other OWASP initiatives, such as the [AI Exchange](https://owaspai.org/) and the [OWASP Top 10 for Machine Learning](https://mltop10.info/), to ensure a cohesive approach to security in emerging technologies.
 
-Through this charter, we reaffirm our commitment to enhancing the security of LLM applications, inviting collaboration from all stakeholders in the digital landscape to join us in this endeavor.
+Through this charter, we reaffirm our commitment to enhancing the security of LLM applications, inviting collaboration from all stakeholders to join us in this endeavor.
