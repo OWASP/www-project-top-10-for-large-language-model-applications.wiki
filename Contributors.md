@@ -154,6 +154,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Gisela Hinojosa | [Cobalt](mailto:gisela.hinojosa@cobalt.io) |[LinkedIn](https://www.linkedin.com/in/gisela-hinojosa-99a7675/) |
 | Piotr Biskupski | [IBM](https://www.ibm.com) |[LinkedIn](https://www.linkedin.com/in/piotr-biskupski-8b7237a7/) |
 | Tomas Mercury | | [GitHub](https://github.com/logmelog) |
+| Markus Hupfauer | [KPMG Germany FS](https://kpmg.com/de/de/home/dienstleistungen/branchen-und-maerkte/financial-services/cyber-security.html) | [LinkedIn](https://www.linkedin.com/in/markus-hupfauer/) |
 
 # Supporting Organizations
 
