@@ -4,8 +4,10 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| WithSecure Labs | Benjamin Hull, Donato Capitella | 08-Apr-24 | [Domain-specific prompt injection detection with BERT classifier](https://labs.withsecure.com/publications/detecting-prompt-injection-bert-based-classifier) |
+| WithSecure Labs | Donato Capitella | 21-Feb-24 | [Should you let ChatGPT control your browser?](https://labs.withsecure.com/publications/browser-agents-llm-prompt-injection) / [YouTube Video](https://www.youtube.com/watch?v=TxyjjsXT-vw) |
 | Prompt Injection Explanation with video examples | Arnav Bathla | 12-Dec-23 | [Prompt Injection Explanation with video examples](https://uselayerup.com/blog/llm-threat-vector-part-2) |
-| Prompt Injection in LLM Agents (ReAct, Langchain) | Donato Capitella | 04-Dec-23 | [Prompt Injection in LLM Agents (ReAct, Langchain) - Video](https://www.youtube.com/watch?v=43qfHaKh0Xk) / [A Case Study in Prompt Injection for ReAct LLM Agents](https://labs.withsecure.com/publications/llm-agent-prompt-injection) |
+| WithSecure Labs | Donato Capitella | 04-Dec-23 | [A Case Study in Prompt Injection for ReAct LLM Agents](https://labs.withsecure.com/publications/llm-agent-prompt-injection)/ [YouTube Video](https://www.youtube.com/watch?v=43qfHaKh0Xk) |
 | Cyber Security Against AI Wiki | Aditya Rana | 04-Dec-23 | [Cyber Security AI Wiki](https://cyber-security.wiki/docs/machine-learning/learning/) |
 | iFood Cybersec Team |Emanuel Valente | 04-Sep-23 | [Prompt Injection: Exploring, Preventing & Identifying Langchain Vulnerabilities](https://blog.ifoodsecurity.com/llm/ml/mlsec/langchain/cve/prompt/injection/2023/09/04/langchain-vulns.html) |
 | PDF |Sandy Dunn | 15-Oct-23 | [AI Threat Mind Map](https://github.com/subzer0girl2/AI-Threat-Mind-Map) |
@@ -79,6 +81,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Videos
 | Service | Channel | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| YouTube | LLM Chronicles | 29-Mar-24 | [Prompt Injection in LLM Browser Agents](https://www.youtube.com/watch?v=TxyjjsXT-vw&ab_channel=DonatoCapitella) |
 | YouTube | Layerup | 03-Mar-24 | [GenAI Worms Explained: The Emerging Cyber Threat to LLMs](https://www.youtube.com/watch?v=ECvek8JFXG4&t=9s&ab_channel=Layerup) |
 | YouTube | RALFKAIROS | 05-Feb-23 | [ChatGPT for Attack and Defense- AI Risks: Privacy, IP, Phishing, Ransomware-By Avinash Sinha](https://youtu.be/MZk4h2UuLmo?t=261) |
 | YouTube | AI Explained | 25-Mar-23 | ['Governing Superintelligence' - Synthetic Pathogens, The Tree of Thoughts Paper and Self-Awareness](https://www.youtube.com/watch?v=irLn5-pTkL0) |
@@ -105,3 +108,5 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Companion Projects
 * [OWASP AI Security and Privacy Guide](https://owasp.org/www-project-ai-security-and-privacy-guide/)
 * [Damn Vulnerable LLM Project](https://github.com/harishsg993010/DamnVulnerableLLMProject)
+* [LLM Vulnerable Recruitment App](https://github.com/WithSecureLabs/llm-vulnerable-recruitment-app)
+* [Damn Vulnerable LLM Agent](https://github.com/WithSecureLabs/damn-vulnerable-llm-agent)
