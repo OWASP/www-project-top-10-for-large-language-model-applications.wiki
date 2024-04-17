@@ -155,6 +155,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Piotr Biskupski | [IBM](https://www.ibm.com) |[LinkedIn](https://www.linkedin.com/in/piotr-biskupski-8b7237a7/) |
 | Tomas Mercury | | [GitHub](https://github.com/logmelog) |
 | Markus Hupfauer | [KPMG Germany FS](https://kpmg.com/de/de/home/dienstleistungen/branchen-und-maerkte/financial-services/cyber-security.html) | [LinkedIn](https://www.linkedin.com/in/markus-hupfauer/) |
+| Ronnie Quan | | [GitHub](https://github.com/Ronnie-personal/), [LinkedIn](https://www.linkedin.com/in/ronnie-q-8025987/) |
 
 # Supporting Organizations
 
