@@ -132,6 +132,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Bob Wall | [IronCore Labs](https://www.ironcorelabs.com) | [Github](https://github.com/BobWall23), [LinkedIn](https://www.linkedin.com/in/bobwall23/), [X](https://x.com/bithead_bob) |
 | Bill Reyor | [Modus Create](https://moduscreate.com) | [GitHub](https://github.com/BillReyor), [LinkedIn](https://www.linkedin.com/in/billreyor/) |
 | Ashish Verma |  | [LinkedIn](https://www.linkedin.com/in/ashish-verma-27773313/) |
+|Ilanchezhian Ganesamurthy | [Tietoevry](https://www.tietoevry.com/) | [LinkedIn](https://www.linkedin.com/in/ilanchezhian/), [Twitter](https://twitter.com/ilan_g)|
 | Kenneth Yeung |  | [LinkedIn](https://www.linkedin.com/in/kenyeungtech/) |
 | Abhinav Singh | [Normalyze](https://www.normalyze.ai) | [LinkedIn](https://www.linkedin.com/in/abhinavbom/) |
 | Chase Peterson |  | [LinkedIn](https://www.linkedin.com/in/petersonchase/) |
