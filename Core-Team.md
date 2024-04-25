@@ -1,5 +1,5 @@
 
-# Core Team Members as of August 27th, 2023
+# Core Team Members as of April 25th, 2024
 
 These individuals are currently helping to lead and govern the project.
 
