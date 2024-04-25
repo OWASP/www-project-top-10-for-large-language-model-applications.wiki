@@ -12,7 +12,7 @@ These individuals are currently helping to lead and govern the project.
 | Ads Dawson         | v1.1 Release Lead & Entry Lead | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Andy Smith         | Feedback Lead & Entry Lead |  | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/) |
 | Emmanuel Guilherme Junior | 2.0 Methodology Lead |  | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
-| John Sotiropoulos  | Standards Liaison | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro)|
+| John Sotiropoulos  | Standards Alignment, Entry Lead | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro)|
 | Scott Clinton  | Industry, VC, Corporate Enagement Lead / Liaison | | [LinkedIn](https://www.linkedin.com/in/scottjclinton/), [GitHub](https://github.com/sclinton) |
 | Sandy Dunn         | Sub-project Lead |  | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/), [GitHub](https://github.com/subzer0girl2) |
 | Ken Huang          | Entry Lead      | [DistributedApps.ai](https://distributedapps.ai/) | [LinkedIn](https://www.linkedin.com/in/kenhuang8), [GitHub](https://github.com/kenhuangus), [Twitter](https://twitter.com/kenhuangus) |
