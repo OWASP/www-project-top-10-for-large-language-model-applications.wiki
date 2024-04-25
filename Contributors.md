@@ -31,7 +31,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | David Taylor | (Independent) |[LinkedIn](https://www.linkedin.com/in/david-taylor-089b911/)|
 | Emanuel Valente | [iFood](https://www.ifood.com.br/) |[LinkedIn](https://www.linkedin.com/in/emanuelvalente/), [Twitter](https://twitter.com/emanu_valente), [GitHub](https://github.com/e-valente)|
 | Andrew Amaro | [Klavan Security Group](https://www.klavansecurity.com/) |[LinkedIn](https://www.linkedin.com/in/andrew-amaro-klavansecurity/)|
-| Mike Finch | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
+| Mike Finch | [Praetorian](https://www.praetorian.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
 | Rahul Zhade | [GitHub](https://github.com) | [GitHub](https://github.com/rzhade3), [LinkedIn](https://www.linkedin.com/in/rahul-zhade/), [Mastodon](https://infosec.exchange/@rzzz) |
 | Ananda Krishna | [Astra Security](https://www.getastra.com) |[LinkedIn](https://www.linkedin.com/in/anandakrish/)|
 | Andrea Succi | | [LinkedIn](https://www.linkedin.com/in/andreasucci/), [Twitter](https://twitter.com/cybersec_cafe), [Personal](https://cybersec.cafe/) |
@@ -200,4 +200,5 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Giskard](https://giskard.ai)
 *  [BBVA](https://www.bbva.com/)
 *  [RHITE](https://www.rhite.tech/)
+*  [Praetorian](https://www.praetorian.com/)
 *  [Cobalt](https://www.cobalt.io/)
