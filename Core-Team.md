@@ -9,7 +9,7 @@ These individuals are currently helping to lead and govern the project.
 | Mike Finch         | Design Lead    | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
 | Aubrey King        | PR Lead        | [F5 DevCentral](https://community.f5.com) | [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5) |
 | Jason Ross         | Style Lead     | [Salesforce](https://www.salesforce.com/) | [LinkedIn](https://www.linkedin.com/in/algorythm/), [Blog](https://freezion.com) |
-| Ads Dawson         | v1.1, v2.0 Release Lead & Entry Lead | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
+| Ads Dawson         | v1.1, v2.0 Technical Release Lead & Individual Entry Lead | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Andy Smith         | Feedback Lead & Entry Lead |  | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/) |
 | Emmanuel Guilherme Junior | 2.0 Methodology Lead |  | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
 | John Sotiropoulos  | Standards Alignment, Entry Lead | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro)|
