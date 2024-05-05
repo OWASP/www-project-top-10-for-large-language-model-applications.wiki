@@ -89,6 +89,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Aubrey King | [F5 DevCentral](https://community.f5.com) | [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5) |
 | Manish Kumar Yadav | [SAP](https://www.sap.com) | [LinkedIn](https://www.linkedin.com/in/manish-infosec/), [Twitter](https://twitter.com/YadavManish07) |
 | Ron F. Del Rosario, @guerilla7| [SAP](https://www.sap.com) | [LinkedIn](https://www.linkedin.com/in/ronaldfloresdelrosario), [Twitter](https://twitter.com/guerilla7) |
+| Bakr Abdouh | [ai informatics GmbH](https://www.aiinformatics.com/) | [LinkedIn](https://www.linkedin.com/in/bakr-a-4b34522a0/) |
 | Felix Simmons | [GuidePoint Security](https://www.guidepointsecurity.com/) |[LinkedIn](https://www.linkedin.com/in/felix-simmons-76528b3/)|
 | Abubakkar khan Fazla Rabbi| Security Researcher | [LinkedIn](https://www.linkedin.com/in/abubakkarkhanfazlarabbi), [Twitter](https://twitter.com/H4xor_Abub4kker)|
 | Manojava Bharadwaj Bhagavathula |  | [LinkedIn](https://www.linkedin.com/in/manojbhagavathula/) |
@@ -157,7 +158,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Tomas Mercury | | [GitHub](https://github.com/logmelog) |
 | Markus Hupfauer | [KPMG Germany FS](https://kpmg.com/de/de/home/dienstleistungen/branchen-und-maerkte/financial-services/cyber-security.html) | [LinkedIn](https://www.linkedin.com/in/markus-hupfauer/) |
 | Ronnie Quan | | [GitHub](https://github.com/Ronnie-personal/), [Medium](https://cloudjourney.medium.com/) |
-| Bakr Abdouh | [ai informatics GmbH](https://www.aiinformatics.com/) | [LinkedIn](https://www.linkedin.com/in/bakr-a-4b34522a0/) |
+
 
 # Supporting Organizations
 
