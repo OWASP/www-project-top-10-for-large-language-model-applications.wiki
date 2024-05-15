@@ -158,6 +158,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Tomas Mercury | | [GitHub](https://github.com/logmelog) |
 | Markus Hupfauer | [KPMG Germany FS](https://kpmg.com/de/de/home/dienstleistungen/branchen-und-maerkte/financial-services/cyber-security.html) | [LinkedIn](https://www.linkedin.com/in/markus-hupfauer/) |
 | Ronnie Quan | | [GitHub](https://github.com/Ronnie-personal/), [Medium](https://cloudjourney.medium.com/) |
+| Valerio Alessandroni | [EY Italy](https://www.ey.com/it_it)| [Linkedin](https://www.linkedin.com/in/valerio-alessandroni/), [GitHub](https://github.com/MrSaighnal) |
 
 
 # Supporting Organizations
