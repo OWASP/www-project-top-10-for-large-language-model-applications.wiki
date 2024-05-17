@@ -14,3 +14,6 @@ This is a generative phase of the project parallel to optimizing existing vulner
 
 ## What's Next
 After June 15, we'll evaluate the new submissions and select ones to proceed per the roadmap. More details will follow later.
+
+## Discuss More
+Have questions, comments or what to discuss?  Please pop onto the `team-llm-v2-brainstorm` on the OWASP Slack instance
