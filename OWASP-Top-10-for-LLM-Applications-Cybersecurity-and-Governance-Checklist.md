@@ -16,5 +16,5 @@ See [OWASP AI Exchange](https://owaspai.org/)for guidance on regulatory and lega
 * July 22, 2024–October 1, 2024: Two-week sprints 
 * October 15, 2024: Publish v2 draft
 * November 15, 2024: Publish v2 
-[Checklist Request for Comment Feedback Link](https://docs.google.com/forms/d/e/1FAIpQLScbMQHppFfWoXZVpZPIpTjNeldFCXpUqpNiGuJJogRTUd8PgA/viewform?usp=sharing)
+[Checklist Request for Comment Feedback Link](https://forms.gle/DGoks66jHZEGosLo6)
 
