@@ -9,6 +9,8 @@ The Slack Channel dedicated to the checklist is #team-llm_ai-secgov
 The primary purpose of the check list is for organizations to consider distinct perils that are unique to Large Language Models and incorporating protecting and using them in a resilient, threat informed defensive strategy.
 See [OWASP AI Exchange](https://owaspai.org/)for guidance on regulatory and legal compliance 
 
+## [Checklist Request for Comment Feedback Link for v 2.0 ](https://forms.gle/DGoks66jHZEGosLo6)
+
 ## II. 🗺️Roadmap for v 2.0
 * May 27, 2024–June 19, 2024: Public request for comment on v1.0, suggestions on improvements, and call for volunteers.
 * July 8, 2024-July 18, 2024: Develop Road Map
@@ -16,5 +18,4 @@ See [OWASP AI Exchange](https://owaspai.org/)for guidance on regulatory and lega
 * July 22, 2024–October 1, 2024: Two-week sprints 
 * October 15, 2024: Publish v2 draft
 * November 15, 2024: Publish v2 
-[Checklist Request for Comment Feedback Link](https://forms.gle/DGoks66jHZEGosLo6)
 
