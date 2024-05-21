@@ -1,3 +1,52 @@
+### OWASP Top 10 for LLM AI Applications Data Collection is Open
+
+Supporting version 2 and embarking on the exciting journey of shaping the 2024 OWASP Top Ten for LLM AI Applications. As we venture into this endeavour, we'll adopt the proven methodologies for data collection and utilize templates akin to those from our flagship project's TOP 10 process. 
+
+For comprehensive details, kindly refer to our [Wiki page](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Data-Gathering-Methodology). Moreover, we'll also be leveraging our new website for the seamless submission and storage of documents. Your participation and contributions are invaluable to us, and we look forward to collaborating closely with you on this vital project. 
+
+## Contribution Process
+
+There are a few ways that data can be contributed:
+1. Email a CSV/Excel/JSON file with the dataset(s) to emmanuel.guilhermejunior@owasp.org
+2. Upload a CSV/Excel/JSON file to [hyperlink will be added here]
+
+## Contribution Period
+
+We are opening the door for contributions to the Top 10 for LLM Apps 2024 from May 20th to June 30th, 2024, focusing on data from 2020 up to the present day.
+
+## Data Structure
+
+We have both CSV and JSON templates to aid in normalizing contributions:
+- CSV Template [https://github.com/emmanuelgjr/top-10-llm-ai-applications-call-for-data/blob/main/CSV-template]
+- JSON Template [https://github.com/emmanuelgjr/top-10-llm-ai-applications-call-for-data/blob/main/JSON-template] 
+
+The following data elements are *required or optional:
+Per DataSet:
+- Contributor Name (org or anon)
+- Contributor Contact Email
+- Time period (2023, 2022, 2021, 2020)
+- *Number of applications tested
+- *CWEs w/ number of applications found in: MITRE ATT&CK, MITRE ATLAS, STRIDE, Cyclone DX SBOM
+- Type of testing (TaH, HaT, Tools)
+- Primary Language (code)
+- Geographic Region (Global, North America, EU, Asia, other)
+- Primary Industry (Multiple, Financial, Industrial, Software, ??)
+- Whether or not data contains retests or the same applications multiple times (T/F)
+
+Contributors with two types of datasets from different sources are recommended to submit them as two separate datasets.
+
+## Analysis
+
+We plan to analyze the data in a way that supports and validates our entries, incorporating new LLM trends data throughout the 2024 collection period.
+
+## Timeline
+
+- **Data Collection:** May 20th – June 30th, 2024
+- **Analysis:** July
+- **Draft:** Aug/Sept
+- **Release:** October 1st, 2024
+
+
 ### Introduction to Data Gathering Methodology for OWASP TOP 10 for LLM AI Applications
 
 Welcome to our dedicated GitHub wiki for understanding and advancing the data-gathering methodology pertaining to OWASP's Top 10 for LLM AI Applications. As technology continues to evolve at an unprecedented pace, particularly in the domains of artificial intelligence and deep learning, securing these systems is of paramount importance. This wiki serves as a central repository for methodologies, strategies, and tools associated with understanding and prioritizing vulnerabilities in LLMs based on real-world data.
