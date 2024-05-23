@@ -17,7 +17,7 @@ We are opening the door for contributions to the Top 10 for LLM Apps 2024 from M
 ## Data Structure
 
 We have both CSV and JSON templates to aid in normalizing contributions:
-- [CSV Template](https://github.com/emmanuelgjr/top-10-llm-ai-applications-call-for-data/blob/main/CSV-template)
+- [CSV Template](https://github.com/emmanuelgjr/top-10-llm-ai-applications-call-for-data/blob/main/llmtop10tabletemplate.csv)
 - [JSON Template](https://github.com/emmanuelgjr/top-10-llm-ai-applications-call-for-data/blob/main/JSON-template) 
 
 The following data elements are *required or optional:
