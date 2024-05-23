@@ -26,7 +26,7 @@ Per DataSet:
 - Contributor Contact Email
 - Time period (2024, 2023, 2022, 2021, 2020)
 - *Number of applications tested
-- *CWEs w/ number of applications found in: MITRE ATT&CK, MITRE ATLAS, STRIDE, Cyclone DX SBOM
+- *CWEs w/ number of applications found in: NIST CSF2.0, ISO, MITRE ATT&CK, CIS Controls, CVE, FAIR, STRIDE, ENISA, ASVS, SAMM, MITRE ATLAS, BSIMM, OPENCRE, Cyclone DX SBOM
 - Type of testing (TaH, HaT, Tools)
 - Primary Language (code)
 - Geographic Region (Global, North America, EU, Asia, other)
