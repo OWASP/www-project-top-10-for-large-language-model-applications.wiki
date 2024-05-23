@@ -24,7 +24,7 @@ The following data elements are *required or optional:
 Per DataSet:
 - Contributor Name (org or anon)
 - Contributor Contact Email
-- Time period (2023, 2022, 2021, 2020)
+- Time period (2024, 2023, 2022, 2021, 2020)
 - *Number of applications tested
 - *CWEs w/ number of applications found in: MITRE ATT&CK, MITRE ATLAS, STRIDE, Cyclone DX SBOM
 - Type of testing (TaH, HaT, Tools)
