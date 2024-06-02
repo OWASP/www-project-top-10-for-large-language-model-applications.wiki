@@ -8,12 +8,12 @@ These individuals are currently helping to lead and govern the project.
 | Steve Wilson       | Overall Lead   | [Exabeam](https://www.exabeam.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
 | Ads Dawson         | v1.1, v2.0 Technical Release Lead & Entry (x3) Lead | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Mike Finch         | Design Lead    | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/mkfnch), [Twitter](https://twitter.com/mkfnch), [Personal](https://mkfnch.com) |
-| Aubrey King        | PR Lead        | [F5 DevCentral](https://community.f5.com) | [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5) |
+| Aubrey King        | Co-project, PR Lead        | [F5 DevCentral](https://community.f5.com) | [LinkedIn](https://www.linkedin.com/in/aubreyking/), [Twitter](https://twitter.com/AubreyKingF5) |
 | Jason Ross         | Style Lead     | [Salesforce](https://www.salesforce.com/) | [LinkedIn](https://www.linkedin.com/in/algorythm/), [Blog](https://freezion.com) |
 | Andy Smith         | Feedback Lead & Entry Lead |  | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/) |
 | Emmanuel Guilherme Junior | 2.0 Methodology Lead |  | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
-| John Sotiropoulos  | Standards Alignment, Entry Lead | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro)|
-| Scott Clinton  | Industry, VC, Corporate Enagement Lead / Liaison | | [LinkedIn](https://www.linkedin.com/in/scottjclinton/), [GitHub](https://github.com/sclinton) |
+| John Sotiropoulos  | Co-project Lead, Standards Alignment, Entry Lead | [Kainos](https://kainos.com/) | [LinkedIn](https://www.linkedin.com/in/jsotiropoulos/), [GitHub](https://github.com/jsotiro)|
+| Scott Clinton  | Co-project Lead, Industry Development & Outreach | | [LinkedIn](https://www.linkedin.com/in/scottjclinton/), [GitHub](https://github.com/sclinton) |
 | Sandy Dunn         | Sub-project Lead |  | [LinkedIn](https://www.linkedin.com/in/sandydunnciso/), [GitHub](https://github.com/subzer0girl2) |
 | Ken Huang          | Entry Lead      | [DistributedApps.ai](https://distributedapps.ai/) | [LinkedIn](https://www.linkedin.com/in/kenhuang8), [GitHub](https://github.com/kenhuangus), [Twitter](https://twitter.com/kenhuangus) |
 | Leon Derczynski    | Entry Lead      | [U Washington](https://www.uw.edu), [IT University Copenhagen](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/) |
