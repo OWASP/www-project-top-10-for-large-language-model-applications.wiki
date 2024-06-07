@@ -4,8 +4,6 @@
 
 ## TENZING: OWASP PDF Authoring System
 
-TENZING automates the conversion of a PDF in one language to a different language.
-
 <div align="center">
 <object data="https://github.com/Setotet/secgov/blob/main/README.pdf" type="application/pdf" width="700px" height="700px">
     <embed src="https://github.com/Setotet/secgov/blob/main/README.pdf">
