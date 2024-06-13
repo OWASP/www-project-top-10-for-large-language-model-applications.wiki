@@ -161,6 +161,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Valerio Alessandroni | [EY Italy](https://www.ey.com/it_it)| [Linkedin](https://www.linkedin.com/in/valerio-alessandroni/), [GitHub](https://github.com/MrSaighnal) | 
 | Vaibhav Malik | [Cloudflare](https://www.cloudflare.com/)| [Linkedin](https://www.linkedin.com/in/vaibhavmalik1/), [GitHub](https://github.com/vabmalikusa) |
 | Russell Tait | [SHI](https://shi.com) | [LinkedIn](https://www.linkedin.com/in/russelltait/) |
+| Philippe Schrettenbrunner | [MaibornWolff](https://www.maibornwolff.de) | [LinkedIn](https://www.linkedin.com/in/philippe-schrettenbrunner/) [GitHub](https://github.com/phischde) |
 
 # Supporting Organizations
 
