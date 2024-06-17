@@ -162,6 +162,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Vaibhav Malik | [Cloudflare](https://www.cloudflare.com/)| [Linkedin](https://www.linkedin.com/in/vaibhavmalik1/), [GitHub](https://github.com/vabmalikusa) |
 | Russell Tait | [SHI](https://shi.com) | [LinkedIn](https://www.linkedin.com/in/russelltait/) |
 | Philippe Schrettenbrunner | [MaibornWolff](https://www.maibornwolff.de) | [LinkedIn](https://www.linkedin.com/in/philippe-schrettenbrunner/) [GitHub](https://github.com/phischde) |
+| Brian Hutchins | [Nightfall AI](https://www.firewallforai.com) | [LinkedIn](https://www.linkedin.com/in/bchutchins/)|
 
 # Supporting Organizations
 
@@ -207,3 +208,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [RHITE](https://www.rhite.tech/)
 *  [Praetorian](https://www.praetorian.com/)
 *  [Cobalt](https://www.cobalt.io/)
+*  [Nightfall AI](https://www.firewallforai.com/)
