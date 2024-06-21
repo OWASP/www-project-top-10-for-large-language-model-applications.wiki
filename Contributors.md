@@ -164,6 +164,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Philippe Schrettenbrunner | [MaibornWolff](https://www.maibornwolff.de) | [LinkedIn](https://www.linkedin.com/in/philippe-schrettenbrunner/) [GitHub](https://github.com/phischde) |
 | Brian Hutchins | [Nightfall AI](https://www.firewallforai.com) | [LinkedIn](https://www.linkedin.com/in/bchutchins/)|
 | Edna Sawe | |  [GitHub](https://github.com/ednasawe)|
+|Nuray Baltaci Akhuseyinoglu| |  [GitHub](https://github.com/ednasawe)|
 
 # Supporting Organizations
 
