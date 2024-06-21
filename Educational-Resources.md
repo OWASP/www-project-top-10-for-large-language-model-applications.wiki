@@ -110,3 +110,9 @@ Links to articles, papers, books, etc. that contain useful educational materials
 * [Damn Vulnerable LLM Project](https://github.com/harishsg993010/DamnVulnerableLLMProject)
 * [LLM Vulnerable Recruitment App](https://github.com/WithSecureLabs/llm-vulnerable-recruitment-app)
 * [Damn Vulnerable LLM Agent](https://github.com/WithSecureLabs/damn-vulnerable-llm-agent)
+
+## Open Source Tools
+
+| Name | Type | Note | Link |
+|-------------|--------|---------|-------------|
+| GuardR(ai)l | AI/ML Threat Modeling Solution | Project GuardRail provides a questionnaire that includes a set of threat modeling questions for AI/ML applications. There are questions specific to generative AI applications. | https://github.com/Comcast/ProjectGuardRail |
