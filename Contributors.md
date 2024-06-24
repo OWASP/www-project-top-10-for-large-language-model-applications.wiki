@@ -166,6 +166,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Brian Hutchins | [Nightfall AI](https://www.firewallforai.com) | [LinkedIn](https://www.linkedin.com/in/bchutchins/)|
 | Edna Sawe | |  [GitHub](https://github.com/ednasawe)|
 |Nuray Baltaci Akhuseyinoglu | [Comcast](https://corporate.comcast.com/)|  [LinkedIn](www.linkedin.com/in/nuray-baltaci-akhuseyinoglu)|
+|Ivan Djordjevic | [Salesforce](https://www.salesforce.com/) | [LinkedIn](https://www.linkedin.com/in/ivandjordjevic/)|
 
 # Supporting Organizations
 
