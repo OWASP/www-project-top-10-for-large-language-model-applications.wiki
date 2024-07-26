@@ -169,6 +169,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Ivan Djordjevic | [Salesforce](https://www.salesforce.com/) | [LinkedIn](https://www.linkedin.com/in/ivandjordjevic/)|
 |Besnik LIMAJ | [LOGIC PLUS](https://www.logicplus.org/) | [LinkedIn](https://www.linkedin.com/in/besniklimaj/)|
 | Mamta Upadhyay |  | [LinkedIn](https://www.linkedin.com/in/mamtaupadhyay/)
+|Anjanava Biswas| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/anjanavabiswas/) |
 
 # Supporting Organizations
 
