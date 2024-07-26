@@ -170,7 +170,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Besnik LIMAJ | [LOGIC PLUS](https://www.logicplus.org/) | [LinkedIn](https://www.linkedin.com/in/besniklimaj/)|
 | Mamta Upadhyay |  | [LinkedIn](https://www.linkedin.com/in/mamtaupadhyay/)
 |Anjanava Biswas| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/anjanavabiswas/) |
-
+|Anugrah SR| [CyberSensAI](https://cybersensai.substack.com) | [LinkedIn](https://www.linkedin.com/in/anugrah-sr/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
