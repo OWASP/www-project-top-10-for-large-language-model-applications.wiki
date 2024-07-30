@@ -1,5 +1,5 @@
 Links to current available vulnerable LLM applications that contain useful educational materials and training exercises relevant to the project.
-Special thanks 🙏🏾 to **@Anugraph SR** 🐦‍🔥 for helping curate this list ! 🏆Team tested & recommended
+Special thanks 🙏🏾 to **@Anugrah SR** 🐦‍🔥 for helping curate this list ! 🏆Team tested & recommended
 
 Please add to this list! (in no particular order)
 
