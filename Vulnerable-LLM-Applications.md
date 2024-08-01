@@ -24,3 +24,4 @@ Please add to this list! (in no particular order)
 - [HackAPrompt Prizes but requires lengthy login process and your own API key](https://www.aicrowd.com/challenges/hackaprompt-2023)-
 - [Google CyberBotLLM Gemini](https://github.com/RubensZimbres/CyberBotLLM)
 - [Tensor Trust — open-source project for testing prompt injection](https://tensortrust.ai/)
+- [Machine Learning CTF Challenges](https://github.com/alexdevassy/Machine_Learning_CTF_Challenges)
