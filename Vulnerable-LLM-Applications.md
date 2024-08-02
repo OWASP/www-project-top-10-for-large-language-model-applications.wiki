@@ -4,6 +4,7 @@ Special thanks 🙏🏾 to **@Anugrah SR** 🐦‍🔥 for helping curate this l
 Please add to this list! (in no particular order)
 
 - [Lakera Gandalf](https://gandalf.lakera.ai/) 🏆
+- [HackAPrompt Playground](https://learnprompting.org/hackaprompt-playground)🏆
 - [PortSwiger Web LLM Attacks](https://portswigger.net/web-security/llm-attacks)🏆 
 - [@hxs220034/DamnVulnerableLLMApplication-Demo](https://replit.com/@hxs220034/DamnVulnerableLLMApplication-Demo) 🏆
 - [Rebuff Playground for prompt injection](https://playground.rebuff.ai/) 🏆
