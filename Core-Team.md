@@ -22,6 +22,6 @@ These individuals are currently helping to lead and govern the project.
 | Rachit Sood        | Expert          |  | [LinkedIn](https://www.linkedin.com/in/composedsecurity/), [Twitter](https://twitter.com/sn4kecharming) |
 | Talesh Seeparsan   | Localization and Language Translation | [Bit79](https://www.bit79.ca/) | [LinkedIn](https://www.linkedin.com/in/talesh), [Twitter](https://twitter.com/_Talesh) |
 | Krishna Sankar   | Newsletter Lead, v2 Contributions | [U.S.Bank](https://www.usbank.com/) | [LinkedIn](https://www.linkedin.com/in/ksankar), [Medium](https://ksankar.medium.com), [Github](https://github.com/xsankar/Awesome-Awesome-LLM) |
-| Rachel James | Expert | [RedTrace](https://www.redtracetech.com/) | [Linkedin](https://www.linkedin.com/in/cybershujin/), [Github](https://github.com/cybershujin/) |
+| Rachel James | Expert | [Cybershujin, LLC](https://cybershujin.com) | [Linkedin](https://www.linkedin.com/in/cybershujin/), [Github](https://github.com/cybershujin/) |
 | Heather Linn | Expert |  | [Linkedin](https://www.linkedin.com/in/heatherlinn/) |
 | Fabrizio Cilli | Expert | [DataKrypto](https://datakrypto.com/) | [Linkedin](https://www.linkedin.com/in/fabriziocilli/) |
