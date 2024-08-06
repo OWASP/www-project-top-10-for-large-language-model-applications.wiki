@@ -172,7 +172,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Anjanava Biswas| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/anjanavabiswas/) |
 |Wrick Talukdar| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/wrick-talukdar/) |
 |Anugrah SR| [CyberSensAI](https://cybersensai.substack.com) | [LinkedIn](https://www.linkedin.com/in/anugrah-sr/) |
-|Kirtan Patel|[Adobe][https://www.adobe.com] | [LinkedIn](https://www.linkedin.com/in/kirtan-unbeatencoder/)|
+|Kirtan Patel|[Adobe](https://www.adobe.com) | [LinkedIn](https://www.linkedin.com/in/kirtan-unbeatencoder/)|
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
