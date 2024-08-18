@@ -4,7 +4,7 @@
 
 Time zone: America/Vancouver (Pacific)
 <br>
-Time: 08:00am
+Time: 09:00am
 <br>
 Video call link: https://f5networks.zoom.us/j/92613393395?pwd=dHNrMGNhbU92dHdlK0ZLL05DbkhIQT09
 <br>
