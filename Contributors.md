@@ -202,6 +202,7 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Palosade](https://palosade.com)
 *  [Prompt Security](https://prompt.security)
 *  [NuBinary](https://nubinary.com/)
+*  [Balbix](https://balbix.com/)
 *  [SAFE Security](https://safe.security/)
 *  [BeDisruptive](https://www.bedisruptive.com/)
 *  [Preamble](https://www.preamble.com)
