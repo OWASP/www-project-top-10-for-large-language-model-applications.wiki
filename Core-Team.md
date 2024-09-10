@@ -25,3 +25,4 @@ These individuals are currently helping to lead and govern the project.
 | Rachel James | Expert | [Cybershujin, LLC](https://cybershujin.com) | [Linkedin](https://www.linkedin.com/in/cybershujin/), [Github](https://github.com/cybershujin/) |
 | Heather Linn | Expert |  | [Linkedin](https://www.linkedin.com/in/heatherlinn/) |
 | Fabrizio Cilli | Expert | [DataKrypto](https://datakrypto.com/) | [Linkedin](https://www.linkedin.com/in/fabriziocilli/) |
+| Vaibhav Malik | Expert | [Cloudflare](https://cloudflare.com/) | [Linkedin](https://www.linkedin.com/in/vaibhavmalik1/) |
