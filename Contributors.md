@@ -175,7 +175,6 @@ If you'd like to show your support and affiliation for this project, please add 
 |Kirtan Patel|[Adobe](https://www.adobe.com) | [LinkedIn](https://www.linkedin.com/in/kirtan-unbeatencoder/)|
 | Daniel Carlier | | [LinkedIn](https://www.linkedin.com/in/daniel-carlier/), [GitHub](https://github.com/Krlier) ,[Medium](https://medium.com/@daniel.carlier) |
 | Xiaobo Zhang | | [LinkedIn](https://www.linkedin.com/in/xiaobo-zhang-8b94984/)|
-
 | Sivesha Bissesar | | [LinkedIn](https://www.linkedin.com/in/sivesha-bissesar-21b433189)|
 
 # Supporting Organizations
