@@ -4,7 +4,7 @@ As of 09-27-2024, our project for the v2 (2024) list is slightly behind track. T
 
 - Vulnerability entry leads = Principles assigned within the core team of the project assigned to ["LLM** Vulnerability Entries"](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/2_0_vulns) as per the current 2024 top 10 for LLM applications list, derived from current progress and the 2023 version
   - Submit entry enhancements, updates from the community and `LLMXX`-Slack channels/individual research/industry trends and examples as well as linguistic knowledge on expand of the vulnerability from the 2023 list
-  - Vulnerability entries should be updated due to the nonsensical manner of some of the current entry namings, they should align to [what defines a vulnerability](https://csrc.nist.gov/glossary/term/vulnerability) and therefore not include naming conventions such as "insecure" etc.
+  - Vulnerability entries should be updated due to the nonsensical manner of some of the current entry namings, they should align to [what defines a vulnerability](https://csrc.nist.gov/glossary/term/vulnerability) and therefore not include naming conventions such as "*insecure*" etc.
 
 | Vulnerability Entry (2024 List) | Vulnerability Entry Lead |
 | --- | --- |
