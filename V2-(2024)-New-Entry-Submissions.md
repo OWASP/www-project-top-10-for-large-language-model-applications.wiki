@@ -4,8 +4,29 @@ As of 09-27-2024, our project for the v2 (2024) list is slightly behind track. T
 
 - Vulnerability entry leads = Principles assigned within the core team of the project assigned to ["LLM** Vulnerability Entries"](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/2_0_vulns) as per the current 2024 top 10 for LLM applications list, derived from current progress and the 2023 version
   - Submit entry enhancements, updates from the community and `LLMXX`-Slack channels/individual research/industry trends and examples as well as linguistic knowledge on expand of the vulnerability from the 2023 list
+
+| Vulnerability Entry (2024 List) | Vulnerability Entry Lead |
+| --- | --- |
+| [Prompt Injection](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM01_PromptInjection.md) | Rachel James |
+| [Insecure Output Handling](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM02_InsecureOutputHandling.md) | Ken Huang |
+| [Supply Chain Vulnerabilities](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM05_SupplyChainVulnerabilities.md) | Aruneesh Salhotra |
+| [Sensitive Information Disclosure](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM06_SensitiveInformationDisclosure.md) | Ads Dawson |
+| [Excessive Agency](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM08_ExcessiveAgency.md) | Andrew Smith |
+| [Data and Model Poisoning](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM03_DataModelPoisoning.md) | Ads Dawson |
+| [Insecure Plugin Design](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM07_InsecurePluginDesign.md) | DEPRECATE (John S) |
+| [Unbounced Consumption](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM04_UnboundedConsumption.md) | Ads Dawson |
+| [Overreliance](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/LLM09_Overreliance.md) | Steve Wilson |
+| TBC | TBC |
+
 - Emerging candidates leads = Principles assigned within the core team of the project to ["Emerging Candidates"](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/tree/main/2_0_vulns/emerging_candidates) eligible for promotion to the 2024 top 10 for LLM applications list
   - Submit entries, following feedback and collaboration from the community as per the [#team-llm-v2-brainstorm](https://owasp.slack.com/archives/C06J29KUV7E) Slack channel
+
+| Vulnerability Entry (2024 List) | Vulnerability Entry Lead |
+| --- | --- |
+| [RAG](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/emerging_candidates/RetrievalAugmentedGeneration.md) | Krishna Sanka |
+| [Backdoor Attacks](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/emerging_candidates/BackdoorAttacks.md) | Ads Dawson |
+| [System Prompt Leakage](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/emerging_candidates/SystemPromptLeakage.md) | Aditya Rana  |
+| [Insecure Design](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/blob/main/2_0_vulns/emerging_candidates/InsecureDesign.md) | John S |
 
 **Due date - Friday October 4 2024, 17:00pm ET.**
 
