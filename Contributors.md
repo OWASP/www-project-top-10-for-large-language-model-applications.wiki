@@ -178,6 +178,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Xiaobo Zhang | | [LinkedIn](https://www.linkedin.com/in/xiaobo-zhang-8b94984/)|
 | Sivesha Bissesar | | [LinkedIn](https://www.linkedin.com/in/sivesha-bissesar-21b433189)|
 | Sheisy Liu | | [LinkedIn](https://www.linkedin.com/in/yingtong-liu-9ba23396/), [Personal](https://yingtong-liu.github.io/)|
+| Jeffrey LEE | | [LinkedIn](https://www.linkedin.com/in/chun-on-jeffrey-lee-96023578/), [GitHub](https://github.com/jeffreyleeon), [Medium](https://medium.com/@jeffreyleeon)|
 
 # Supporting Organizations
 
