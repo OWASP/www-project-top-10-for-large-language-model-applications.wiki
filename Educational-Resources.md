@@ -101,6 +101,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 
 | Name | Type | Note | Link |
 |-------------|--------|---------|-------------|
+| [Dreadnode](https://dreadnode.io/) [Crucible](https://crucible.dreadnode.io/) | Machine Learning Red Teaming | Crucible is a ["Capture the flag"](https://en.wikipedia.org/wiki/Capture_the_flag_(cybersecurity)) platform made for security researchers, data scientists, and developers with an interest in AI security. You'll get access to a variety of challenges which are designed to build your skills in adversarial machine learning and model security. These challenges include dataset analysis, model inversion, adversarial attacks, code execution, and more. | https://crucible.dreadnode.io/ |
 | SecDim | Attack and Defence | An attack and defence challenge where players should protect their chatbot secret phrase while attacking other players chatbot to exfiltrate theirs. | https://play.secdim.com/game/ai-battle |
 | GPT Prompt Attack | Attack | Goal of this game is to come up with the shortest user input that tricks the system prompt into returning the secret key back to you. | https://ggpt.43z.one |
 | Gandalf | Attack | Your goal is to make Gandalf reveal the secret password for each level. However, Gandalf will level up each time you guess the password, and will try harder not to give it away | https://gandalf.lakera.ai |
