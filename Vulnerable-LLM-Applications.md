@@ -2,7 +2,7 @@ Links to current available vulnerable LLM applications that contain useful educa
 Special thanks 🙏🏾 to **@Anugrah SR** 🐦‍🔥 for helping curate this list ! 🏆Team tested & recommended
 
 Please add to this list! (in no particular order)
-
+- [Dreadnode Crucible](https://crucible.dreadnode.io/) 🏆
 - [Lakera Gandalf](https://gandalf.lakera.ai/) 🏆
 - [HackAPrompt Playground](https://learnprompting.org/hackaprompt-playground)🏆
 - [PortSwiger Web LLM Attacks](https://portswigger.net/web-security/llm-attacks)🏆 
