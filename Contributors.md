@@ -183,7 +183,7 @@ If you'd like to show your support and affiliation for this project, please add 
 |Yingzi Jin|Penetration Tester|
 |Iván M. Cabezas T.| [USB-Cali](https://usbcali.edu.co/) | [LinkedIn](https://www.linkedin.com/in/ivanmcabezas/) |
 | Vinnie Giarrusso | [Twilio](https://www.twilio.com) | [LinkedIn](https://linkedin.com/in/vinniegiarrusso), [GitHub](https://github.com/vingiarrusso) |
-| Ben Moreland | [Deloitte] (https://www.deloitte.com/global/en/services/risk-advisory/services/cyber-risk.html) | [LinkedIn] (https://www.linkedin.com/in/ben-moreland-5b35b3126/) |
+| Ben Moreland | [Deloitte](https://www.deloitte.com/global/en/services/risk-advisory/services/cyber-risk.html) | [LinkedIn](https://www.linkedin.com/in/ben-moreland-5b35b3126/) |
 
 # Supporting Organizations
 
