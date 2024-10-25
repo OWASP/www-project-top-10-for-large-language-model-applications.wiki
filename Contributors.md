@@ -182,6 +182,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Arun Raghuramu | | [LinkedIn](https://www.linkedin.com/in/arun-raghuramu-0051a311/)|
 |Yingzi Jin|Penetration Tester|
 |Iván M. Cabezas T.| [USB-Cali](https://usbcali.edu.co/) | [LinkedIn](https://www.linkedin.com/in/ivanmcabezas/) |
+| Vinnie Giarrusso | [Twilio](https://www.twilio.com) | [LinkedIn](https://linkedin.com/in/vinniegiarrusso), [GitHub](https://github.com/vingiarrusso) |
 
 # Supporting Organizations
 
