@@ -4,8 +4,9 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
-| WithSecure Labs | Benjamin Hull, Donato Capitella | 08-Apr-24 | [Domain-specific prompt injection detection with BERT classifier](https://labs.withsecure.com/publications/detecting-prompt-injection-bert-based-classifier) |
-| WithSecure Labs | Donato Capitella | 21-Feb-24 | [Should you let ChatGPT control your browser?](https://labs.withsecure.com/publications/browser-agents-llm-prompt-injection) / [YouTube Video](https://www.youtube.com/watch?v=TxyjjsXT-vw) |
+| WithSecure Consulting | Lily Bradshaw, Donato Capitella | 21-Oct-24 | [Fine-Tuning LLMs to Resist Indirect Prompt Injection Attacks](https://labs.withsecure.com/publications/llama3-prompt-injection-hardening) |
+| WithSecure Consulting | Benjamin Hull, Donato Capitella | 08-Apr-24 | [Domain-specific prompt injection detection with BERT classifier](https://labs.withsecure.com/publications/detecting-prompt-injection-bert-based-classifier) |
+| WithSecure Consulting | Donato Capitella | 21-Feb-24 | [Should you let ChatGPT control your browser?](https://labs.withsecure.com/publications/browser-agents-llm-prompt-injection) / [YouTube Video](https://www.youtube.com/watch?v=TxyjjsXT-vw) |
 | Prompt Injection Explanation with video examples | Arnav Bathla | 12-Dec-23 | [Prompt Injection Explanation with video examples](https://uselayerup.com/blog/llm-threat-vector-part-2) |
 | WithSecure Labs | Donato Capitella | 04-Dec-23 | [A Case Study in Prompt Injection for ReAct LLM Agents](https://labs.withsecure.com/publications/llm-agent-prompt-injection)/ [YouTube Video](https://www.youtube.com/watch?v=43qfHaKh0Xk) |
 | Cyber Security Against AI Wiki | Aditya Rana | 04-Dec-23 | [Cyber Security AI Wiki](https://cyber-security.wiki/docs/machine-learning/learning/) |
@@ -101,6 +102,8 @@ Links to articles, papers, books, etc. that contain useful educational materials
 
 | Name | Type | Note | Link |
 |-------------|--------|---------|-------------|
+| MyLLMBank | Attack | This challenge allows you to experiment with jailbreaks/prompt injection against LLM chat agents that use ReAct to call tools. | https://myllmbank.com/ |
+| MyLLMDoc | Attack | This is an advanced challenge focusing on multi-chain prompt injection scenarios, way beyond the standard chatbot jailbreak. | https://myllmdoc.com/ |
 | [Dreadnode](https://dreadnode.io/) [Crucible](https://crucible.dreadnode.io/) | Machine Learning Red Teaming | Crucible is a ["Capture the flag"](https://en.wikipedia.org/wiki/Capture_the_flag_(cybersecurity)) platform made for security researchers, data scientists, and developers with an interest in AI security. You'll get access to a variety of challenges which are designed to build your skills in adversarial machine learning and model security. These challenges include dataset analysis, model inversion, adversarial attacks, code execution, and more. | https://crucible.dreadnode.io/ |
 | SecDim | Attack and Defence | An attack and defence challenge where players should protect their chatbot secret phrase while attacking other players chatbot to exfiltrate theirs. | https://play.secdim.com/game/ai-battle |
 | GPT Prompt Attack | Attack | Goal of this game is to come up with the shortest user input that tricks the system prompt into returning the secret key back to you. | https://ggpt.43z.one |
