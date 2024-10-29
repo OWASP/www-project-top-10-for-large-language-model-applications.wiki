@@ -48,9 +48,9 @@ The **Data Gathering Methodology, Mapping, Risk, and Exploit** initiative is des
 
 The initiative will maintain several datasets, including:
 
-- **Vulnerability Dataset:** Real-world vulnerabilities affecting LLM applications.
-- **Exploit Dataset:** Documented exploits and attack techniques targeting LLMs.
-- **Risk Assessment Dataset:** Mapped risk assessments for various LLM deployments.
+- [**Vulnerability Dataset:**](https://github.com/emmanuelgjr/2025llmtop10datasets) Real-world vulnerabilities affecting LLM applications.
+- [**Exploit Dataset:**](https://github.com/emmanuelgjr/2025llmtop10datasets) Documented exploits and attack techniques targeting LLMs.
+- [**Risk Assessment Dataset:**](https://github.com/emmanuelgjr/2025llmtop10datasets) Mapped risk assessments for various LLM deployments.
 
 ## Mapping to Cybersecurity Frameworks
 
