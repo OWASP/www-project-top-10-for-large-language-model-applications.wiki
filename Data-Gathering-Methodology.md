@@ -56,44 +56,105 @@ The initiative will maintain several datasets, including:
 
 Collected data is mapped to widely recognized security frameworks, including:
 
-1. **NIST Cybersecurity Framework CFS 2.0**
-   - Provides guidelines for managing cybersecurity risk.
-2. **ISO/IEC Standards**
-   - ISO/IEC 27001 (Information Security Management)
-   - ISO/IEC 20547-4:2020 (Big Data Reference Architecture Security and Privacy)
-3. **MITRE ATT&CK**
-   - Knowledge base for understanding and defending against cyber attacks.
-4. **CIS Controls**
-   - Practical, actionable controls for strengthening cybersecurity defenses.
-5. **CVEs and CWEs**
-   - Standard for identifying and cataloging vulnerabilities.
-6. **FAIR**
-   - Risk quantification and management framework for cybersecurity.
-7. **STRIDE**
-   - Threat modeling methodology used in early software development.
-8. **ENISA**
-   - EU's agency for network and information security, focusing on compliance and best practices.
-9. **ASVS**
-   - Application Security Verification Standard, important for web application security.
-10. **SAMM**
-    - Software Assurance Maturity Model, helps in integrating security into software development.
-11. **MITRE ATLAS**
-    - Focuses on adversarial behaviors in threat modeling and analysis.
-12. **BSIMM**
-    - Tool for measuring and improving software security initiatives.
-13. **OPENCRE**
-    - Facilitates understanding and implementing cybersecurity controls across standards.
-14. **CycloneDX Machine Learning SBOM**
-    - Provides advanced supply chain capabilities for cyber risk reduction.
+### 1. Foundational Cybersecurity Standards
+1. [**NIST Cybersecurity Framework CFS2.0**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/NISTCSF2.md)
+   - Provides comprehensive guidelines for managing cybersecurity risk.
+   - Recognized globally as a foundational cybersecurity framework.
+
+### 2. ISO/IEC Standards
+2. [**ISO/IEC 27001**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO27001.md) (Information Security Management)
+   - Establishes security controls and ensures global business compliance.
+3. [**ISO/IEC 20547-4:2020**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO20547.md) (Big Data Security and Privacy)
+   - Focuses on securing big data environments.
+4. [**ISO/IEC 5338**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO5338.md)
+   - A newer standard for AI and ML security.
+   - Crucial for compliance and information security.
+5. [**ISO/IEC 38507**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO38507.md)
+   - Governs digital governance of AI.
+   - Provides guidelines on the governance of artificial intelligence in organizations.
+6. [**ISO/IEC 23894**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO23894.md)
+   - Focuses on privacy in AI systems.
+   - Provides requirements for privacy in AI, addressing risks and compliance with data protection laws.
+7. [**ISO/IEC 24028**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO24028.md)
+   - Covers bias in AI systems.
+   - Guidelines to identify, manage, and mitigate biases in artificial intelligence systems.
+8. [**ISO/IEC 23053**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO23053.md)
+   - AI framework for transparency and explainability.
+   - Ensures AI systems' outputs are understandable and transparent.
+9. [**ISO/IEC 22989**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO22989.md)
+   - Standard on AI trustworthiness.
+   - Focuses on building trust in AI through reliability, accuracy, and ethical principles.
+
+### 3. Risk and Threat Modeling
+10. [**MITRE ATT&CK**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/MITREATTCK.md)
+    - A knowledge base for understanding and defending against cyberattacks.
+    - Valuable for threat modelling and analyzing adversarial tactics and techniques.
+11. [**STRIDE**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/STRIDE.md)
+    - A threat modelling methodology to identify potential security threats.
+    - Commonly used in early software development stages for proactive security.
+12. [**FAIR (Factor Analysis of Information Risk)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/FAIR.md)
+    - Focuses on quantifying and managing cybersecurity risk.
+    - Helps organizations evaluate cyber risks in financial terms.
+
+### 4. Application and Data Security
+13. [**CIS Controls**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/CISControls.md)
+    - Developed by the Center for Internet Security, offering practical, actionable security controls.
+    - Highly regarded for its effectiveness in strengthening defences.
+14. [**ASVS (Application Security Verification Standard)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ASVS.md)
+    - Framework for testing and assessing web application security controls.
+    - Widely used for securing web applications.
+15. [**SOC 2**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/SOC2.md) (Service Organization Control 2)
+    - Primarily for SaaS and service providers, relevant for secure handling of customer data.
+    - Complements application security, especially in LLM contexts.
+16. [**PCI DSS**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/PCIDSS.md)
+    - Ensures data security for applications dealing with payment information.
+    - Crucial for compliance in payment and financial services.
+
+### 5. OT-Specific Frameworks (if applicable)
+17. [**ISA/IEC 62443**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISA62443.md)
+    - Designed specifically for OT environments, focusing on ICS security.
+    - Widely adopted in OT for its standardized approach to securing industrial systems.
+
+### 6. Software Development and Maturity Models
+18. [**SAMM (Software Assurance Maturity Model)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/SAMM.md)
+    - Supports integrating security into software development.
+    - Helps organizations benchmark and improve their software security practices.
+19. [**BSIMM (Building Security In Maturity Model)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/BSIMM.md)
+    - Measures and enhances software security initiatives.
+    - Ideal for tracking and improving organizational software security practices.
+20. [**OPENCRE**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/OPENCRE.md)
+    - Facilitates alignment of cybersecurity controls across various standards.
+    - Acts as a cross-framework bridge, enhancing interoperability.
+
+### 7. Specialized and Emerging Standards
+21. [**MITRE ATLAS**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/MITREATLAS.md)
+    - Focused on adversarial behaviour modelling for threat analysis.
+    - Specific and detailed, but not all-encompassing for cybersecurity management.
+22. [**ENISA**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ENISA.md)
+    - The European Union Agency for Network and Information Security, providing guidance on cybersecurity best practices.
+    - Especially relevant for European compliance.
+23. [**CycloneDX Machine Learning SBOM**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/CycloneDXMLSBOM.md)
+    - Provides a standard for advanced supply chain security capabilities.
+    - Enables detailed tracking of software, hardware, and services in the software supply chain.
+24. [**COBIT (Control Objectives for Information and Related Technologies)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/COBIT.md)
+    - A governance framework aligning IT operations with enterprise objectives.
+    - Useful for integrating governance into LLM applications.
+25. [**TOGAF (The Open Group Architecture Framework)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/TOGAF.md)
+    - Enterprise architecture framework with security applications.
+    - Valuable for complex systems and secure architecture mapping.
+26. [**NIST AI RMF 1.0/AI 100-1**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/NISTAIRMF.md) (AI Risk Management Framework)
+    - Provides guidelines for managing risks related to AI systems.
+    - Emphasizes reliability, robustness, and trustworthiness of AI implementations.
 
 This mapping ensures compatibility and compliance, facilitating broader adoption across organizations.
 
 ## LLM Data Security Best Practices
 
-This initiative has produced a **white paper** detailing best practices for securing data in LLM-based systems, focusing on:
+This initiative is producing a **white paper** detailing best practices for securing data in LLM-based systems, focusing on:
 
-- Data Architecture
+- Risk types
 - Risk mitigation strategies
+- Best Practices
 - Secure LLM deployment architectures
 - Governance models for AI security
 
@@ -101,8 +162,8 @@ Given the rapid evolution of this technology, always monitor new TTPs, framework
 
 ## Additional Resources
 
-- **Data Validation Python Code Repository:**
-- **White Paper:** "LLM Data Security Best Practices"
+- **Data Validation:** [Python Code Repository](https://github.com/emmanuelgjr/2025llmtop10datavalidation/blob/main/phytoncode.md)
+- **White Paper:** "LLM Data Security Best Practices (in progress)
 
 ---
 
