@@ -185,6 +185,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Vinnie Giarrusso | [Twilio](https://www.twilio.com) | [LinkedIn](https://linkedin.com/in/vinniegiarrusso), [GitHub](https://github.com/vingiarrusso) |
 | Ben Moreland | [Deloitte](https://www.deloitte.com/global/en/services/risk-advisory/services/cyber-risk.html) | [LinkedIn](https://www.linkedin.com/in/ben-moreland-5b35b3126/) |
 | S M Zia Ur Rashid | [Paycom](https://www.paycom.com/) | [LinkedIn](https://www.linkedin.com/in/ziaurrashid), [GitHub](https://github.com/smziaurrashid), [Personal](https://ziaurrashid.com)|
+| Manuel Villanueva | | [LinkedIn](https://www.linkedin.com/in/manuelvillanuev/), [GitHub](https://github.com/Maalvi14) |
 
 # Supporting Organizations
 
