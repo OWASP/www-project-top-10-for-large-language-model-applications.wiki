@@ -1,4 +1,6 @@
-# OWASP Top 10 for LLM Applications Working Group Charter
+# OWASP Top 10 for LLM Applications Working Group Charter v1.0
+(** This version of the charter is undergoing revisions
+ to reflect the projects expanded focus. v2.0 by the end of Nov'24 )
 
 ## I. History
 Founded in May 2023, the OWASP Top 10 for LLM Applications Working Group set out to create a definitive guide on vulnerabilities, mitigations, and best practices for LLM applications. Released in August 2023, the guide received widespread acclaim, marking the beginning of a dynamic and expanding initiative. With over 1,000 members, the group has updated the core document, translated it into multiple languages, and developed additional resources like "The LLM AI Cybersecurity & Governance Checklist." Engagement with standards bodies such as NIST and MITRE has further established the group's role in shaping cybersecurity practices.
