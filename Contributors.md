@@ -186,6 +186,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ben Moreland | [Deloitte](https://www.deloitte.com/global/en/services/risk-advisory/services/cyber-risk.html) | [LinkedIn](https://www.linkedin.com/in/ben-moreland-5b35b3126/) |
 | S M Zia Ur Rashid | [Paycom](https://www.paycom.com/) | [LinkedIn](https://www.linkedin.com/in/ziaurrashid), [GitHub](https://github.com/smziaurrashid), [Personal](https://ziaurrashid.com)|
 | Manuel Villanueva | | [LinkedIn](https://www.linkedin.com/in/manuelvillanuev/), [GitHub](https://github.com/Maalvi14) |
+| Rajaram Srinivasan | | [LinkedIn](https://linkedin.com/in/rajaramsrinivasan/), [GitHub](https://github.com/rajaramsrinivas) |
+| Vignesh Subbiah | | [LinkedIn](https://www.linkedin.com/in/vigneshsubbiah16/), [GitHub](https://github.com/vigneshsubbiah16) |
 
 # Supporting Organizations
 
@@ -233,3 +235,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Praetorian](https://www.praetorian.com/)
 *  [Cobalt](https://www.cobalt.io/)
 *  [Nightfall AI](https://www.firewallforai.com/)
+*  [Unbound Security](https://unboundsecurity.ai/)
