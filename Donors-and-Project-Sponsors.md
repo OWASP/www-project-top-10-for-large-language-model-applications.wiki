@@ -1,14 +1,13 @@
 # Becoming a Donor/Sponsor
-We are working to outline the details of the Generative AI/LLM Top 10 Donor and Sponsor programs designed to ensure the OWASP LLM Top 10 project project has the resources necessary to empower our large collaborative community to continue to research and provide the latest insights and guidance for securing Generative AI/LLM applications, in an open and transparent way to benefit the industry. 
+We want to thank our donor sponsors that are investing in the project to help ensure the OWASP LLM Top 10 project project has the resources necessary to empower our large collaborative community to continue to research and provide the latest insights and guidance for securing Generative AI/LLM applications, in an open and transparent way to benefit the industry. 
 
-We will be looking for direct and in-kind investment to support operations, infrastructure and outreach in exchange for heightened recognition. We are committed to OWASP and the LLM Top-10 project maintaining its industry neutrality the program is being developed with this in mind to ensure we continue our open commitment to the industry . 
+This adds to our large group of Supporting organizations that lend resources, personnel and time to the support the work of the project.
 
-More details will be forthcoming.
+Sponsor dollars go directly to support operations, infrastructure and outreach in exchange for heightened recognition. We are committed to OWASP and the LLM Top-10 project maintaining its industry neutrality the program is being developed with this in mind to ensure we continue our open commitment to the industry . 
 
-## Express Interest Now in Donating/Sponsoring
+For detailed information on how to become a sponsor. Visit our sponsorship page: https://genai.owasp.org/sponsorship/
 
-If you are interested in becoming a donor/sponsor please join our slack channel [#team-llm-donor-sponsor-interest](https://owasp.slack.com/archives/C06LJ3WJU6N) and send a note indicating your interest.
+#Inaugural Sponsors:
+![image](https://github.com/user-attachments/assets/a0646dcc-c5cf-4307-bbbd-c42c16c72bc8)
 
-Alternatively, complete the Sponsor Interest [Google form](https://forms.gle/GruPkq81jLEKXHNt6), and a community member will contact you with details and next steps.
-
-To donate to this project right now, click [here](https://owasp.org/donate/?reponame=www-project-top-10-for-large-language-model-applications&title=OWASP+Top+10+for+Large+Language+Model+Applications). 
+See the [full list](https://genai.owasp.org/supporters/) of sponsors and supporters.
