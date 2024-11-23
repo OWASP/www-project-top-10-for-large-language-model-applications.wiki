@@ -7,7 +7,7 @@ Sponsor dollars go directly to support operations, infrastructure and outreach i
 
 For detailed information on how to become a sponsor. Visit our sponsorship page: https://genai.owasp.org/sponsorship/
 
-#Inaugural Sponsors:
+# Inaugural Sponsors:
 ![image](https://github.com/user-attachments/assets/a0646dcc-c5cf-4307-bbbd-c42c16c72bc8)
 
 See the [full list](https://genai.owasp.org/supporters/) of sponsors and supporters.
