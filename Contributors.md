@@ -188,6 +188,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Manuel Villanueva | | [LinkedIn](https://www.linkedin.com/in/manuelvillanuev/), [GitHub](https://github.com/Maalvi14) |
 | Rajaram Srinivasan | [Unbound Security](https://www.unboundsecurity.ai) | [LinkedIn](https://linkedin.com/in/rajaramsrinivasan/), [GitHub](https://github.com/rajaramsrinivas) |
 | Vignesh Subbiah | [Unbound Security](https://www.unboundsecurity.ai) | [LinkedIn](https://www.linkedin.com/in/vigneshsubbiah16/), [GitHub](https://github.com/vigneshsubbiah16) |
+| John Kemp | Independent Security Architect | [LinkedIn](https://www.linkedin.com/in/johnk-am9obmsk), [GitHub](https://github.com/frumioj) |
 
 # Supporting Organizations
 
