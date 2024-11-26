@@ -18,7 +18,7 @@ The OWASP Top 10 for LLM Applications is an 🏋️‍♀️ open source effort 
 * 💡Support for your ideas
 
 ### Where we could use your 💁🏿 help 
-* 📖 Translation 
+* 📖 [Translations](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/Translations) 
 * 🖻 Publishing 
 * 📈 Data Gathering 
 * ⛯ [OWASP Top 10 for LLM Applications Cybersecurity and Governance Checklist](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/wiki/OWASP-Top-10-for-LLM-Applications-Cybersecurity-and-Governance-Checklist)
