@@ -18,9 +18,9 @@ Actual details on how to kick off a translation are documented below.
 
 For each language a few team members will be needed
 
-1. Translators familiar with the Markdown format and working on Github (the more the better)
+1. Translators familiar with the [Markdown format](https://www.markdownguide.org/basic-syntax/) and working on Github (the more the better)
 2. Reviewers that will review the translations for errors independently once translation of a Markdown file is complete
-3. (Optional) A per language translator lead that helps coordinate that specific language
+3. (Optional) A per language translator lead that helps coordinate translators for that specific language
 4. Localization lead to coordinate final steps
 
 ## Step by step translation process
@@ -31,9 +31,9 @@ For each language a few team members will be needed
 - The best strategy would be to join the channel, introduce yourself and check in with the translation lead as to which part of the OWASP Top Ten for LLMs that you can help contribute with next. 
 #### 2. Starting a new translation
 If there is no ongoing translation for you preferred language, then it's a simple process for getting started on. The localizations team and lead will help every step of the way. Here are your next steps.
- 1. Join the OWASP Slack server
- 2. Once on the server join the team-llm-translations channel
- 3. Post a comment tagging @talesh who is the localizations lead mentioning that you'd like to get a new translation for the OWASP Top Ten. 
- 4. Talesh will create a new channel for that translation, the branch on main and the appropriate folder for you. 
+ 1. Join the [OWASP Slack server](https://join.slack.com/t/owasp/shared_invite/zt-2v7suz6yb-2o5R7kje7CxQhmI4DxbscA)
+ 2. Once on the server join the [#team-llm-translations](https://owasp.slack.com/archives/C063W2E791U) channel
+ 3. Post a comment tagging [Talesh](https://owasp.slack.com/team/U0596Q8LQ5S) who is the localizations lead mentioning that you'd like to get a new translation for the OWASP Top Ten. 
+ 4. [Talesh](https://owasp.slack.com/team/U0596Q8LQ5S) will create a new channel for that translation, the branch on main and the appropriate folder for you. 
  5. Next you can get started working on the translation via the markdown files. 
  6. Talesh will work with the community and start sourcing additional translators to help and a team to review the translation while coordinating to ensure that the PDF generator supports the character set of the new translation.
