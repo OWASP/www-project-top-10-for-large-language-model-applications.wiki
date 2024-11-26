@@ -25,11 +25,12 @@ For each language a few team members will be needed
 
 ## Step by step translation process
 
-#### 1. Look up your preferred language in the Translation Progress document. 
+**1. Look up your preferred language in the Translation Progress document. **
 - All languages that are being translated are currently listed on a public spreadsheet. Take a look there, the language you may be thinking about may actually already be in progress and a team has already formed and translating that you can contribute to. More hands make less work so don't be shy to get involved if you see an effort already undergoing.
 - If your preferred language is already being translated, then that language will have a dedicated channel on the OWASP Slack. You will find the channel name on the spreadsheet and the handle of the language lead to message when you join. 
 - The best strategy would be to join the channel, introduce yourself and check in with the translation lead as to which part of the OWASP Top Ten for LLMs that you can help contribute with next. 
-#### 2. Starting a new translation
+
+**2. Starting a new translation**
 If there is no ongoing translation for you preferred language, then it's a simple process for getting started on. The localizations team and lead will help every step of the way. Here are your next steps.
  1. Join the [OWASP Slack server](https://join.slack.com/t/owasp/shared_invite/zt-2v7suz6yb-2o5R7kje7CxQhmI4DxbscA)
  2. Once on the server join the [#team-llm-translations](https://owasp.slack.com/archives/C063W2E791U) channel
