@@ -2,7 +2,7 @@ Welcome to the the OWASP Top Ten for LLM 2025 translation project!
 
 ## The translation workflow
 
-To ensure the quality and delivery of each OWASP Top Ten for LLM translation a process has been distilled to ensure successful and accurate translation of the document. Each translation of the OWASP Top Ten for LLMs will go through a following steps before being published. 
+To ensure the quality and delivery of each OWASP Top Ten for LLM translation a process has been defined to ensure successful and accurate translation of the document. Each translation of the OWASP Top Ten for LLMs will go through a following steps before being published. 
 
 1. A translation branch is made on the main repo
 2. A two letter ISO code for the language is created in the folder `2_0_vulns/translations`
@@ -27,9 +27,9 @@ For each language a few team members will be needed
 
 **1. Look up your preferred language in the Translation Progress document.**
 
-- All languages that are being translated are currently listed on a public spreadsheet. Take a look there, the language you may be thinking about may actually already be in progress and a team has already formed and translating that you can contribute to. More hands make less work so don't be shy to get involved if you see an effort already undergoing.
-- If your preferred language is already being translated, then that language will have a dedicated channel on the OWASP Slack. You will find the channel name on the spreadsheet and the handle of the language lead to message when you join. 
-- The best strategy would be to join the channel, introduce yourself and check in with the translation lead as to which part of the OWASP Top Ten for LLMs that you can help contribute with next. 
+- All languages that are being translated are currently [listed on a public spreadsheet](https://docs.google.com/spreadsheets/d/1qgUbS2lpyRRD36cvsJo0jZtXh3C7iKt2JYiixljiOSY/edit?usp=sharing). Take a look there, the language you may be thinking about may actually already be in progress and a team has already formed and translating that you can contribute to. More hands make less work so don't be shy to get involved if you see an effort already undergoing.
+- If your preferred language is already being translated, then that language will have a dedicated channel on the OWASP Slack. You will find the channel name on the spreadsheet, its link and the handle of the language lead who you can message when you join. 
+- The best strategy would be to join the channel, introduce yourself and check in with the translation lead. They will help letting you know which part of the OWASP Top Ten for LLMs translation you can help contribute with next. 
 
 **2. Starting a new translation**
 
