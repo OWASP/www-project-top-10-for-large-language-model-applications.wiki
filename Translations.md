@@ -1,6 +1,6 @@
 Welcome to the the OWASP Top Ten for LLM 2025 translation project! 
 
-## The entire translation workflow
+## The translation workflow
 
 To ensure the quality and delivery of each OWASP Top Ten for LLM translation a process has been distilled to ensure successful and accurate translation of the document. Each translation of the OWASP Top Ten for LLMs will go through a following steps before being published. 
 
