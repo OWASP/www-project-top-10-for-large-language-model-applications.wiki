@@ -189,6 +189,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Rajaram Srinivasan | [Unbound Security](https://www.unboundsecurity.ai) | [LinkedIn](https://linkedin.com/in/rajaramsrinivasan/), [GitHub](https://github.com/rajaramsrinivas) |
 | Vignesh Subbiah | [Unbound Security](https://www.unboundsecurity.ai) | [LinkedIn](https://www.linkedin.com/in/vigneshsubbiah16/), [GitHub](https://github.com/vigneshsubbiah16) |
 | John Kemp | Independent Security Architect | [LinkedIn](https://www.linkedin.com/in/johnk-am9obmsk), [GitHub](https://github.com/frumioj) |
+| Volkan Kutal | Independent AI Red Teaming Engineer | [LinkedIn](https://www.linkedin.com/in/volkan-kutal/), [GitHub](https://github.com/KutalVolkan) | 
 
 # Supporting Organizations
 
