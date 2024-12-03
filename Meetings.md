@@ -6,7 +6,8 @@ Time zone: America/Vancouver (Pacific)
 <br>
 Time: 09:00am
 <br>
-Video call link: https://f5networks.zoom.us/j/92613393395?pwd=dHNrMGNhbU92dHdlK0ZLL05DbkhIQT09
+[Video Call Link](https://us06web.zoom.us/meeting/tZwuce-gqT4pE93qKm1BhVWZiBvclXqtXCWv/ics?icsToken=98tyKuGgrT0sEtOQsxCORpw-A4_oM_zwtiVej_oOjTToUgJbVDTMP8BUMb5HAczo&meetingMasterEventId=nATKTLe7QEy00rOnu9pcOA
+)
 <br>
 
 Public URL to this calendar 👉 (**Subscribe** to it) [here](https://calendar.google.com/calendar/embed?src=c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com&ctz=America%2FVancouver)
