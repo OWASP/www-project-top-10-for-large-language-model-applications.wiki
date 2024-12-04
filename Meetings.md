@@ -6,8 +6,7 @@ Time zone: America/Vancouver (Pacific)
 <br>
 Time: 09:00am
 <br>
-[Zoom Video Call Link](All, Reminder New Meeting Link for Today's Bi-Weekly Meeting:
-https://us06web.zoom.us/j/88366875399?pwd=6M4t9dLqupKUPfg3CffeNwkiYahtMh.1
+[Zoom Video Call Link](All, Reminder New Meeting Link for Today's Bi-Weekly Meeting:https://us06web.zoom.us/j/88366875399?pwd=6M4t9dLqupKUPfg3CffeNwkiYahtMh.1
 )
 <br>
 
