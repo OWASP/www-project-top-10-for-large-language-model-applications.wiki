@@ -7,7 +7,7 @@ To ensure the quality and delivery of each OWASP Top Ten for LLM translation a p
 1. A translation branch is made on the main repo
 2. A two letter ISO code for the language is created in the folder `2_0_vulns/translations`
 3. A copy of all that Markdown files are copied into the appropriate folder
-4. Translators fork the repo on Github, switch to the appropriate branch and start translating all the Markdown files
+4. Translators fork the repo on Github, switch to the appropriate branch and start translating all the Markdown files. During translations PRs can be made to the OWASP:translations/<language-code> branch if required for collaboration.
 5. When 100% of the Markdown is translated, independent reviewers will review each Markdown file.
 6. A PR is made to the main repo and the Localizations lead will do a final line by line review before merging
 7. WIP PDFs will be generated and the Localizations lead will do a review of that for issues
