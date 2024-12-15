@@ -85,8 +85,8 @@ Collected data is mapped to widely recognized security frameworks, including:
    - Standard on AI trustworthiness.
    - Focuses on building trust in AI through reliability, accuracy, and ethical principles.
 10. [**ISO/IEC 42001**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO42001.md)
-   - AI management system standard.
-   - Traceability, transparency, reliability and ethical considerations.
+    - AI management system standard.
+    - Traceability, transparency, reliability and ethical considerations.
 
 ### 3. Risk and Threat Modeling
 11. [**MITRE ATT&CK**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/MITREATTCK.md)
