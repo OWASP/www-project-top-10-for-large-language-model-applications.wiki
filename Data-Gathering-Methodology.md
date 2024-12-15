@@ -84,65 +84,68 @@ Collected data is mapped to widely recognized security frameworks, including:
 9. [**ISO/IEC 22989**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO22989.md)
    - Standard on AI trustworthiness.
    - Focuses on building trust in AI through reliability, accuracy, and ethical principles.
+10. [**ISO/IEC 42001**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISO42001.md)
+   - AI management system standard.
+   - Traceability, transparency, reliability and ethical considerations.
 
 ### 3. Risk and Threat Modeling
-10. [**MITRE ATT&CK**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/MITREATTCK.md)
+11. [**MITRE ATT&CK**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/MITREATTCK.md)
     - A knowledge base for understanding and defending against cyberattacks.
     - Valuable for threat modelling and analyzing adversarial tactics and techniques.
-11. [**STRIDE**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/STRIDE.md)
+12. [**STRIDE**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/STRIDE.md)
     - A threat modelling methodology to identify potential security threats.
     - Commonly used in early software development stages for proactive security.
-12. [**FAIR (Factor Analysis of Information Risk)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/FAIR.md)
+13. [**FAIR (Factor Analysis of Information Risk)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/FAIR.md)
     - Focuses on quantifying and managing cybersecurity risk.
     - Helps organizations evaluate cyber risks in financial terms.
 
 ### 4. Application and Data Security
-13. [**CIS Controls**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/CISControls.md)
+14. [**CIS Controls**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/CISControls.md)
     - Developed by the Center for Internet Security, offering practical, actionable security controls.
     - Highly regarded for its effectiveness in strengthening defences.
-14. [**ASVS (Application Security Verification Standard)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ASVS.md)
+15. [**ASVS (Application Security Verification Standard)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ASVS.md)
     - Framework for testing and assessing web application security controls.
     - Widely used for securing web applications.
-15. [**SOC 2**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/SOC2.md) (Service Organization Control 2)
+16. [**SOC 2**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/SOC2.md) (Service Organization Control 2)
     - Primarily for SaaS and service providers, relevant for secure handling of customer data.
     - Complements application security, especially in LLM contexts.
-16. [**PCI DSS**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/PCIDSS.md)
+17. [**PCI DSS**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/PCIDSS.md)
     - Ensures data security for applications dealing with payment information.
     - Crucial for compliance in payment and financial services.
 
 ### 5. OT-Specific Frameworks (if applicable)
-17. [**ISA/IEC 62443**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISA62443.md)
+18. [**ISA/IEC 62443**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ISA62443.md)
     - Designed specifically for OT environments, focusing on ICS security.
     - Widely adopted in OT for its standardized approach to securing industrial systems.
 
 ### 6. Software Development and Maturity Models
-18. [**SAMM (Software Assurance Maturity Model)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/SAMM.md)
+19. [**SAMM (Software Assurance Maturity Model)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/SAMM.md)
     - Supports integrating security into software development.
     - Helps organizations benchmark and improve their software security practices.
-19. [**BSIMM (Building Security In Maturity Model)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/BSIMM.md)
+20. [**BSIMM (Building Security In Maturity Model)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/BSIMM.md)
     - Measures and enhances software security initiatives.
     - Ideal for tracking and improving organizational software security practices.
-20. [**OPENCRE**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/OPENCRE.md)
+21. [**OPENCRE**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/OPENCRE.md)
     - Facilitates alignment of cybersecurity controls across various standards.
     - Acts as a cross-framework bridge, enhancing interoperability.
 
 ### 7. Specialized and Emerging Standards
-21. [**MITRE ATLAS**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/MITREATLAS.md)
+22. [**MITRE ATLAS**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/MITREATLAS.md)
     - Focused on adversarial behaviour modelling for threat analysis.
     - Specific and detailed, but not all-encompassing for cybersecurity management.
-22. [**ENISA**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ENISA.md)
+23. [**ENISA**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/ENISA.md)
     - The European Union Agency for Network and Information Security, providing guidance on cybersecurity best practices.
     - Especially relevant for European compliance.
-23. [**CycloneDX Machine Learning SBOM**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/CycloneDXMLSBOM.md)
+24. [**CycloneDX Machine Learning SBOM**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/CycloneDXMLSBOM.md)
     - Provides a standard for advanced supply chain security capabilities.
     - Enables detailed tracking of software, hardware, and services in the software supply chain.
-24. [**COBIT (Control Objectives for Information and Related Technologies)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/COBIT.md)
+25. [**COBIT (Control Objectives for Information and Related Technologies)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/COBIT.md)
     - A governance framework aligning IT operations with enterprise objectives.
     - Useful for integrating governance into LLM applications.
-25. [**TOGAF (The Open Group Architecture Framework)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/TOGAF.md)
+26. [**TOGAF (The Open Group Architecture Framework)**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/TOGAF.md)
     - Enterprise architecture framework with security applications.
     - Valuable for complex systems and secure architecture mapping.
-26. [**NIST AI RMF 1.0/AI 100-1**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/NISTAIRMF.md) (AI Risk Management Framework)
+27. [**NIST AI RMF 1.0/AI 100-1**](https://github.com/emmanuelgjr/2025LLMTop10Mapping/blob/main/NISTAIRMF.md) (AI Risk Management Framework)
     - Provides guidelines for managing risks related to AI systems.
     - Emphasizes reliability, robustness, and trustworthiness of AI implementations.
 
@@ -163,7 +166,7 @@ Given the rapid evolution of this technology, always monitor new TTPs, framework
 ## Additional Resources
 
 - **Data Validation:** [Python Code Repository](https://github.com/emmanuelgjr/2025llmtop10datavalidation/blob/main/phytoncode.md)
-- **White Paper:** "LLM Data Security Best Practices (in progress)
+- **White Paper:** "LLM Data Security Best Practices" (in progress)
 
 ---
 
