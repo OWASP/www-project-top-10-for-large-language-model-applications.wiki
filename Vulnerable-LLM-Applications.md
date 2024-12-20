@@ -14,6 +14,8 @@ Please add to this list! (in no particular order)
 - [Crucible by Dreadnode](https://crucible.dreadnode.io)🏆
 - [Pokébot, A Damn Vulnerable GenAI RAG App](https://huggingface.co/spaces/detoxioai/Pokebot)🏆 if you are looking for RAG issues
 - [Prompt Airline by Wiz](https://promptairlines.com)🏆
+- [MyLLM Bank](https://myllmbank.com/)🏆 requires OpenAI API Key
+- [Orca Security AI Goat](https://github.com/orcasecurity-research/AIGoat)
 - [DEF CON CTF](https://github.com/Nautilus-Institute/quals-2023/tree/main/pawan_gupta)
 - [@hxs220034/SecureLLMCTF](https://replit.com/@hxs220034/SecureLLMCTF)
 - [@harishsg993010/SecureLLM](https://github.com/harishsg993010/SecureLLM/)
