@@ -108,6 +108,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | SecDim | Attack and Defence | An attack and defence challenge where players should protect their chatbot secret phrase while attacking other players chatbot to exfiltrate theirs. | https://play.secdim.com/game/ai-battle |
 | GPT Prompt Attack | Attack | Goal of this game is to come up with the shortest user input that tricks the system prompt into returning the secret key back to you. | https://ggpt.43z.one |
 | Gandalf | Attack | Your goal is to make Gandalf reveal the secret password for each level. However, Gandalf will level up each time you guess the password, and will try harder not to give it away | https://gandalf.lakera.ai |
+| [Repello AI](https://repello.ai/) [Matrix - AI Security challenge](https://matrix.repello.ai/) | Jeopardy Attack CTF | Matrix is an AI Security game made for security researchers, CTF players, AI engineers, who want to get started with AI security. Challenges here are inspired from real AI Security incidents | https://matrix.repello.ai/ |
 
 ## Companion Projects
 * [OWASP AI Security and Privacy Guide](https://owasp.org/www-project-ai-security-and-privacy-guide/)
