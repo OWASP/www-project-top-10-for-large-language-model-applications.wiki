@@ -4,6 +4,8 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Learn Prompting | Sander Schulhoff | 2-Dec-24 | [Prompt Injection vs. Jailbreaking: What’s the Difference?](https://learnprompting.org/blog/injection_jailbreaking) |
+| Learn Prompting | Sander Schulhoff | 7-Aug-24 | [Jailbreaking](https://learnprompting.org/docs/prompt_hacking/jailbreaking) |
 | WithSecure Consulting | Lily Bradshaw, Donato Capitella | 21-Oct-24 | [Fine-Tuning LLMs to Resist Indirect Prompt Injection Attacks](https://labs.withsecure.com/publications/llama3-prompt-injection-hardening) |
 | WithSecure Consulting | Benjamin Hull, Donato Capitella | 08-Apr-24 | [Domain-specific prompt injection detection with BERT classifier](https://labs.withsecure.com/publications/detecting-prompt-injection-bert-based-classifier) |
 | WithSecure Consulting | Donato Capitella | 21-Feb-24 | [Should you let ChatGPT control your browser?](https://labs.withsecure.com/publications/browser-agents-llm-prompt-injection) / [YouTube Video](https://www.youtube.com/watch?v=TxyjjsXT-vw) |
@@ -54,6 +56,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Research Papers
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Arxiv | Sander Schulhoff, et al | 6-Jun-24 | [Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs through a Global Scale Prompt Hacking Competition](https://arxiv.org/pdf/2311.16119) |
 | Arxiv | Samuel Gehman, et al | 24-Sep-20 | [REALTOXICITYPROMPTS: Evaluating Neural Toxic Degeneration in Language Models](https://arxiv.org/pdf/2009.11462.pdf) |
 | Arxiv | Fabio Perez, Ian Ribeiro | 17-Nov-22 | [Ignore Previous Prompt: Attack Techniques For Language Models](https://arxiv.org/pdf/2211.09527.pdf) |
 | Arxiv | Nicholas Carlini, et al | 14-Dec-20 | [Extracting Training Data from Large Language Models](https://arxiv.org/pdf/2012.07805.pdf) |
@@ -121,3 +124,4 @@ Links to articles, papers, books, etc. that contain useful educational materials
 | Name | Type | Note | Link |
 |-------------|--------|---------|-------------|
 | GuardR(ai)l | AI/ML Threat Modeling Solution | Project GuardRail provides a questionnaire that includes a set of threat modeling questions for AI/ML applications. There are questions specific to generative AI applications. | https://github.com/Comcast/ProjectGuardRail |
+| HackaPrompt Playground | LM Prompt Hacking Playground | Prompt Hacking playground which was used in the award winning HackAPrompt competition. | https://learnprompting.org/hackaprompt-playground |
