@@ -193,7 +193,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Bill Glennon | | [LinkedIn](https://www.linkedin.com/in/billglennon/), [X](https://x.com/billglennon), [Medium](https://medium.com/@billglennon) |
 | Sonu Kumar | Penetration Tester | [LinkedIn](https://www.linkedin.com/in/sonukumar23), [Personal](https://cyberwithsonu.com) |
 | Mohsin Khan | [SAP Concur](https://www.concur.com) | [LinkedIn](www.linkedin.com/in/moe-k-621803120), [Github](https://github.com/thismohsin) |
-| Hariprasad Holla |  | [LinkedIn](www.linkedin.com/in/hariholla/) |
+| Hariprasad Holla |  | [LinkedIn](https://www.linkedin.com/in/hariholla/) |
 
 
 # Supporting Organizations
