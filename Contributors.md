@@ -13,6 +13,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Mohit Yadav | [Hilton Worldwide Holdings Inc.](https://https://www.hilton.com/en/corporate/) | [LinkedIn](https://www.linkedin.com/in/mohityadav999/) |
 | Jeff Williams | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/planetlevel/), [Twitter](https://twitter.com/planetlevel), [GitHub](https://github.com/planetlevel) |
 | Leon Derczynski | [U Washington](https://www.uw.edu), [IT University Copenhagen](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/)|
+| Dewank Pant | [Alexa AI Security](https://developer.amazon.com/en-US/alexa/alexa-ai) | [LinkedIn](https://www.linkedin.com/in/dewankpant/), [Twitter](https://x.com/secyourity), [Github](https://github.com/dewankpant)  |
 | Reza Rashidi | [HADESS](https://hadess.io/) | [LinkedIn](https://www.linkedin.com/in/rezaduty/), [GitHub](https://github.com/rezaduty) |
 | Brian Pendleton | [AVID](https://avidml.org) | [LinkedIn](https://www.linkedin.com/in/bwpen/) |
 | Guillaume Ehinger | [Google](https://about.google) | [LinkedIn](https://www.linkedin.com/in/gehinger/)
