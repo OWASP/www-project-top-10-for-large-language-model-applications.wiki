@@ -196,7 +196,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Mohsin Khan | [SAP Concur](https://www.concur.com) | [LinkedIn](www.linkedin.com/in/moe-k-621803120), [Github](https://github.com/thismohsin) |
 | Hariprasad Holla |  | [LinkedIn](https://www.linkedin.com/in/hariholla/) | 
 | Deepak Pandey |  | [LinkedIn](https://in.linkedin.com/in/dipak-r-pandey/) |
-
+| Sina Ghazi | [Innovategy Oy](https://innovategy.com) | [LinkedIn](http://linkedin.com/in/sinaghazi), [GitHub](https://github.com/sinaghazi/), [ADPList](https://adplist.org/mentors/sina-ghazi) |
 
 # Supporting Organizations
 
@@ -245,3 +245,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Cobalt](https://www.cobalt.io/)
 *  [Nightfall AI](https://www.firewallforai.com/)
 *  [Unbound Security](https://unboundsecurity.ai/)
+*  [Innovategy Oy](https://innovategy.com/)
