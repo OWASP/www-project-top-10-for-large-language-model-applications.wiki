@@ -47,10 +47,10 @@ The **Data Gathering Methodology, Mapping, Risk, and Exploit** initiative is des
 ## OWASP Top 10 for LLM Applications (GenAI) - AI Risk Database Collaboration
 
 The OWASP Top 10 for LLM Applications (GenAI) is proud to collaborate with leading AI risk authorities, including:
-[MIT AI Risk Repository](https://airisk.mit.edu/)
-[MITRE AI Risk Database](https://airisk.io/)
-[NIST Framework](https://www.nist.gov/itl/ai-risk-management-framework)
-[AI Agent Index](https://aiagentindex.mit.edu/index/) 
+- [MIT AI Risk Repository](https://airisk.mit.edu/)
+- [MITRE AI Risk Database](https://airisk.io/)
+- [NIST Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [AI Agent Index](https://aiagentindex.mit.edu/index/) 
 
 We believe advancing AI safety is a community effort, and by directing users to these comprehensive databases, we aim to create synergy and a centralized hub for identifying and addressing risks. Reporting new vulnerabilities and risks to these partnered organizations ensures we consolidate efforts into a single, accessible resource, streamlining mitigation strategies and enhancing safety across the AI ecosystem more effectively than fragmented approaches.
 
