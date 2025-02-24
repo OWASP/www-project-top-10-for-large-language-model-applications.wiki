@@ -44,6 +44,10 @@ The **Data Gathering Methodology, Mapping, Risk, and Exploit** initiative is des
    - **Peer Review:** 
      - Involvement of cybersecurity experts for manual verification and risk assessment.
 
+## OWASP Top 10 for LLM Applications (GenAI) - AI Risk Database Collaboration
+
+The OWASP Top 10 for LLM Applications (GenAI) is proud to collaborate with leading AI risk authorities, including the [MIT AI Risk Repository](https://airisk.mit.edu/), [MITRE AI Risk Database](https://airisk.io/), [NIST Framework](https://www.nist.gov/itl/ai-risk-management-framework), and [AI Agent Index](https://aiagentindex.mit.edu/index/). We believe advancing AI safety is a community effort, and by directing users to these comprehensive databases, we aim to create synergy and a centralized hub for identifying and addressing risks. Reporting new vulnerabilities and risks to these partnered organizations ensures we consolidate efforts into a single, accessible resource, streamlining mitigation strategies and enhancing safety across the AI ecosystem more effectively than fragmented approaches.
+
 ## Datasets
 
 The initiative will maintain several datasets, including:
@@ -153,7 +157,7 @@ This mapping ensures compatibility and compliance, facilitating broader adoption
 
 ## LLM Data Security Best Practices
 
-This initiative is producing a **white paper** detailing best practices for securing data in LLM-based systems, focusing on:
+This initiative produced a **white paper** detailing best practices for securing data in LLM-based systems, focusing on:
 
 - Risk types
 - Risk mitigation strategies
@@ -166,7 +170,7 @@ Given the rapid evolution of this technology, always monitor new TTPs, framework
 ## Additional Resources
 
 - **Data Validation:** [Python Code Repository](https://github.com/emmanuelgjr/2025llmtop10datavalidation/blob/main/phytoncode.md)
-- **White Paper:** "LLM Data Security Best Practices" (in progress)
+- **White Paper:** [LLM Data Security Best Practices](https://genaisecurityproject.com/resource/llm-and-gen-ai-data-security-best-practices/)
 
 ---
 
