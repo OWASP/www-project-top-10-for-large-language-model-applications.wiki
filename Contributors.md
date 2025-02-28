@@ -249,4 +249,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Nightfall AI](https://www.firewallforai.com/)
 *  [Unbound Security](https://unboundsecurity.ai/)
 *  [Innovategy Oy](https://innovategy.com/)
-* Acuvity (https://acuvity.ai)
+*  [Acuvity](https://acuvity.ai)
