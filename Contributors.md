@@ -21,6 +21,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Avinash Sinha | [GE HealthCare](https://www.gehealthcare.com) | [LinkedIn](https://in.linkedin.com/in/scadaexpertavinashsinha/) 
 | Leonardo Shikida | [IBM](https://www.ibm.com) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
 | James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
+| Dinesh Gottipalli | [Alexa AI Security](https://developer.amazon.com/en-US/alexa/alexa-ai) | [LinkedIn](https://www.linkedin.com/in/dineshgottipalli/)  |
 | Will Chilcutt | [Yahoo](https://www.yahooinc.com/) | [LinkedIn](https://www.linkedin.com/in/willchilcutt/), [Twitter](https://twitter.com/WillChilcutt)|
 | Parveen Yadav | [Hackerone](https://hackerone.com/) | [LinkedIn](http://in.linkedin.com/in/parveen1015/), [Twitter](https://twitter.com/parveen1015)|
 | Amay Trivedi| | [LinkedIn](https://www.linkedin.com/in/amay-trivedi-machine-learning), [Github](https://www.github.com/amay1212) |
