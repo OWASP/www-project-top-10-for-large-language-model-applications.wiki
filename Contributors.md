@@ -198,7 +198,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Deepak Pandey |  | [LinkedIn](https://in.linkedin.com/in/dipak-r-pandey/) |
 | Sina Ghazi | [Innovategy Oy](https://innovategy.com) | [LinkedIn](http://linkedin.com/in/sinaghazi), [GitHub](https://github.com/sinaghazi/), [ADPList](https://adplist.org/mentors/sina-ghazi) |
 | Murali Krishna Kandula |  | [LinkedIn](https://www.linkedin.com/in/mkkandula/), [ADPList](https://adplist.org/mentors/murali-kandula) |
-| Narendra Amirineni |  | [LinkedIn](https://www.linkedin.com/namirineni/)|
+
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
