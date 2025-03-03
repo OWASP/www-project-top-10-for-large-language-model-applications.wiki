@@ -29,7 +29,7 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 
 **🔷 Few-Shot Learning:** Since LLMs are autoregressive predictors, their performance in applications can be improved by providing examples of the inputs and outputs expected for the application in the model’s context that is prepended to the user query before evaluation by the LLM. This allows the model to more naturally complete the autoregressive tasks. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf) 
 
-**🔷 Fine-Tuning:**Refers to the process of adapting a pre-trained model to perform specific tasks or to specialize in a particular domain. This phase follows the initial pre-training phase and involves training the model further on task-specific data. This is often a supervised learning task. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf)
+**🔷 Fine-Tuning:** Refers to the process of adapting a pre-trained model to perform specific tasks or to specialize in a particular domain. This phase follows the initial pre-training phase and involves training the model further on task-specific data. This is often a supervised learning task. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf)
 
 **✅ Foundation Model:** Also known as large X model (LxM), is a machine learning or deep learning model that is trained on vast datasets so it can be applied across a wide range of use cases. [Source Wikipedia](https://en.wikipedia.org/wiki/Foundation_model#cite_note-:1-1) 
 
@@ -37,13 +37,11 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 
 **🔷 Generative Pre-Trained Transformer:** An artificial neural network based on the transformer architecture, pre-trained on large data sets of unlabelled text, and able to generate novel human-like content. Today, this is the predominant architecture for natural language processing tasks. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf) 
 
-**🔷 Hallucinate**: An incorrect response from an AI system, or false information in an output that
-
-is presented as factual information. [Source Singapore](https://isomer-user-content.by.gov.sg/36/95bbf611-18cf-4ad8-9282-5dd21f416d0d/companion-guide-on-securing-ai-systems_2024-10-15.pdf) 
+**🔷 Hallucinate**: An incorrect response from an AI system, or false information in an output that is presented as factual information. [Source Singapore Companion Guide On Securing AI Systems](https://isomer-user-content.by.gov.sg/36/95bbf611-18cf-4ad8-9282-5dd21f416d0d/companion-guide-on-securing-ai-systems_2024-10-15.pdf) 
 
 **✅ Inference Engine:** A component of the system that applies logical rules to the knowledge base to deduce new information. [Source Wikipedia](https://en.wikipedia.org/wiki/Glossary_of_artificial_intelligence#I) 
 
-**🔷 Large Language Model (LLM):** A type of AI model that processes and generates human-like text. LLMs are specifically trained on large data sets of natural language to generate human like output. [Source Singapore](https://isomer-user-content.by.gov.sg/36/42140c27-030f-4bb9-b4c7-b543ad2ddad4/guidelines-on-securing-ai-systems_2024-10-15.pdf)
+**🔷 Large Language Model (LLM):** A type of AI model that processes and generates human-like text. LLMs are specifically trained on large data sets of natural language to generate human like output. [Source Singapore Companion Guide On Securing AI Systems](https://isomer-user-content.by.gov.sg/36/42140c27-030f-4bb9-b4c7-b543ad2ddad4/guidelines-on-securing-ai-systems_2024-10-15.pdf)
 
 **✅ LLM Agent:** An advanced AI system which uses Large Language Models (LLMs) to perform complex tasks, make decisions, and interact autonomously with users or other systems. Agents are designed to understand, generate, and process human language in sophisticated ways, going beyond simple text generation.
 
@@ -57,11 +55,11 @@ LLM Agents typically consist of four main components:
 
 * Tool Use: The integration with external applications, databases, or APIs to perform specific functions and access real-time information.
 
-**🔷 Machine Learning:** A subset of AI that incorporates aspects of computer science, mathematics, and coding. Machine learning focuses on developing algorithms and models that can learn from data, and make predictions and decisions about new data. [Source Singapore](https://isomer-user-content.by.gov.sg/36/42140c27-030f-4bb9-b4c7-b543ad2ddad4/guidelines-on-securing-ai-systems_2024-10-15.pdf)
+**🔷 Machine Learning:** A subset of AI that incorporates aspects of computer science, mathematics, and coding. Machine learning focuses on developing algorithms and models that can learn from data, and make predictions and decisions about new data. [Source Singapore Companion Guide On Securing AI Systems](https://isomer-user-content.by.gov.sg/36/42140c27-030f-4bb9-b4c7-b543ad2ddad4/guidelines-on-securing-ai-systems_2024-10-15.pdf)
 
 **🔷 Model Card:** Model cards are short documents accompanying trained machine learning (ML) models that provide benchmarked evaluation in a variety of conditions, such as across different cultural, demographic, or phenotypic groups and intersectional groups that are relevant to the intended application domains. Model cards also disclose the context in which models are intended to be used, details of the performance evaluation procedures, and other relevant information. This framework can be used to document any trained ML model. [Source OECD](https://oecd.ai/en/catalogue/tools/model-cards) 
 
-**🔷 NLP (Natural Language Processing:)** A subset of AI that enables computers to understand spoken and written human language. NLP enables features like text and speech recognition on devices. [Source Singapore](https://isomer-user-content.by.gov.sg/36/42140c27-030f-4bb9-b4c7-b543ad2ddad4/guidelines-on-securing-ai-systems_2024-10-15.pdf) 
+**🔷 NLP (Natural Language Processing:)** A subset of AI that enables computers to understand spoken and written human language. NLP enables features like text and speech recognition on devices. [Source Singapore Companion Guide On Securing AI Systems](https://isomer-user-content.by.gov.sg/36/42140c27-030f-4bb9-b4c7-b543ad2ddad4/guidelines-on-securing-ai-systems_2024-10-15.pdf) 
 
 **✅ One-shot learning:** A technique where a model is trained to recognize and categorize new objects or patterns after being exposed to just a single example. It leverages the idea that once a model has learned how to generalize features effectively, it can apply this knowledge to new instances with minimal data. [Source Blog](https://www.geeksforgeeks.org/one-shot-learning-in-machine-learning-1) 
 
@@ -79,7 +77,7 @@ Types of Policies:
 
 **✅ Self-supervised learning (SSL):**A paradigm in machine learning where a model is trained on a task using the data itself to generate supervisory signals, rather than relying on externally-provided labels. Self-supervised learning more closely imitates the way humans learn to classify objects. [Source Wikipedia](https://en.wikipedia.org/wiki/Self-supervised_learning) 
 
-**✅ Sentient AI**: Artificial consciousness also known as machine consciousness,synthetic consciousness or digital consciousness is the consciousness hypothesized to be possible in artificial intelligence. [Source Wikipedia](https://en.wikipedia.org/wiki/Artificial_consciousness) 
+**✅ Sentient AI**: Artificial consciousness also known as machine consciousness, synthetic consciousness or digital consciousness is the consciousness hypothesized to be possible in artificial intelligence. [Source Wikipedia](https://en.wikipedia.org/wiki/Artificial_consciousness) 
 
 **🔷 Supervised learning:** Type of machine learning methods based on labeled data. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf) 
 
@@ -91,5 +89,5 @@ Types of Policies:
 
 **🔷 Unsupervised learning:** Type of machine learning methods based on unlabeled data. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf) 
 
-**✅ Zero-shot learning** (**ZSL**): a problem setup in deep learning where, at test time, a learner observes samples from classes which were not observed during training, and needs to predict the class that they belong to. [Source Academic Paper](%20https://www.academia.edu/107407096/Zero_Shot_Learning)
+**✅ Zero-shot learning** (**ZSL**): a problem setup in deep learning where, at test time, a learner observes samples from classes which were not observed during training, and needs to predict the class that they belong to. [Source Academic Paper](https://www.academia.edu/107407096/Zero_Shot_Learning)
 
