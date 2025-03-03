@@ -2,7 +2,7 @@
 
 A centralized glossary of terms and their meaning, to clarify the language used throughout the OWASP Top 10 for LLM and OWASP Gen AI Security Project
 
-| Color & Symbol Legend |  |
+| Symbol Legend |  |
 | ----- | :---- |
 | **🔷** | **Standard** means through voting / approval process this is the standard used with link provided  |
 | **✅** | **Approved** means through voting / approval process with source used |
@@ -13,11 +13,11 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 
 **🔷 Adversarial Attacks:** Deliberate attempt to manipulate or compromise the functionality of AI systems, particularly machine learning models. These attacks exploit vulnerabilities in AI systems to cause malfunctions, incorrect outputs, or unintended behaviors. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf%20)
 
-**✅ Chain of Thought (COT)** Method for unlocking reasoning capabilities in large language models. By encouraging step-by-step thinking, CoT prompting allows models to perform complex reasoning tasks effectively without needing additional training data. The benefits are particularly pronounced in large models (e.g., models with over 100 billion parameters), which exhibit improved reasoning capacities as they follow these structured reasoning prompts. [Source Paper](https://arxiv.org/abs/2201.11903)
+**✅ Chain of Thought (COT)** Method for unlocking reasoning capabilities in large language models. By encouraging step-by-step thinking. CoT prompting allows models to perform complex reasoning tasks effectively without needing additional training data. The benefits are particularly pronounced in large models (e.g., models with over 100 billion parameters), which exhibit improved reasoning capacities as they follow these structured reasoning prompts. [Source Paper](https://arxiv.org/abs/2201.11903)
 
 **✅ Confabulation**: A term originating in psychiatry, where it is used to refer to a patient's tendency to create false narratives either with the intent to deceive, or because they actually believe what they are saying is true. This definition closely aligns to what LLMs do when they generate output that is not based on real-world input or information. An LLM may confabulate output for a variety of reasons. When they do, the resulting output may be false, nonsensical, offensive, dangerous, or contain references to things that do not exist. Often the LLM will present such information confidently despite the fact that it is incorrect. Using the term *confabulation* to refer to this behavior is preferred to the term *hallucinate* among AI scientists and researchers, as it avoids anthropomorphizing the underlying technology. [Source Wikipedia](https://en.wikipedia.org/wiki/Hallucination_\(artificial_intelligence\)) 
 
-**✅ Context Window:** A context window is the maximum amount of text or information that an AI model can process and consider at one time when generating a response or performing a task. It represents the AI's "working memory" or "short-term memory," allowing it to maintain coherence and relevance in its outputs, especially during complex interactions. It represents the AI's "working memory" or "short-term memory," allowing it to maintain coherence and relevance in its outputs, especially during complex interactions.The context window is typically measured in tokens, which are the smallest units of text that the model can process. These tokens can represent words, parts of words, or even punctuation marks. For example, a model with a context window of 4,096 tokens can process and "remember" approximately 3,000 words of English text at once. [Source Blog](https://nebius.com/blog/posts/context-window-in-ai)
+**✅ Context Window:** The maximum amount of text or information that an AI model can process and consider at one time when generating a response or performing a task. It represents the AI's "working memory" or "short-term memory," allowing it to maintain coherence and relevance in its outputs, especially during complex interactions. It represents the AI's "working memory" or "short-term memory," allowing it to maintain coherence and relevance in its outputs, especially during complex interactions.The context window is typically measured in tokens, which are the smallest units of text that the model can process. These tokens can represent words, parts of words, or even punctuation marks. For example, a model with a context window of 4,096 tokens can process and "remember" approximately 3,000 words of English text at once. [Source Blog](https://nebius.com/blog/posts/context-window-in-ai)
 
 **🔷 Data Augmentation:** In the process of artificially generating new data from existing data, primarily to train machine learning models. It involves creating modified copies of a dataset by making small changes to the original data, such as geometric transformations for images or word replacements for text. [Source MITRE](https://www.mitre.org/sites/default/files/publications/se-guide-book-interactive.pdf) 
 
@@ -33,7 +33,7 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 
 **✅ Foundation Model:** Also known as large X model (LxM), is a machine learning or deep learning model that is trained on vast datasets so it can be applied across a wide range of use cases. [Source Wikipedia](https://en.wikipedia.org/wiki/Foundation_model#cite_note-:1-1) 
 
-**🔷 Generative:** Type of machine learning methods which learn the data distribution and can generate new examples from distribution. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf) 
+**🔷 Generative:** Type of machine learning methods which learn from the data distribution and can generate new examples from distribution. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf) 
 
 **🔷 Generative Pre-Trained Transformer:** An artificial neural network based on the transformer architecture, pre-trained on large data sets of unlabelled text, and able to generate novel human-like content. Today, this is the predominant architecture for natural language processing tasks. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf) 
 
