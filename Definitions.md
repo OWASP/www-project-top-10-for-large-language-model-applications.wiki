@@ -21,7 +21,14 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 
 **🔷 Data Augmentation:** In the process of artificially generating new data from existing data, primarily to train machine learning models. It involves creating modified copies of a dataset by making small changes to the original data, such as geometric transformations for images or word replacements for text. [Source MITRE](https://www.mitre.org/sites/default/files/publications/se-guide-book-interactive.pdf) 
 
-**✅  Dataset Contamination**:  Dataset/Model contamination is characterized by a model's training dataset being contaminated with data that is also in the test dataset. This leads to misleading performance because the model is evaluated on examples it has already seen. Dataset/Model Contamination is different from the similarly named **Data Model Poisoning LLM04** which describes intentionally manipulating the dataset to compromise the model’s security, effectiveness or ethical behavior. 
+**✅  Dataset Contamination**:  The unintended overlap between training data and evaluation datasets. It occurs when parts or characteristics of a test set leak into a training set, compromising the separation between the two datasets. The negative consequences can include:
+
+* Potential amplification of biases in models  
+* Overestimation of a model's generalization capabilities  
+* Misleading performance scores on benchmark tasks  
+* Potential ethical concerns, especially in critical applications like medicine or law.
+
+Dataset/Model Contamination is different from the similarly named [Data Model Poisoning LLM04](https://genaisecurityproject.com/llmrisk/llm042025-data-and-model-poisoning/) which describes intentionally manipulating the dataset to compromise the model’s security, effectiveness or ethical behavior. [Source Academic Paper](https://xai.w.uib.no/files/2024/09/RecSys_2024-ROEGEN-Garigliotti.pdf)
 
 **🔷 Deep Learning:** A subset of machine learning that employs neural networks with multiple layers to automatically learn hierarchical representations of data. [Source NIST](https://www.nist.gov/publications/recent-advances-and-applications-deep-learning-methods-materials-science)
 
