@@ -22,6 +22,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Leonardo Shikida | [IBM](https://www.ibm.com) | [LinkedIn](https://www.linkedin.com/in/shikida/) |
 | James Rabe | [IriusRisk](https://iriusrisk.com) | [LinkedIn](https://www.linkedin.com/in/jrabe3) |
 | Dinesh Gottipalli | [Alexa AI Security](https://developer.amazon.com/en-US/alexa/alexa-ai) | [LinkedIn](https://www.linkedin.com/in/dineshgottipalli/)  |
+| Murali Krishna Kandula |  | [LinkedIn](https://www.linkedin.com/in/mkkandula/), [ADPList](https://adplist.org/mentors/murali-kandula) |
 | Will Chilcutt | [Yahoo](https://www.yahooinc.com/) | [LinkedIn](https://www.linkedin.com/in/willchilcutt/), [Twitter](https://twitter.com/WillChilcutt)|
 | Parveen Yadav | [Hackerone](https://hackerone.com/) | [LinkedIn](http://in.linkedin.com/in/parveen1015/), [Twitter](https://twitter.com/parveen1015)|
 | Amay Trivedi| | [LinkedIn](https://www.linkedin.com/in/amay-trivedi-machine-learning), [Github](https://www.github.com/amay1212) |
@@ -198,7 +199,6 @@ If you'd like to show your support and affiliation for this project, please add 
 | Hariprasad Holla |  | [LinkedIn](https://www.linkedin.com/in/hariholla/) | 
 | Deepak Pandey |  | [LinkedIn](https://in.linkedin.com/in/dipak-r-pandey/) |
 | Sina Ghazi | [Innovategy Oy](https://innovategy.com) | [LinkedIn](http://linkedin.com/in/sinaghazi), [GitHub](https://github.com/sinaghazi/), [ADPList](https://adplist.org/mentors/sina-ghazi) |
-| Murali Krishna Kandula |  | [LinkedIn](https://www.linkedin.com/in/mkkandula/), [ADPList](https://adplist.org/mentors/murali-kandula) |
 | Sudeep Padiyar | [Acuvity](https://www.acuvity.ai) | [LinkedIn](https://www.linkedin.com/in/sudeep-padiyar/) |
 
 # Supporting Organizations
