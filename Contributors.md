@@ -202,6 +202,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Sina Ghazi | [Innovategy Oy](https://innovategy.com) | [LinkedIn](http://linkedin.com/in/sinaghazi), [GitHub](https://github.com/sinaghazi/), [ADPList](https://adplist.org/mentors/sina-ghazi) |
 | Sudeep Padiyar | [Acuvity](https://www.acuvity.ai) | [LinkedIn](https://www.linkedin.com/in/sudeep-padiyar/) |
 | Aristeidis Zoumpakis |  | [LinkedIn](https://www.linkedin.com/in/aristeidis-zoumpakis-9652532b/) |
+| João Galego | [Critical Software](https://criticalsoftware.com/en) | [LinkedIn](http://linkedin.com/in/jgalego), [GitHub](https://github.com/JGalego), [Personal](https://jgalego.github.io) |
 
 # Supporting Organizations
 
@@ -253,3 +254,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Unbound Security](https://unboundsecurity.ai/)
 *  [Innovategy Oy](https://innovategy.com/)
 *  [Acuvity](https://acuvity.ai)
+*  [Critical Software](https://criticalsoftware.com/en)
