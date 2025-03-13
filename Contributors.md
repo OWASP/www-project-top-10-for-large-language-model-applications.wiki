@@ -203,6 +203,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Sudeep Padiyar | [Acuvity](https://www.acuvity.ai) | [LinkedIn](https://www.linkedin.com/in/sudeep-padiyar/) |
 | Aristeidis Zoumpakis |  | [LinkedIn](https://www.linkedin.com/in/aristeidis-zoumpakis-9652532b/) |
 | João Galego | [Critical Software](https://criticalsoftware.com/en) | [LinkedIn](http://linkedin.com/in/jgalego), [GitHub](https://github.com/JGalego), [Personal](https://jgalego.github.io) |
+| Yamineesh Kanaparthy |  | [LinkedIn](https://in.linkedin.com/in/yamineesh/) |
 
 # Supporting Organizations
 
