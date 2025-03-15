@@ -204,6 +204,9 @@ If you'd like to show your support and affiliation for this project, please add 
 | Aristeidis Zoumpakis |  | [LinkedIn](https://www.linkedin.com/in/aristeidis-zoumpakis-9652532b/) |
 | João Galego | [Critical Software](https://criticalsoftware.com/en) | [LinkedIn](http://linkedin.com/in/jgalego), [GitHub](https://github.com/JGalego), [Personal](https://jgalego.github.io) |
 | Yamineesh Kanaparthy |  | [LinkedIn](https://in.linkedin.com/in/yamineesh/) |
+| Sana Zia Hassan | [Ernst and Young](https://www.ey.com/en_us) | [LinkedIn](https://in.linkedin.com/in/sanaziahassan/) |
+| Abhaar Gupta | [Github](https://github.com/abhaar) | [LinkedIn](https://in.linkedin.com/in/abhaar/) |
+
 
 # Supporting Organizations
 
