@@ -206,6 +206,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Yamineesh Kanaparthy |  | [LinkedIn](https://in.linkedin.com/in/yamineesh/) |
 | Sana Zia Hassan | [Ernst and Young](https://www.ey.com/en_us) | [LinkedIn](https://in.linkedin.com/in/sanaziahassan/) |
 | Abhaar Gupta | [Github](https://github.com/abhaar) | [LinkedIn](https://in.linkedin.com/in/abhaar/) |
+| Egor Pushkin | [Github](https://github.com/egorpushkin) | [LinkedIn](https://www.linkedin.com/in/egorpushkin/) |
 
 
 # Supporting Organizations
