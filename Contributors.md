@@ -208,6 +208,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Sana Zia Hassan | [Ernst and Young](https://www.ey.com/en_us) | [LinkedIn](https://in.linkedin.com/in/sanaziahassan/) |
 | Abhaar Gupta | [Github](https://github.com/abhaar) | [LinkedIn](https://in.linkedin.com/in/abhaar/) |
 | Egor Pushkin | [Github](https://github.com/egorpushkin) | [LinkedIn](https://www.linkedin.com/in/egorpushkin/) |
+| Joan Vendrell | [NeuralTrust](https://neuraltrust.ai) | [LinkedIn](https://www.linkedin.com/in/jvendrell/) |
+
 
 
 # Supporting Organizations
@@ -261,3 +263,4 @@ While this project is vendor neutral, we welcome any organizations who would lik
 *  [Innovategy Oy](https://innovategy.com/)
 *  [Acuvity](https://acuvity.ai)
 *  [Critical Software](https://criticalsoftware.com/en)
+*  [NeuralTrust](https://neuraltrust.ai)
