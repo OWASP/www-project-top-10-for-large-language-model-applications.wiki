@@ -31,6 +31,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Andy Dyrcz | [Linkfire](https://www.linkfire.com) | [LinkedIn](https://www.linkedin.com/in/adyrcz/), [Github](https://github.com/adyrcz) |
 | Andy Smith | | [LinkedIn](https://www.linkedin.com/in/andysmith-uk/), [Twitter](https://twitter.com/rot169), [Bio](https://www.sans.org/profiles/andy-smith/)|
 |Idan Hen | [Microsoft](https://www.microsoft.com/) | |
+| Manan Wason | [Amazon AI Security](https://aws.amazon.com/ai/generative-ai/security/) | [LinkedIn](https://www.linkedin.com/in/manan-wason/), [Twitter](https://x.com/mananwason), [Github](https://github.com/mananwason)  |
 | Rich Harang | | [LinkedIn](https://www.linkedin.com/in/richharang/), [Twitter](https://twitter.com/rharang) |
 | Manjesh S | [HackerOne](https://www.hackerone.com) | [LinkedIn](https://www.linkedin.com/in/manjesh24/), [Twitter](https://twitter.com/Manjesh24) |
 | Patrick Biyaga | [See-Docs & Thenavigo](https://www.thenavigo.com/) | [LinkedIn](https://www.linkedin.com/in/patrickbiyaga/), [Twitter](https://twitter.com/patrickbiyaga), [GitHub](https://github.com/patbi), [Book]
