@@ -4,7 +4,7 @@ If you'd like to show your support and affiliation for this project, please add 
 
 | Name         | Organization          | Personal Links                                                                       |
 | ------------ | --------------------- | ----------------------------------------------------------------------------------- |
-| Rudraksh Gupta | [University of Guelph - MCTI](https://www.uoguelph.ca/) | [Linkedin](https://www.linkedin.com/in/rudrakshguptaa/), [Github](https://github.com/mohakrudrakshh),[Portfolio](https://mohakrudrakshh.github.io/portfolio/)
+| Rudraksh Gupta | [University of Guelph - MCTI](https://www.uoguelph.ca/) | [Linkedin](https://www.linkedin.com/in/rudrakshguptaa/), [Github](https://github.com/mohakrudrakshh), [Portfolio](https://mohakrudrakshh.github.io/portfolio/)
 | Steve Wilson | [Exabeam](https://www.exabeam.com/) | [LinkedIn](https://www.linkedin.com/in/wilsonsd/), [Twitter](https://twitter.com/virtualsteve), [GitHub](https://github.com/virtualsteve-star), [Book](https://www.contrastsecurity.com/hubfs/Cybersecurity%20and%20Artificial%20Intelligence%20Threats%20and%20Opportunities.pdf) |
 | Ads Dawson | [Cohere](https://cohere.com) | [LinkedIn](https://www.linkedin.com/in/adamdawson0/), [GitHub](https://github.com/GangGreenTemperTatum) |
 | Aras Russ Memisyazici | [Aon](https://www.aon.com) | [LinkedIn](https://www.linkedin.com/in/vtxmm/) |
