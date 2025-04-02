@@ -211,7 +211,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Abhaar Gupta | [Github](https://github.com/abhaar) | [LinkedIn](https://in.linkedin.com/in/abhaar/) |
 | Egor Pushkin | [Github](https://github.com/egorpushkin) | [LinkedIn](https://www.linkedin.com/in/egorpushkin/) |
 | Joan Vendrell | [NeuralTrust](https://neuraltrust.ai) | [LinkedIn](https://www.linkedin.com/in/jvendrell/) |
-
+| Abhineeth Pasam | [UT Austin](https://www.utexas.edu) | [LinkedIn](https://www.linkedin.com/in/abhineeth-pasam/) |
 
 
 # Supporting Organizations
