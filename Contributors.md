@@ -198,6 +198,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | John Kemp | Independent Security Architect | [LinkedIn](https://www.linkedin.com/in/johnk-am9obmsk), [GitHub](https://github.com/frumioj) |
 | Volkan Kutal | Independent AI Red Teaming Engineer | [LinkedIn](https://www.linkedin.com/in/volkan-kutal/), [GitHub](https://github.com/KutalVolkan) |
 | Bill Glennon | | [LinkedIn](https://www.linkedin.com/in/billglennon/), [X](https://x.com/billglennon), [Medium](https://medium.com/@billglennon) |
+| Greg Burkett | Bank of America | [LinkedIn](https://www.linkedin.com/in/gregory-burkett/) |
 | Sonu Kumar | Penetration Tester | [LinkedIn](https://www.linkedin.com/in/sonukumar23), [Personal](https://cyberwithsonu.com) |
 | Mohsin Khan | [SAP Concur](https://www.concur.com) | [LinkedIn](www.linkedin.com/in/moe-k-621803120), [Github](https://github.com/thismohsin) |
 | Hariprasad Holla |  | [LinkedIn](https://www.linkedin.com/in/hariholla/) | 
