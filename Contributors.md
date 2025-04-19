@@ -213,7 +213,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Egor Pushkin | [Github](https://github.com/egorpushkin) | [LinkedIn](https://www.linkedin.com/in/egorpushkin/) |
 | Joan Vendrell | [NeuralTrust](https://neuraltrust.ai) | [LinkedIn](https://www.linkedin.com/in/jvendrell/) |
 | Abhineeth Pasam | [UT Austin](https://www.utexas.edu) | [LinkedIn](https://www.linkedin.com/in/abhineeth-pasam/) |
-| Murat Zamir | | [LinkedIn](https://www.linkedin.com/in/murat-zamir/) |
+| Murat Zamir | [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/murat-zamir/) |
 
 
 # Supporting Organizations
