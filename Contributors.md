@@ -215,6 +215,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Joan Vendrell | [NeuralTrust](https://neuraltrust.ai) | [LinkedIn](https://www.linkedin.com/in/jvendrell/) |
 | Abhineeth Pasam | [UT Austin](https://www.utexas.edu) | [LinkedIn](https://www.linkedin.com/in/abhineeth-pasam/) |
 | Murat Zamir | [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/murat-zamir/) |
+| Davey McGlade |[Version 1](https://version1.com)  | [LinkedIn](https://www.linkedin.com/in/davey-mcglade-4b9a62131/), [Bluesky](https://bsky.app/profile/daveymcglade.bsky.social)|
 
 
 # Supporting Organizations
