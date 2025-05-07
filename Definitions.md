@@ -9,9 +9,15 @@ A centralized glossary of terms and their meaning, to clarify the language used 
 
 <br> </br>
 
+**🔷 Adversarial Attacks:** Deliberate attempt to manipulate or compromise the functionality of AI systems, particularly machine learning models. These attacks exploit vulnerabilities in AI systems to cause malfunctions, incorrect outputs, or unintended behaviors. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf%20)
+
 **✅ Artificial Intelligence, AI:** According to [15 U.S. Code § 9401](https://www.law.cornell.edu/uscode/text/15/9401), artificial intelligence is defined as “a machine-based system that can, for a given set of human-defined objectives, make predictions, recommendations or decisions influencing real or virtual environments.” [Source Cornell](https://www.law.cornell.edu/wex/artificial_intelligence_\(ai\)) 
 
-**🔷 Adversarial Attacks:** Deliberate attempt to manipulate or compromise the functionality of AI systems, particularly machine learning models. These attacks exploit vulnerabilities in AI systems to cause malfunctions, incorrect outputs, or unintended behaviors. [Source NIST](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf%20)
+**✅ AI Cybersecurity Incident:** An occurrence that actually or imminently jeopardizes, without lawful authority, the
+confidentiality, integrity, or availability of the AI system, any other system enabled and/or
+created by the AI system, or information stored on any of these systems. [Source CISA](https://www.cisa.gov/sites/default/files/2025-01/JCDC%20AI%20Playbook_1.pdf)
+
+**✅ AI system:** Machine-based system that, for a given set of human-defined objectives, makes predictions, recommendations, or decisions that influence real or virtual environments. These AI systems use both machine- and human-based inputs to perceive environments, abstract those perceptions into models through automated analysis, and use model inference to provide options for information or action. [Source 15 U.S.C. 9401(3).](https://uscode.house.gov/view.xhtml?req=(title:15%20section:9401%20edition:prelim))
 
 **✅ Chain of Thought (COT)** Method for unlocking reasoning capabilities in large language models. By encouraging step-by-step thinking. CoT prompting allows models to perform complex reasoning tasks effectively without needing additional training data. The benefits are particularly pronounced in large models (e.g., models with over 100 billion parameters), which exhibit improved reasoning capacities as they follow these structured reasoning prompts. [Source Paper](https://arxiv.org/abs/2201.11903)
 
