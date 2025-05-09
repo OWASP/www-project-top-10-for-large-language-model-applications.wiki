@@ -216,6 +216,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Abhineeth Pasam | [UT Austin](https://www.utexas.edu) | [LinkedIn](https://www.linkedin.com/in/abhineeth-pasam/) |
 | Murat Zamir | [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/murat-zamir/) |
 | Davey McGlade |[Version 1](https://version1.com)  | [LinkedIn](https://www.linkedin.com/in/davey-mcglade-4b9a62131/), [Bluesky](https://bsky.app/profile/daveymcglade.bsky.social)|
+| Durgarao Koppisetti |  | [LinkedIn](https://www.linkedin.com/in/durgarao-koppisetti-20914323) |
+| Narasimha Chary |  | [LinkedIn](https://www.linkedin.com/in/narasimha-chary-04182721) |
 
 
 # Supporting Organizations
