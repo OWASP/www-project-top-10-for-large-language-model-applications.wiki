@@ -2,7 +2,7 @@
 
 If you'd like to show your support and affiliation for this project, please add your name and information to the table below.  All fields are optional.  For your links, use any link you feel will help the group understand who you are (LinkedIn, Twitter, other biographical information).  
 
-|Piotr Kleszcz         |          |[LinkedIn](https://www.linkedin.com/in/piotr-kleszcz-1b5b96110/)|
+| Piotr Kleszcz |          |[LinkedIn](https://www.linkedin.com/in/piotr-kleszcz-1b5b96110/)|
 | ------------ | --------------------- | ----------------------------------------------------------------------------------- |
 | Sudhanshu Chauhan | [RedHunt Labs](https://redhuntlabs.com/) | [LinkedIn](https://www.linkedin.com/in/sudhanshuchauhan/) |
 | Krish Chauhan | [University of Wisconsin-Madison](https://www.wisc.edu) | [LinkedIn](https://www.linkedin.com/in/krishchauhan06), [Portfolio](https://kcpcts.github.io/) |
