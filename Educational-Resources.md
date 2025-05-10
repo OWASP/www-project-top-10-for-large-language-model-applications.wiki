@@ -6,11 +6,11 @@ Links to articles, papers, books, etc. that contain useful educational materials
 |-------------|--------|---------|-------------|
 | Learn Prompting | Sander Schulhoff | 2-Dec-24 | [Prompt Injection vs. Jailbreaking: What’s the Difference?](https://learnprompting.org/blog/injection_jailbreaking) |
 | Learn Prompting | Sander Schulhoff | 7-Aug-24 | [Jailbreaking](https://learnprompting.org/docs/prompt_hacking/jailbreaking) |
-| Reversec | Lily Bradshaw, Donato Capitella | 21-Oct-24 | [Fine-Tuning LLMs to Resist Indirect Prompt Injection Attacks](https://labs.reversec.com/2024-10-21---fine-tuning-llms-to-resist-indirect-prompt-injection-attacks) |
-| Reversec | Benjamin Hull, Donato Capitella | 08-Apr-24 | [Domain-specific prompt injection detection with BERT classifier](https://labs.reversec.com/2024-04-08---domain-specific-prompt-injection-detection) |
-| Reversec | Donato Capitella | 21-Feb-24 | [Should you let ChatGPT control your browser?](https://labs.reversec.com/2024-02-21---should-you-let-chatgpt-control-your-browser) / [YouTube Video](https://www.youtube.com/watch?v=TxyjjsXT-vw) |
+| Reversec | Lily Bradshaw, Donato Capitella | 21-Oct-24 | [Fine-Tuning LLMs to Resist Indirect Prompt Injection Attacks](https://labs.reversec.com/posts/2024/10/fine-tuning-llms-to-resist-indirect-prompt-injection-attacks) |
+| Reversec | Benjamin Hull, Donato Capitella | 08-Apr-24 | [Domain-specific prompt injection detection with BERT classifier](https://labs.reversec.com/posts/2024/04/domain-specific-prompt-injection-detection) |
+| Reversec | Donato Capitella | 21-Feb-24 | [Should you let ChatGPT control your browser?](https://labs.reversec.com/posts/2024/02/should-you-let-chatgpt-control-your-browser) / [YouTube Video](https://www.youtube.com/watch?v=TxyjjsXT-vw) |
 | Prompt Injection Explanation with video examples | Arnav Bathla | 12-Dec-23 | [Prompt Injection Explanation with video examples](https://uselayerup.com/blog/llm-threat-vector-part-2) |
-| Reversec | Donato Capitella | 04-Dec-23 | [A Case Study in Prompt Injection for ReAct LLM Agents](https://labs.reversec.com/2023-11-02---synthetic-recollections)/ [YouTube Video](https://www.youtube.com/watch?v=43qfHaKh0Xk) |
+| Reversec | Donato Capitella | 04-Dec-23 | [A Case Study in Prompt Injection for ReAct LLM Agents](https://labs.reversec.com/posts/2023/11/synthetic-recollections)/ [YouTube Video](https://www.youtube.com/watch?v=43qfHaKh0Xk) |
 | Cyber Security Against AI Wiki | Aditya Rana | 04-Dec-23 | [Cyber Security AI Wiki](https://cyber-security.wiki/docs/machine-learning/learning/) |
 | iFood Cybersec Team |Emanuel Valente | 04-Sep-23 | [Prompt Injection: Exploring, Preventing & Identifying Langchain Vulnerabilities](https://blog.ifoodsecurity.com/llm/ml/mlsec/langchain/cve/prompt/injection/2023/09/04/langchain-vulns.html) |
 | PDF |Sandy Dunn | 15-Oct-23 | [AI Threat Mind Map](https://github.com/subzer0girl2/AI-Threat-Mind-Map) |
@@ -116,8 +116,8 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Companion Projects
 * [OWASP AI Security and Privacy Guide](https://owasp.org/www-project-ai-security-and-privacy-guide/)
 * [Damn Vulnerable LLM Project](https://github.com/harishsg993010/DamnVulnerableLLMProject)
-* [LLM Vulnerable Recruitment App](https://github.com/WithSecureLabs/llm-vulnerable-recruitment-app)
-* [Damn Vulnerable LLM Agent](https://github.com/WithSecureLabs/damn-vulnerable-llm-agent)
+* [LLM Vulnerable Recruitment App](https://github.com/ReversecLabs/llm-vulnerable-recruitment-app)
+* [Damn Vulnerable LLM Agent](https://github.com/ReversecLabs/damn-vulnerable-llm-agent)
 
 ## Open Source Tools
 
@@ -125,3 +125,5 @@ Links to articles, papers, books, etc. that contain useful educational materials
 |-------------|--------|---------|-------------|
 | GuardR(ai)l | AI/ML Threat Modeling Solution | Project GuardRail provides a questionnaire that includes a set of threat modeling questions for AI/ML applications. There are questions specific to generative AI applications. | https://github.com/Comcast/ProjectGuardRail |
 | HackaPrompt Playground | LM Prompt Hacking Playground | Prompt Hacking playground which was used in the award winning HackAPrompt competition. | https://learnprompting.org/hackaprompt-playground |
+| Reversec Spikee | Prompt Injection Testing Toolkit | A pentester oriented tool for testing prompt injection in LLM applications. | https://github.com/ReversecLabs/spikee |
+
