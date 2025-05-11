@@ -218,6 +218,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Davey McGlade |[Version 1](https://version1.com)  | [LinkedIn](https://www.linkedin.com/in/davey-mcglade-4b9a62131/), [Bluesky](https://bsky.app/profile/daveymcglade.bsky.social)|
 | Durgarao Koppisetti |  | [LinkedIn](https://www.linkedin.com/in/durgarao-koppisetti-20914323) |
 | Narasimha Chary |  | [LinkedIn](https://www.linkedin.com/in/narasimha-chary-04182721) |
+| Riccardo Sirigu | [Abissi](https://www.abissi.eu) |[LinkedIn](https://www.linkedin.com/in/riccardosirigu), [GitHub](https://github.com/ricsirigu), [Personal](https://riccardosirigu.com)|
 
 
 # Supporting Organizations
