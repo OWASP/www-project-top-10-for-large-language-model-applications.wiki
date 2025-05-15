@@ -54,8 +54,8 @@ If you'd like to show your support and affiliation for this project, please add 
 | Ken Arora | [F5](https://www.f5.com/solutions/cybersecurity/) | [LinkedIn](https://www.linkedin.com/in/ken-arora-00b955/), [Github](https://github.com/kenarora) |
 | Larry Carson | | [LinkedIn](https://www.linkedin.com/in/larry-carson-8b2aa61/)|
 | Jason Haddix | [BuddoBot](https://buddobot.com/) | [LinkedIn](https://www.linkedin.com/in/jhaddix/) |
-| Itamar Golan | [Prompt Security](https://www.humansecurity.com/) | [LinkedIn](https://www.linkedin.com/in/tomer-elias1/)|
-| Tomer Elias | [HUMAN Security](https://prompt.security) | [LinkedIn](https://www.linkedin.com/in/itamar-g1), [GitHub](https://github.com/itamargol/openai/), [Twitter](https://twitter.com/ItakGol?t=7TpWIZxdszI22K0eSkatjA&s=09/) |
+| Tomer Elias | [HUMAN Security](https://www.humansecurity.com/) | [LinkedIn](https://www.linkedin.com/in/tomer-elias1/)|
+| Itamar Golan | [Prompt Security](https://prompt.security) | [LinkedIn](https://www.linkedin.com/in/itamar-g1), [GitHub](https://github.com/itamargol/openai/), [Twitter](https://twitter.com/ItakGol?t=7TpWIZxdszI22K0eSkatjA&s=09/) |
 | GTKlondike | [AI Village](https://aivillage.org/) | [Twitter](https://twitter.com/GTKlondike), [YouTube](https://www.youtube.com/@NetsecExplained), [Personal](https://netsecexplained.com/) |
 | Lior Drihem | [Prompt Security](https://prompt.security) | [LinkedIn](https://www.linkedin.com/in/liord) |
 | Otto Sulin | [Nordic Venture Family](https://www.nordicventurefamily.com/) | [LinkedIn](https://www.linkedin.com/in/otto-sulin), [GitHub](https://github.com/ottosulin), [Twitter](https://twitter.com/ottosulin) |
