@@ -219,7 +219,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Durgarao Koppisetti |  | [LinkedIn](https://www.linkedin.com/in/durgarao-koppisetti-20914323) |
 | Narasimha Chary |  | [LinkedIn](https://www.linkedin.com/in/narasimha-chary-04182721) |
 | Riccardo Sirigu | [Abissi](https://www.abissi.eu) |[LinkedIn](https://www.linkedin.com/in/riccardosirigu), [GitHub](https://github.com/ricsirigu), [Personal](https://riccardosirigu.com)|
-
+| Philippos Richter | Accenture |[LinkedIn](https://www.linkedin.com/in/philippos-richter), [GitHub](https://github.com/rich-ter), [Personal](https://philipposrichter.com)|
 
 # Supporting Organizations
 
