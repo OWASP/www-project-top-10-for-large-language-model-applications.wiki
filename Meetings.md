@@ -1,18 +1,4 @@
-# Upcoming Meetings
-
-## OWASP Top 10 for Large Language Model Applications - BiWeekly Sync
-
-Time zone: America/Vancouver (Pacific)
-<br>
-Time: 09:00am
-<br>
-[Zoom Video Call Link](https://us06web.zoom.us/j/88366875399?pwd=6M4t9dLqupKUPfg3CffeNwkiYahtMh.1
-)
-<br>
-
-Public URL to this calendar 👉 (**Subscribe** to it) [here](https://calendar.google.com/calendar/embed?src=c_9eae74fd13614c3e7fe4a7189c28f40daa1c1916b9e385352aaf8b940a0094a9%40group.calendar.google.com&ctz=America%2FVancouver)
-
-## View previous meetings on our [YouTube channel](https://www.youtube.com/@LLMTop10)
+Information on meetings has moved to the [new project site](https://genai.owasp.org/meetings/)
 
 ## Old Archived Meeting Records (before we had a dedicated YouTube Channel)
 
