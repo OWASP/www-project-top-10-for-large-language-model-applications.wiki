@@ -222,7 +222,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Riccardo Sirigu | [Abissi](https://www.abissi.eu) |[LinkedIn](https://www.linkedin.com/in/riccardosirigu), [GitHub](https://github.com/ricsirigu), [Personal](https://riccardosirigu.com)|
 | Philippos Richter | Accenture |[LinkedIn](https://www.linkedin.com/in/philippos-richter), [GitHub](https://github.com/rich-ter), [Personal](https://philipposrichter.com)|
 |Goutham Nekkalapu | |[Linkedin](https://www.linkedin.com/in/gouthamnekkalapu/) |
-
+|Amit S Kulkarni | |[Linkedin](https://www.linkedin.com/in/amtoya/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
