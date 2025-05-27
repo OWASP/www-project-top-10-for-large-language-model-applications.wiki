@@ -13,7 +13,7 @@ If you'd like to show your support and affiliation for this project, please add 
 | Vishwas Manral | [Precize](https://www.precize.io) | [LinkedIn](https://www.linkedin.com/in/vishwasmanral/), [GitHub](https://github.com/vishwasmanral) |
 | Ravi Singh | [AddValueMachine Inc](https://www.addvaluemachine.com) | [LinkedIn](https://www.linkedin.com/in/ravisingh0/) |
 | Julie C. Chatman | [ResilientTech Advisors & CyberPath Coaching](https://cyberpathcoaching.net/) | [LinkedIn](https://www.linkedin.com/in/julie-chatman-mba-infosec/) |
-| Fernando Calderon | [Unit42 Palo Alto Networks](https://unit42.paloaltonetworks.com/) | |
+| Fernando Calderon | [Microsoft](https://www.microsoft.com/en-us/msrc/aibugbar) | [LinkedIn](https://www.linkedin.com/in/calderon-fernando/) |
 | Mohit Yadav | [Hilton Worldwide Holdings Inc.](https://https://www.hilton.com/en/corporate/) | [LinkedIn](https://www.linkedin.com/in/mohityadav999/) |
 | Jeff Williams | [Contrast Security](https://www.contrastsecurity.com/) | [LinkedIn](https://www.linkedin.com/in/planetlevel/), [Twitter](https://twitter.com/planetlevel), [GitHub](https://github.com/planetlevel) |
 | Leon Derczynski | [U Washington](https://www.uw.edu), [IT University Copenhagen](https://pure.itu.dk/en/persons/leon-derczynski/) | [LinkedIn](https://www.linkedin.com/in/leon-derczynski), [Twitter](https://twitter.com/LeonDerczynski), [Github](https://github.com/leondz/)|
