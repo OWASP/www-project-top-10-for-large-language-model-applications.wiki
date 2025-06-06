@@ -1,6 +1,6 @@
 # Individual Project Contributors, Experts and Supporters
 
-The latest list of individual project contributors, experts and supporters has been moved to the main project website genai.owasp.org site [contributors page](https://genai.owasp.org/contributors/#allcontributors).
+The latest list of individual project contributors, experts and supporters has been moved to the main project website genai.owasp.org site's [contributors page](https://genai.owasp.org/contributors/#allcontributors).
 
 If you'd like to show your support and affiliation for this project, please complete the [contributor submission form](https://genai.owasp.org/contributor-submission/). You submission will be reviewed for accuracy before it is published. 
 
