@@ -6,6 +6,9 @@ If you'd like to show your support and affiliation for this project, please comp
 
 As of June 6th 2025 The following table **has been deprecated and is no longer being updated**. Please refer to the links above.
 
+
+
+| Name         | Company               | Contact Information                                                                 |
 | ------------ | --------------------- | ----------------------------------------------------------------------------------- |
 | Sudhanshu Chauhan | [RedHunt Labs](https://redhuntlabs.com/) | [LinkedIn](https://www.linkedin.com/in/sudhanshuchauhan/) |
 | Krish Chauhan | [University of Wisconsin-Madison](https://www.wisc.edu) | [LinkedIn](https://www.linkedin.com/in/krishchauhan06), [Portfolio](https://kcpcts.github.io/) |
