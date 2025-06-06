@@ -1,8 +1,11 @@
 # Individual Project Contributors, Experts and Supporters
 
-If you'd like to show your support and affiliation for this project, please add your name and information to the table below.  All fields are optional.  For your links, use any link you feel will help the group understand who you are (LinkedIn, Twitter, other biographical information).  
+The latest list of individual project contributors, experts and supporters has been moved to the main project website genai.owasp.org site [contributors page](https://genai.owasp.org/contributors/#allcontributors).
 
-| Piotr Kleszcz |          |[LinkedIn](https://www.linkedin.com/in/piotr-kleszcz-1b5b96110/)|
+If you'd like to show your support and affiliation for this project, please complete the [contributor submission form](https://genai.owasp.org/contributor-submission/). You submission will be reviewed for accuracy before it is published. 
+
+The following table **has been deprecated and is no longer being updated**. Please refer to the links above.
+
 | ------------ | --------------------- | ----------------------------------------------------------------------------------- |
 | Sudhanshu Chauhan | [RedHunt Labs](https://redhuntlabs.com/) | [LinkedIn](https://www.linkedin.com/in/sudhanshuchauhan/) |
 | Krish Chauhan | [University of Wisconsin-Madison](https://www.wisc.edu) | [LinkedIn](https://www.linkedin.com/in/krishchauhan06), [Portfolio](https://kcpcts.github.io/) |
