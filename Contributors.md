@@ -2,7 +2,7 @@
 
 The latest list of individual project contributors, experts and supporters has been moved to the main project website genai.owasp.org site's [contributors page](https://genai.owasp.org/contributors/#allcontributors).
 
-If you'd like to show your support and affiliation for this project, please complete the [contributor submission form](https://genai.owasp.org/contributor-submission/). You submission will be reviewed for accuracy before it is published. 
+If you'd like to show your support and affiliation for this project, please complete the [contributor submission form](https://genai.owasp.org/contributor-submission/). Your submission will be reviewed for accuracy before it is published. 
 
 As of June 6th 2025 The following table **has been deprecated and is no longer being updated**. Please refer to the links above.
 
