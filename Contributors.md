@@ -4,7 +4,7 @@ The latest list of individual project contributors, experts and supporters has b
 
 If you'd like to show your support and affiliation for this project, please complete the [contributor submission form](https://genai.owasp.org/contributor-submission/). You submission will be reviewed for accuracy before it is published. 
 
-The following table **has been deprecated and is no longer being updated**. Please refer to the links above.
+As of June 6th 2025 The following table **has been deprecated and is no longer being updated**. Please refer to the links above.
 
 | ------------ | --------------------- | ----------------------------------------------------------------------------------- |
 | Sudhanshu Chauhan | [RedHunt Labs](https://redhuntlabs.com/) | [LinkedIn](https://www.linkedin.com/in/sudhanshuchauhan/) |
