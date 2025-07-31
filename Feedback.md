@@ -46,6 +46,6 @@ Project contributors performing triage on newly-raised issues should:
 | LLM-08 Excessive Agency | Andy S | [rot169](https://github.com/rot169) | [#team-llm-excessiveagency](https://owasp.slack.com/archives/C05F5FS9WD9) |
 | LLM-09 Overreliance | Steve W | [virtualsteve-star](https://github.com/virtualsteve-star) | [#team-llm-insecure-plugins](https://owasp.slack.com/archives/C05FES921DL) |
 | LLM-10 Model Theft | [Ads](https://owasp.slack.com/archives/D042D7PAJA3) | [GangGreenTemperTatum](https://github.com/GangGreenTemperTatum) | [#team-llm-ads_model_theft](https://owasp.slack.com/archives/C05GY6S3YJD) |
-| OWASP Top 10 for LLM Applications Cybersecurity and Governance Checklist| sdunn | [subzer0girl2](https://github.com/subzer0girl2) | [#team-llm_ai-secgov](https://owasp.slack.com/archives/C05R2LW1J83) |
+| OWASP Top 10 for LLM Applications Cybersecurity and Governance Checklist| sdunn | [subzer0girl2](https://github.com/subzer0girl2) | [#team-llm-secgov](https://owasp.slack.com/archives/C05R2LW1J83) |
 | PDF | Mike F | [mkfnch](https://github.com/mkfnch) | NA |
 | Website | Mike F | [mkfnch](https://github.com/mkfnch) | NA |
