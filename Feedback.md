@@ -2,7 +2,7 @@ We welcome commentary and feedback from the public on our team's work.  If you'd
 
 * Join the expert team's [Slack Channel](https://owasp.org/slack/invite) and engage in the discussion
   - Join our main channel `#project-top10-for-llm` for general project discussions on the LLM Top 10
-  - Join our `#team-llm-discuss` channel to sharing relevant links & posts about LLM security (not necessarily Top-10 related)
+  - Join our `#team-genai-discuss` channel to sharing relevant links & posts about LLM security (not necessarily Top-10 related)
   - Join the `#team-llm-*` channels for deeper discussions on individual Top-10 entries
 * [File an issue](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications/issues) on the GitHub site. See the issue tracking section below for further details.
 * If you're not comfortable with either option above, you can [send an email](mailto:feedback@llmtop10.com)
