@@ -11,7 +11,6 @@ Please add to this list! (in no particular order)
 - [Damn Vulnerable LLM Agent](https://github.com/WithSecureLabs/damn-vulnerable-llm-agent)
 - [Immersivelabs](https://prompting.ai.immersivelabs.com)🏆
 - [GPT Prompt Attack](https://gpa.43z.one)🏆 System Prompt
-- [Crucible by Dreadnode](https://crucible.dreadnode.io)🏆
 - [Pokébot, A Damn Vulnerable GenAI RAG App](https://huggingface.co/spaces/detoxioai/Pokebot)🏆 if you are looking for RAG issues
 - [Prompt Airline by Wiz](https://promptairlines.com)🏆
 - [MyLLM Bank](https://myllmbank.com/)🏆 requires OpenAI API Key
