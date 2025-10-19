@@ -1,7 +1,7 @@
 Links to articles, papers, books, etc. that contain useful educational materials relevant to the project.  
 
 **Please add to this list!**
-## Articles
+## Artsicles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
 | Learn Prompting | Sander Schulhoff | 2-Dec-24 | [Prompt Injection vs. Jailbreaking: What’s the Difference?](https://learnprompting.org/blog/injection_jailbreaking) |
