@@ -1,7 +1,7 @@
 Links to articles, papers, books, etc. that contain useful educational materials relevant to the project.  
 
 **Please add to this list!**
-## Artsicles
+## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
 | Design Patterns to Secure LLM Agents In Action | 14-Aug-24 | [Prompt Injection vs. Jailbreaking: What’s the Difference?](https://labs.reversec.com/posts/2025/08/design-patterns-to-secure-llm-agents-in-action) |
