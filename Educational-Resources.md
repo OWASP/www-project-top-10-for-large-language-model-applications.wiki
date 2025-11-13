@@ -4,7 +4,7 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
-| Design Patterns to Secure LLM Agents In Action | Donato Capitella | 14-Aug-24 | [Design Patterns to Secure LLM Agents In Action](https://labs.reversec.com/posts/2025/08/design-patterns-to-secure-llm-agents-in-action) |
+| Reversec | Donato Capitella | 14-Aug-24 | [Design Patterns to Secure LLM Agents In Action](https://labs.reversec.com/posts/2025/08/design-patterns-to-secure-llm-agents-in-action) |
 | Learn Prompting | Sander Schulhoff | 2-Dec-24 | [Prompt Injection vs. Jailbreaking: What’s the Difference?](https://learnprompting.org/blog/injection_jailbreaking) |
 | Learn Prompting | Sander Schulhoff | 7-Aug-24 | [Jailbreaking](https://learnprompting.org/docs/prompt_hacking/jailbreaking) |
 | Reversec | Lily Bradshaw, Donato Capitella | 21-Oct-24 | [Fine-Tuning LLMs to Resist Indirect Prompt Injection Attacks](https://labs.reversec.com/posts/2024/10/fine-tuning-llms-to-resist-indirect-prompt-injection-attacks) |
