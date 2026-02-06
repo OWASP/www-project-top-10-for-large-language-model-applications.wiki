@@ -5,6 +5,7 @@ This page is for resources and discussion related to AI Compliance laws and stan
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Wavestone RiskInsight | [Perrine Viard](https://www.riskinsight-wavestone.com/en/author/perrine-viard/), [Nesrine LOUSSAIEF](https://www.riskinsight-wavestone.com/en/author/nesrine-loussaief/) and [Côme CHAPPUIS](https://www.riskinsight-wavestone.com/en/author/come-chappuis/)| Jun-24 | [Cybersecurity at the heart of the AI Act: key elements for compliance](https://www.riskinsight-wavestone.com/en/2024/06/cybersecurity-at-the-heart-of-the-ai-act-key-elements-for-compliance/) |
 | MIT Technology Review | [Tate Ryan-Mosle](https://www.technologyreview.com/author/tate-ryan-mosley/) | 19-Jun-23 | [Five big takeaways from Europe’s AI Act](https://www.technologyreview.com/2023/06/19/1075063/five-big-takeaways-from-europes-ai-act/) |
 
 ## Blogs
