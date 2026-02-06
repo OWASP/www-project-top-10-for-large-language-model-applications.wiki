@@ -4,6 +4,8 @@ Links to articles, papers, books, etc. that contain useful educational materials
 ## Articles
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Wavestone RiskInsight | Pierre Aubret, Thomas Rousseau, Ayoub El Moutaouakkil | 12-Dec-25 | [Red Teaming IA](https://www.riskinsight-wavestone.com/en/2025/12/red-teaming-ia/) |
+| Wavestone RiskInsight | Jeanne Pigassou, Rayan Ben Taleb | 5-May-25 | [Leaking Minds: How Your Data Could Slip Through AI Chatbots](https://www.riskinsight-wavestone.com/en/2025/05/leaking-minds-how-your-data-could-slip-through-ai-chatbots/) |
 | Wavestone RiskInsight | Basma Benali, Thomas Rousseau, Pierre Aubret | 4-Apr-25 | [Red Teaming IA: State of play of AI risks in 2025](https://www.riskinsight-wavestone.com/en/2025/04/red-teaming-ia-state-of-play-of-ai-risks-in-2025/) |
 | Reversec | Donato Capitella | 14-Aug-24 | [Design Patterns to Secure LLM Agents In Action](https://labs.reversec.com/posts/2025/08/design-patterns-to-secure-llm-agents-in-action) |
 | Learn Prompting | Sander Schulhoff | 2-Dec-24 | [Prompt Injection vs. Jailbreaking: What’s the Difference?](https://learnprompting.org/blog/injection_jailbreaking) |
