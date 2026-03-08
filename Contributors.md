@@ -81,7 +81,7 @@ As of June 6th 2025 The following table **has been deprecated and is no longer b
 |Santosh Kumar | [Cisco](https://www.cisco.com) | [LinkedIn](https://www.linkedin.com/in/santokum/), [Twitter](https://twitter.com/santoshkjram)|
 | Omar Santos | [Cisco](https://cisco.com) | [LinkedIn](http://linkedin.com/in/santosomar), [Twitter](https://twitter.com/santosomar), [GitHub](https://github.com/santosomar/), [Blog](https://becomingahacker.org) |
 |Vinay Vishwanatha | [Sprinklr](https://www.sprinklr.com) | [LinkedIn](https://www.linkedin.com/in/vinayvishwanatha/)|
-|Alexander Zai | | [LinkedIn](https://www.linkedin.com/in/azai91/),[Twitter](https://twitter.com/alexzai_/)|
+|Alexander Zai | | [LinkedIn](https://www.linkedin.com/in/azai91/), [Twitter](https://twitter.com/alexzai_/)|
 |Vladimir Fedotov| [EPAM](https://www.epam.com/) | [LinkedIn](http://linkedin.com/in/vafedotov)|
 |Emmanuel Guilherme Junior|  | [LinkedIn](https://www.linkedin.com/in/emmanuelgjr/) |
 |Brodie McRae| [AWS](https://aws.amazon.com/) | [LinkedIn](https://www.linkedin.com/in/brodie-sec) |
