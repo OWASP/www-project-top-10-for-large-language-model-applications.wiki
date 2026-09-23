@@ -1,4 +1,4 @@
-Links to articles, papers, books, etc. that contain useful educational materials relevant to the project.  
+# Links to articles, papers, books, etc. that contain useful educational materials relevant to the project.  
 
 **Please add to this list!**
 ## Articles
