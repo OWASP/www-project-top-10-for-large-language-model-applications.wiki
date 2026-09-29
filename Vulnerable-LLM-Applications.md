@@ -31,3 +31,4 @@ Please add to this list! (in no particular order)
 - [DamnVulnerableLLMProject](https://github.com/harishsg993010/DamnVulnerableLLMProject)
 - [AI Goat](https://github.com/dhammon/ai-goat)
 - [Professional Secure AI Bot](https://github.com/NSIDE-ATTACK-LOGIC/Professional-Secure-AI-Bot)
+- [LLMVault](https://github.com/CyberSunil/LLMVault) - Self-hosted CTF for the OWASP LLM Top 10. 25 labs, 3 tiers, fully offline, Docker only.
