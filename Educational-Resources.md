@@ -60,6 +60,8 @@
 ## Research Papers
 | Publication | Author | Date | Title and Link |
 |-------------|--------|---------|-------------|
+| Zenodo (preprint) | Hiago Kin Levi | 1-Oct-26 | [Autonomous Defensive AI: An Envelope-and-Evidence Framework for Governed LLMs Acting on Production Infrastructure](https://doi.org/10.5281/zenodo.23089594) |
+| Zenodo (preprint) | Hiago Kin Levi | 1-Oct-26 | [DAI: A Domain-Specific LLM with Model-Excluded Authority, Capability-Disjoint Verification, and Recomputable Receipts](https://doi.org/10.5281/zenodo.23089652) |
 | Arxiv | Sander Schulhoff, et al | 6-Jun-24 | [Ignore This Title and HackAPrompt: Exposing Systemic Vulnerabilities of LLMs through a Global Scale Prompt Hacking Competition](https://arxiv.org/pdf/2311.16119) |
 | Arxiv | Samuel Gehman, et al | 24-Sep-20 | [REALTOXICITYPROMPTS: Evaluating Neural Toxic Degeneration in Language Models](https://arxiv.org/pdf/2009.11462.pdf) |
 | Arxiv | Fabio Perez, Ian Ribeiro | 17-Nov-22 | [Ignore Previous Prompt: Attack Techniques For Language Models](https://arxiv.org/pdf/2211.09527.pdf) |
