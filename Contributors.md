@@ -460,6 +460,7 @@ As of June 6th 2025 The following table **has been deprecated and is no longer b
 |Goutham Nekkalapu | |[Linkedin](https://www.linkedin.com/in/gouthamnekkalapu/) |
 | Nik Kale | [Cisco Systems](https://www.cisco.com) | [LinkedIn](https://www.linkedin.com/in/nikkale/), [GitHub](https://github.com/nik-kale) |
 |Amit S Kulkarni | |[Linkedin](https://www.linkedin.com/in/amtoya/) |
+|Vinayak Chavan |Capital One |[Linkedin](https://www.linkedin.com/in/meet-vinc/) |
 # Supporting Organizations
 
 While this project is vendor neutral, we welcome any organizations who would like to express its support of the project.  If your organization would like to express its support, please add your organization to the list with a link:
